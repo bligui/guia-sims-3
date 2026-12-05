@@ -1,0 +1,33 @@
+{
+  "niveis": [
+    { "nivel": 0, "pontos": 0, "dias": 3 },
+    { "nivel": 1, "pontos": 50, "dias": 5 },
+    { "nivel": 2, "pontos": 200, "dias": 8 },
+    { "nivel": 3, "pontos": 500, "dias": 12 }
+  ],
+  "comoFicarMais": [
+    { "titulo": "Viajante Preparado", "texto": "Recompensa duradoura de 10.000 pontos de felicidade. Dá +3 dias em qualquer destino.", "link": "recompensas-duradouras/#prepared-traveler" },
+    { "titulo": "Certificado de Parceria", "texto": "Vendido pelo comerciante especial de cada país quando o Sim chega ao visto 3. Dá +3 dias só naquele país." },
+    { "titulo": "Viajar em grupo", "texto": "Os bônus de Viajante Preparado e do Certificado contam para cada Sim que vai na viagem, então um grupo em que todos têm os dois bônus fica bem mais tempo." }
+  ],
+  "regras": [
+    "Um Sim sozinho no visto 3, com Viajante Preparado e Certificado de Parceria, pode ficar até 18 dias (12 + 3 + 3).",
+    "O visto é por Sim e por país: cada destino tem seus próprios pontos.",
+    "O traço Aventureiro faz o Sim ganhar pontos de visto 20% mais rápido.",
+    "Os Sims não envelhecem durante a viagem: voltam com os mesmos dias que faltavam para o próximo aniversário.",
+    "Depois de voltar, é preciso esperar 2 dias em casa (efeito \"Visitou…\") para viajar de novo. Sims com o traço Aventureiro esperam só cerca de 29 horas.",
+    "A passagem custa entre §1.000 e §2.000 por Sim, conforme o destino e a duração. A recompensa Viajante de Elite deixa as viagens 25% mais baratas.",
+    "Dá para voltar antes do fim pelo celular: Viagem → Voltar para casa, escolhendo quem volta.",
+    "No visto 3, o Sim pode comprar uma casa de férias, que substitui o acampamento e serve para guardar relíquias.",
+    "Com No Futuro, sonhar com viagens na cápsula de sonhos também dá pontos de visto."
+  ],
+  "fontes": [
+    { "titulo": "The Sims Wiki: Visa", "url": "https://sims.fandom.com/wiki/Visa" },
+    { "titulo": "Wikipedia: The Sims 3 expansion packs (World Adventures)", "url": "https://en.wikipedia.org/wiki/The_Sims_3_expansion_packs#World_Adventures" },
+    { "titulo": "Guia da comunidade Steam: World Adventures Guide", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=291140291" },
+    { "titulo": "The Sims Wiki: Adventurous (The Sims 3)", "url": "https://sims.fandom.com/wiki/Adventurous_(The_Sims_3)" },
+    { "titulo": "SimsWiki (MTS): Sims 3 Traveling", "url": "https://simswiki.info/wiki.php?title=Game_Help:Sims_3_Traveling" },
+    { "titulo": "Carl's Sims 3 Guide: World Adventures", "url": "https://www.carls-sims-3-guide.com/worldadventures/" }
+  ],
+  "divergencia": "Dias no visto 3: o guia da Steam e a conta da wiki (que chega ao máximo de 18 dias citado pela Wikipedia) dão 12; a tabela da wiki mostra \"10 / 12\"; um guia antigo da MTS dá 9 (e 7 no visto 2), provavelmente de antes de uma atualização. Viagem em grupo: o guia da Steam diz que os dias de cada viajante se somam; a wiki diz que só os bônus de +3 dias se somam por Sim. Por isso o site não promete um total para grupos."
+}

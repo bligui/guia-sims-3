@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Selos from '../../components/Selos.astro';
+import Carimbo from '../../components/Carimbo.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/site';
+
+const carreiras = await getCollection('carreiras');
+const tracos = [...new Set(carreiras.flatMap((c) => c.data.tracosQueAjudam.map((t) => t.traco)))].sort();
+---
+<Base titulo="Profissões" secao="profissoes" descricao="Carreiras de The Sims 3: salário, horário, requisitos, ramos e oportunidades.">
+  <section class="heroi" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+    <Carimbo texto="Carteira de trabalho" subtitulo="Sims 3" icone="nota" tamanho={140} />
+    <div style="flex:1;min-width:16rem">
+      <span class="sobretitulo">Todas as expansões</span>
+      <h1>Profissões</h1>
+      <p class="lead">Cada carreira nível a nível, com salário por hora, horário, dias de trabalho, requisitos de promoção, ramos, oportunidades e o efeito dos diplomas de Vida Universitária.</p>
+    </div>
+  </section>
+
+  <div class="filtros">
+    <label>Tenho o traço…<select id="filtro-traco"><option value="">Qualquer traço</option>{tracos.map((t) => <option>{t}</option>)}</select></label>
+  </div>
+
+  <div class="grade">
+    {carreiras.map((c) => (
+      <a class={`cartao ${c.data.completo ? '' : 'em-breve'}`} href={url(`profissoes/${c.id}`)} data-exp={c.data.expansao.join(' ')} data-tracos={c.data.tracosQueAjudam.map((t) => t.traco).join('|')}>
+        <span class="rotulo">{c.data.local}</span>
+        <h3>{c.data.nome}</h3>
+        <p>{c.data.resumo}</p>
+        <Selos expansao={c.data.expansao} />
+      </a>
+    ))}
+  </div>
+  <p class="muted" style="margin-top:1.5rem">As outras carreiras entram na etapa 3.</p>
+
+  <script>
+    const sel = document.getElementById('filtro-traco') as HTMLSelectElement;
+    sel.addEventListener('change', () => {
+      document.querySelectorAll<HTMLElement>('[data-tracos]').forEach((el) => {
+        const ok = !sel.value || el.dataset.tracos!.split('|').includes(sel.value);
+        if (ok) el.removeAttribute('data-oculto-filtro'); else el.setAttribute('data-oculto-filtro', '');
+      });
+    });
+  </script>
+</Base>

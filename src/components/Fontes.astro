@@ -1,0 +1,29 @@
+---
+import { linkReportar } from '../lib/site';
+interface Props {
+  fontes?: { titulo: string; url: string }[];
+  titulo: string;
+  divergencia?: string;
+  notas?: string;
+}
+const { fontes = [], titulo, divergencia, notas } = Astro.props;
+const caminho = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '');
+---
+<div class="fontes">
+  {divergencia && <p class="nota"><strong>Fontes divergem.</strong> {divergencia}</p>}
+  {notas && <p><em>{notas}</em></p>}
+  {fontes.length > 0 && (
+    <>
+      <strong>Fontes</strong>
+      <ul>
+        {fontes.map((f) => <li><a href={f.url} rel="noopener" target="_blank">{f.titulo}</a></li>)}
+      </ul>
+    </>
+  )}
+  <p style="margin-top:.6rem">
+    <a class="reportar" href={linkReportar(titulo, caminho)} target="_blank" rel="noopener">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21V4h11l-1 4h6v9H9l1-4H4"/></svg>
+      Reportar erro nesta informação
+    </a>
+  </p>
+</div>

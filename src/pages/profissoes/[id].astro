@@ -1,0 +1,131 @@
+---
+import Base from '../../layouts/Base.astro';
+import Selos from '../../components/Selos.astro';
+import Fontes from '../../components/Fontes.astro';
+import RecompensasUteis from '../../components/RecompensasUteis.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const carreiras = await getCollection('carreiras');
+  return carreiras.map((c) => ({ params: { id: c.id }, props: { c } }));
+}
+const { c } = Astro.props;
+const d = c.data;
+const DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'] as const;
+const NOMES_DIA: Record<string, string> = { dom: 'D', seg: 'S', ter: 'T', qua: 'Q', qui: 'Q', sex: 'S', sab: 'S' };
+const NOMES_DIA_LONGO: Record<string, string> = { dom: 'domingo', seg: 'segunda', ter: 'terça', qua: 'quarta', qui: 'quinta', sex: 'sexta', sab: 'sábado' };
+const sal = (v: number | null) => (v === null ? 'por show' : `§${v.toLocaleString('pt-BR')}/h`);
+const tabelas = [{ titulo: 'Níveis 1 a ' + d.niveis.length + ' (tronco comum)', classe: '', niveis: d.niveis }, ...d.ramos.map((r) => ({ titulo: `Ramo ${r.nome}`, classe: r.id, niveis: r.niveis }))];
+---
+<Base titulo={d.nome} secao="profissoes" descricao={`${d.nome} em The Sims 3: salário, horários e requisitos de cada nível.`}>
+  <section class="heroi">
+    <div class="migalhas"><a href={url('profissoes')}>Profissões</a> / {d.nome}</div>
+    <span class="sobretitulo">Local de trabalho: {d.local}</span>
+    <h1>{d.nome}</h1>
+    <p class="lead">{d.resumo}</p>
+    <Selos expansao={d.expansao} oficial={d.oficial} verificacao={d.verificacao} divergencia={d.divergencia} />
+    <p style="margin-top:.8rem"><strong>Habilidades:</strong> {d.habilidades.join(' · ')}</p>
+  </section>
+
+  <ul class="sumario">
+    <li><a href="#arvore">Árvore</a></li><li><a href="#niveis">Níveis</a></li><li><a href="#oportunidades">Oportunidades</a></li>
+    <li><a href="#recompensas">Recompensas</a></li><li><a href="#diploma">Diploma</a></li><li><a href="#dicas">Dicas</a></li>
+  </ul>
+
+  <h2 id="arvore">Árvore da carreira</h2>
+  <div class="arvore-carreira">
+    <div class="trilha">
+      {d.niveis.map((n) => <div class="no-carreira"><span class="nv">Nível {n.nivel}</span><strong>{n.nome}</strong>{sal(n.salarioHora)}</div>)}
+    </div>
+    {d.ramos.length > 0 && (
+      <>
+        <div class="bifurcacao">↓ no nível {d.ramos[0].aPartirDo}, escolha um ramo ↓</div>
+        <div class="ramos-carreira">
+          {d.ramos.map((r) => (
+            <div class={`ramo ${r.id === 'rock-eletrico' ? 'rock' : 'sinfonica'}`}>
+              <h4>{r.nome}</h4>
+              <p style="font-size:.92rem">{r.resumo}</p>
+              <ul style="font-size:.9rem;padding-left:1.1rem">{r.diferencas.map((x) => <li>{x}</li>)}</ul>
+              <div class="trilha">
+                {r.niveis.map((n) => <div class="no-carreira"><span class="nv">Nível {n.nivel}</span><strong>{n.nome}</strong>{sal(n.salarioHora)}</div>)}
+              </div>
+            </div>
+          ))}
+        </div>
+      </>
+    )}
+  </div>
+
+  <h2 id="niveis">Nível a nível</h2>
+  <p class="muted">Salário por hora trabalhada. O horário entre parênteses vale para Bridgeport (Caindo na Noite). Nos dias, as letras destacadas são os dias de trabalho.</p>
+  {tabelas.map((t) => (
+    <>
+      <h3>{t.titulo}</h3>
+      <div class="tabela-rolagem">
+        <table>
+          <thead><tr><th>Nv.</th><th>Cargo</th><th>Salário</th><th>Bônus</th><th>Horário</th><th>Dias</th><th>Para ser promovido</th></tr></thead>
+          <tbody>
+            {t.niveis.map((n) => (
+              <tr>
+                <td class="num">{n.nivel}</td>
+                <td><strong>{n.nome}</strong>{!n.oficial && <> <span class="selo selo-nao-oficial">não oficial</span></>}{n.beneficio && <div class="muted" style="font-size:.85rem">★ {n.beneficio}</div>}{n.descricao && <div class="muted" style="font-size:.85rem">{n.descricao}</div>}</td>
+                <td class="num">{sal(n.salarioHora)}</td>
+                <td class="num">{n.bonus ? `§${n.bonus.toLocaleString('pt-BR')}` : '—'}</td>
+                <td class="num">{n.horario}{n.horarioBridgeport && <div class="muted">({n.horarioBridgeport})</div>}</td>
+                <td class="num" style="letter-spacing:.15em">
+                  <span aria-label={`Trabalha: ${n.dias.map((x) => NOMES_DIA_LONGO[x]).join(', ')}`}>
+                    {DIAS.map((x) => <span aria-hidden="true" style={n.dias.includes(x) ? 'font-weight:700;color:var(--heading)' : 'opacity:.3'}>{NOMES_DIA[x]}</span>)}
+                  </span>
+                  {n.diasObs && <div class="muted" style="letter-spacing:0;font-size:.8rem">{n.diasObs}</div>}
+                </td>
+                <td>{n.requisitos.join(' · ')}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  ))}
+
+  <h2 id="oportunidades">Oportunidades</h2>
+  {d.sobreOportunidades && <p class="nota verde"><strong>Como funciona.</strong> {d.sobreOportunidades}</p>}
+  <div class="grade">
+    {d.oportunidades.map((o) => (
+      <div class="cartao">
+        <h3>{o.nome}</h3>
+        {!o.oficial && <span class="selo selo-nao-oficial">tradução não oficial</span>}
+        <p style="margin-top:.5rem">{o.objetivo}</p>
+        {o.dica && <p class="muted" style="margin:0"><strong>Melhor jeito:</strong> {o.dica}</p>}
+      </div>
+    ))}
+  </div>
+
+  <h2 id="recompensas">Recompensas e desejos</h2>
+  <div class="colunas">
+    <div class="cartao">
+      <h3 style="margin-top:0">Recompensas da carreira</h3>
+      <ul class="lista-limpa">{d.recompensas.map((r) => <li><strong>{r.titulo}</strong> <span class="muted mono">({r.nivel})</span><br />{r.efeito}</li>)}</ul>
+    </div>
+    <div class="cartao">
+      <h3 style="margin-top:0">Desejos duradouros</h3>
+      <ul class="lista-limpa">{d.desejosDuradouros.map((w) => <li><strong>{w.nome}</strong> <span class="muted mono">{w.pontos.toLocaleString('pt-BR')} pts</span><br />{w.meta}</li>)}</ul>
+    </div>
+  </div>
+
+  {d.diploma && (
+    <>
+      <h2 id="diploma">Diploma: {d.diploma.curso} {!d.diploma.oficial && <span class="selo selo-nao-oficial">tradução não oficial</span>}</h2>
+      <div data-exp="VU"><Selos expansao={['VU']} /><ul>{d.diploma.efeito.map((x) => <li>{x}</li>)}</ul></div>
+    </>
+  )}
+
+  <h2>Traços que ajudam</h2>
+  <ul>{d.tracosQueAjudam.map((t) => <li><strong>{t.traco}:</strong> {t.porque}</li>)}</ul>
+
+  <RecompensasUteis itens={d.recompensasUteis} />
+  <h2 id="dicas">Dicas</h2>
+  <ul>{d.dicas.map((t) => <li>{t}</li>)}</ul>
+
+  <Fontes titulo={d.nome} fontes={d.fontes} divergencia={d.divergencia} notas={d.notas} />
+</Base>

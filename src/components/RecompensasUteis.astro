@@ -1,0 +1,27 @@
+---
+/** Lista de recompensas duradouras que ajudam no assunto da página. */
+import { getCollection } from 'astro:content';
+import Selos from './Selos.astro';
+import { url } from '../lib/site';
+interface Props { itens?: { id: string; porque: string }[] }
+const { itens = [] } = Astro.props;
+const todas = new Map((await getCollection('recompensas')).map((r) => [r.id, r]));
+const lista = itens.map((i) => ({ ...i, r: todas.get(i.id) }));
+const faltando = lista.filter((x) => !x.r).map((x) => x.id);
+if (faltando.length) throw new Error(`Recompensa duradoura não encontrada: ${faltando.join(', ')}`);
+---
+{lista.length > 0 && (
+  <section>
+    <h2 id="recompensas-uteis">Recompensas duradouras que ajudam</h2>
+    <div class="grade">
+      {lista.map(({ r, porque }) => (
+        <a class="cartao" href={url('recompensas-duradouras') + '#' + r!.id} data-exp={r!.data.expansao.join(' ')}>
+          <span class="rotulo">{r!.data.custo.toLocaleString('pt-BR')} pontos</span>
+          <h3>{r!.data.nome}</h3>
+          <p style="margin-bottom:.5rem">{porque}</p>
+          <Selos expansao={r!.data.expansao} oficial={r!.data.oficial} />
+        </a>
+      ))}
+    </div>
+  </section>
+)}

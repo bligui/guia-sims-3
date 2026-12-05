@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import Selos from '../components/Selos.astro';
+import { getCollection } from 'astro:content';
+import { mapaExpansoes } from '../lib/site';
+const itens = (await getCollection('recompensas')).sort((a, b) => a.data.custo - b.data.custo || a.data.nome.localeCompare(b.data.nome));
+const mapa = await mapaExpansoes();
+const ordem = [...mapa.keys()];
+const exps = [...new Set(itens.map((i) => i.data.expansao[0]))].sort((a, b) => ordem.indexOf(a) - ordem.indexOf(b));
+const ANIMAIS = /^(Cão|Cavalo|Cão,|Cão ou)/;
+const tipos = { atributo: 'Benefício', objeto: 'Objeto', outro: 'Outro' };
+---
+<Base titulo="Recompensas duradouras" descricao="Todas as recompensas duradouras de The Sims 3, com custo em pontos de felicidade.">
+  <section class="heroi">
+    <span class="sobretitulo">Pontos de felicidade duradoura</span>
+    <h1>Recompensas duradouras</h1>
+    <p class="lead">Os pontos de felicidade duradoura vêm de cumprir desejos e de manter o Sim de bom humor (quanto melhor o humor, mais rápido eles sobem). Cumprir o desejo duradouro dá de 20.000 a 65.000 pontos de uma vez. Com eles você compra as recompensas abaixo, que valem para o Sim que comprou.</p>
+  </section>
+  <div class="filtros">
+    <label>Expansão<select id="f-exp"><option value="">Todas</option>{exps.map((e) => <option value={e}>{mapa.get(e)?.nome}</option>)}</select></label>
+    <label>Para<select id="f-para"><option value="">Sims e animais</option><option value="sim">Sims</option><option value="animal">Animais de estimação</option></select></label>
+    <label>Tipo<select id="f-tipo"><option value="">Todos</option>{Object.entries(tipos).map(([k, v]) => <option value={k}>{v}</option>)}</select></label>
+    <label>Buscar<input type="search" id="f-busca" placeholder="nome ou efeito" /></label>
+  </div>
+  <div class="tabela-rolagem">
+    <table>
+      <thead><tr><th></th><th>Recompensa</th><th>Pontos</th><th>Tipo</th><th>Efeito</th><th>Quem pode</th></tr></thead>
+      <tbody id="lista-rec">
+        {itens.map((r) => (
+          <tr id={r.id} data-exp={r.data.expansao.join(' ')} data-e={r.data.expansao[0]} data-t={r.data.tipo} data-p={ANIMAIS.test(r.data.paraQuem) ? "animal" : "sim"} data-b={`${r.data.nome} ${r.data.nomeEn} ${r.data.efeito}`.toLowerCase()}>
+            <td><label class="check"><input type="checkbox" data-check={`rec/${r.id}`} data-grupo="recompensas" aria-label={`Comprei ${r.data.nome}`} /></label></td>
+            <td><strong>{r.data.nome}</strong><div class="muted mono" style="font-size:.75rem">{r.data.nomeEn}</div><Selos expansao={r.data.expansao} oficial={r.data.oficial} verificacao={r.data.verificacao} divergencia={r.data.divergencia} /></td>
+            <td class="num">{r.data.custo.toLocaleString('pt-BR')}</td>
+            <td>{tipos[r.data.tipo]}</td>
+            <td>{r.data.efeito}{r.data.dica && <div class="muted" style="font-size:.88rem"><strong>Dica:</strong> {r.data.dica}</div>}{r.data.divergencia && <div class="muted" style="font-size:.85rem">Fontes divergem: {r.data.divergencia}</div>}</td>
+            <td style="font-size:.9rem">{r.data.paraQuem}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <div class="progresso" data-progresso="recompensas" style="margin-top:.8rem"><span>Já comprei</span><div class="barra"><span></span></div><span data-progresso-texto>0/0</span></div>
+  <div class="fontes"><strong>Fontes</strong><ul>
+    <li><a href="https://sims.fandom.com/wiki/Lifetime_reward" target="_blank" rel="noopener">The Sims Wiki: Lifetime reward</a></li>
+    <li><a href="https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura" target="_blank" rel="noopener">The Sims Wiki (PT-BR): Recompensa duradoura</a> (nomes oficiais em português)</li>
+    <li><a href="https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/" target="_blank" rel="noopener">SnootySims: Sims 3 Lifetime Rewards</a></li>
+    <li><a href="https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards" target="_blank" rel="noopener">Prima Games: Seasons</a></li>
+  </ul></div>
+  <script>
+    const p = document.getElementById('f-para') as HTMLSelectElement;
+    const e = document.getElementById('f-exp') as HTMLSelectElement, t = document.getElementById('f-tipo') as HTMLSelectElement, b = document.getElementById('f-busca') as HTMLInputElement;
+    const f = () => document.querySelectorAll<HTMLElement>('#lista-rec tr').forEach((tr) => {
+      const ok = (!e.value || tr.dataset.e === e.value) && (!t.value || tr.dataset.t === t.value) && (!p.value || tr.dataset.p === p.value) && tr.dataset.b!.includes(b.value.trim().toLowerCase());
+      if (ok) tr.removeAttribute('data-oculto-filtro'); else tr.setAttribute('data-oculto-filtro', '');
+    });
+    [e, t, p].forEach((x) => x.addEventListener('change', f)); b.addEventListener('input', f);
+  </script>
+</Base>

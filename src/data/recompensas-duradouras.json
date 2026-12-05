@@ -1,0 +1,3475 @@
+[
+  {
+    "id": "fast-metabolism",
+    "nome": "Metabolismo Rápido",
+    "nomeEn": "Fast Metabolism",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Emagrece e ganha músculo mais rápido malhando, e engorda menos ao comer demais.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "speedy-cleaner",
+    "nome": "Limpeza Rápida",
+    "nomeEn": "Speedy Cleaner",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Limpa cozinha e banheiro bem mais rápido. Com o traço Ordeiro fica ainda melhor.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "discount-diner",
+    "nome": "Comida Barata",
+    "nomeEn": "Discount Diner",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Não paga comida nem bebida no restaurante e no bistrô.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "professional-slacker",
+    "nome": "Preguiçoso Profissional",
+    "nomeEn": "Professional Slacker",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Nunca é rebaixado, e \"fazer corpo mole\" no trabalho passa a subir o desempenho.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "observant",
+    "nome": "Observador",
+    "nomeEn": "Observant",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "A primeira conversa com um Sim novo já revela 3 traços dele.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "office-hero",
+    "nome": "Estrela do Escritório",
+    "nomeEn": "Office Hero",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Relacionamento com colegas sobe mais rápido ao usar o tom \"conversar com colegas\".",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "legendary-host",
+    "nome": "Anfitrião Lendário",
+    "nomeEn": "Legendary Host",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Todos os convidados aparecem nas suas festas e saem mais satisfeitos.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "complimentary-entertainment",
+    "nome": "Entretenimento Gratuito",
+    "nomeEn": "Complimentary Entertainment",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Entrada grátis nos eventos do teatro.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "bookshop-bargainer",
+    "nome": "Pechincheiro de Livros",
+    "nomeEn": "Bookshop Bargainer",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Desconto na livraria; soma com a promoção da semana.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "fertility-treatment",
+    "nome": "Tratamento de Fertilidade",
+    "nomeEn": "Fertility Treatment",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais (não Plumbots)",
+    "efeito": "Mais chance de engravidar e de ter gêmeos ou trigêmeos. Se o casal todo tiver, trigêmeos ficam muito prováveis.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "opportunistic",
+    "nome": "Oportunista",
+    "nomeEn": "Opportunistic",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Recompensas das oportunidades aumentam 200%.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "multi-tasker",
+    "nome": "Multitarefa",
+    "nomeEn": "Multi-Tasker",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Desempenho no trabalho e na escola sobe sem precisar do tom \"trabalhar duro\".",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "steel-bladder",
+    "nome": "Bexiga de Aço",
+    "nomeEn": "Steel Bladder",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "A necessidade Bexiga nunca cai.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "never-dull",
+    "nome": "Tédio Zero",
+    "nomeEn": "Never Dull",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Repetir a mesma interação social não entedia o outro Sim.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "change-lifetime-wish",
+    "nome": "Mudar Desejo Duradouro",
+    "nomeEn": "Change Lifetime Wish",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Escolhe outro desejo duradouro. Some da lista depois que o desejo é cumprido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "attractive",
+    "nome": "Atraente",
+    "nomeEn": "Attractive",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Relacionamentos começam mais altos e sobem mais rápido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "vacationer",
+    "nome": "Viajante",
+    "nomeEn": "Vacationer",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Faltar ao trabalho derruba bem menos o desempenho. Não é sobre viagens: é sobre folgas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "haggler",
+    "nome": "Pechincheiro",
+    "nomeEn": "Haggler",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Desconto no supermercado; soma com a promoção da semana.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "fast-learner",
+    "nome": "Aprendizado Rápido",
+    "nomeEn": "Fast Learner",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Aprende todas as habilidades mais rápido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "dirt-defiant",
+    "nome": "Desafiador da Sujeira",
+    "nomeEn": "Dirt Defiant",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Higiene cai a 1/4 da velocidade normal. Ótimo para viagens e tumbas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "long-distance-friend",
+    "nome": "Amigo de Longa Distância",
+    "nomeEn": "Long Distance Friend",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Relacionamentos não caem com o tempo sem contato.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "mid-life-crisis",
+    "nome": "Crise da Meia Idade",
+    "nomeEn": "Mid-Life Crisis",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais (não Plumbots)",
+    "efeito": "Escolhe novos traços para o Sim.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "super-green-thumb",
+    "nome": "Superdom da Jardinagem",
+    "nomeEn": "Super Green Thumb",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Plantas e colheitas saem um nível de qualidade acima.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "hardly-hungry",
+    "nome": "Dificilmente com Fome",
+    "nomeEn": "Hardly Hungry",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 25000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Fome cai a 1/4 da velocidade normal.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "body-sculptor",
+    "nome": "Escultor de Corpo",
+    "nomeEn": "Body Sculptor",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 30000,
+    "tipo": "objeto",
+    "paraQuem": "Adolescente ou mais (não Plumbots)",
+    "efeito": "Aparelho que ajusta gordura e músculo. Às vezes falha.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "acclaimed-author",
+    "nome": "Autoria Aclamada",
+    "nomeEn": "Acclaimed Author",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 30000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Livros escritos rendem mais direitos autorais.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "extra-creative",
+    "nome": "Ultracriativo",
+    "nomeEn": "Extra Creative",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 30000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Pinturas valem mais e saem obras-primas com mais frequência.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "collection-helper",
+    "nome": "Assistente de Coleções",
+    "nomeEn": "Collection Helper",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 40000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Marca no mapa onde estão pedras, gemas, insetos, sementes e peixes.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "food-replicator",
+    "nome": "Replicador de Comida",
+    "nomeEn": "Food Replicator",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 50000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Guarda pratos prontos para copiar depois sem cozinhar. Pode ser vendido por até §10.000.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "moodlet-manager",
+    "nome": "Gerenciador de Humor",
+    "nomeEn": "Moodlet Manager",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 60000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Remove efeitos negativos e neutros (às vezes falha e dá um choque). Também ajuda vampiros, zumbis e quem tem a maldição da múmia.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "teleportation-pad",
+    "nome": "Esteira de Teletransporte",
+    "nomeEn": "Teleportation Pad",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "custo": 75000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Teletransporta para qualquer lugar do mapa; volta pelo celular. Às vezes erra o destino.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "inappropriate-but-in-a-good-way",
+    "nome": "Inconveniente, mas Nem Tanto",
+    "nomeEn": "Inappropriate but in a Good Way",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Pode usar cama, geladeira etc. na casa dos outros sem ser repreendido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "jetsetter",
+    "nome": "Viajante de Elite",
+    "nomeEn": "Jetsetter",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Viagens 25% mais baratas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "eye-candy",
+    "nome": "Atração Visual",
+    "nomeEn": "Eye Candy",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "O Sim brilha e quem está perto ganha um efeito positivo.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "change-of-taste",
+    "nome": "Mudança de Gosto",
+    "nomeEn": "Change of Taste",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Escolhe de novo comida, música e cor favoritas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "prepared-traveler",
+    "nome": "Viajante Preparado",
+    "nomeEn": "Prepared Traveler",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "+3 dias em toda viagem para cada Sim do grupo que tiver a recompensa.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado",
+    "dica": "Junto com o Certificado de Parceria (+3 dias por país), é a forma de passar do limite do visto."
+  },
+  {
+    "id": "no-jealousy",
+    "nome": "Nada de Ciúmes",
+    "nomeEn": "No Jealousy",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Flertar na frente do parceiro não causa ciúme. Parou de funcionar depois de Gerações.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "stone-hearted",
+    "nome": "Coração de Pedra",
+    "nomeEn": "Stone Hearted",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Sem efeitos tristes por morte, término ou perda de amizade.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "no-bills-ever",
+    "nome": "Nada de Contas",
+    "nomeEn": "No Bills Ever",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "A casa nunca mais recebe contas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "learned-relic-hunter",
+    "nome": "Caçador de Relíquias Experiente",
+    "nomeEn": "Learned Relic Hunter",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Relíquias achadas em escavações e tumbas valem mais.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "carefree",
+    "nome": "Sem Preocupações",
+    "nomeEn": "Carefree",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Diversão sobe 25% mais rápido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "meditative-trance-sleep",
+    "nome": "Transe Meditativo",
+    "nomeEn": "Meditative Trance Sleep",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "custo": 30000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Dormir recupera energia mais rápido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A wiki em inglês diz 25% mais rápido; a SnootySims diz 20%."
+  },
+  {
+    "id": "professional-simoleon-booster",
+    "nome": "Amplificador de Simoleons de Profissão",
+    "nomeEn": "Professional Simoleon Booster",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Mais dinheiro por trabalho concluído nas profissões autônomas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "efficient-inventor",
+    "nome": "Inventor Eficiente",
+    "nomeEn": "Efficient Inventor",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Invenções gastam menos sucata e ficam prontas mais rápido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "entrepreneurial-mindset",
+    "nome": "Mente Empreendedora",
+    "nomeEn": "Entrepreneurial Mindset",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Muito mais chance de promoção.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "suave-seller",
+    "nome": "Vendedor Veterano",
+    "nomeEn": "Suave Seller",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Vende por mais nas lojas e na loja de consignação.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "artisan-crafter",
+    "nome": "Artesão Hábil",
+    "nomeEn": "Artisan Crafter",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Invenções e esculturas valem mais.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "fireproof-homestead",
+    "nome": "Lar à Prova de Fogo",
+    "nomeEn": "Fireproof Homestead",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "custo": 30000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "A casa nunca pega fogo, nem com piromaníacos.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "my-best-friend",
+    "nome": "Meu Melhor Amigo",
+    "nomeEn": "My Best Friend",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "custo": 40000,
+    "tipo": "outro",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Um SimRobô entra na família como melhor amigo do Sim.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "the-hustler",
+    "nome": "Jogador de Bar",
+    "nomeEn": "The Hustler",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Ganha mais nos jogos de bar (dardos, pebolim, shuffleboard).",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "watering-hole-regular",
+    "nome": "Freguês Pé-Sujo",
+    "nomeEn": "Watering Hole Regular",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 7500,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais (não Plumbots)",
+    "efeito": "50% de desconto em comida e bebida nos bares.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "the-next-big-thing",
+    "nome": "Musicista Promissor",
+    "nomeEn": "The Next Big Thing",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Ganha mais nos shows com a banda.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A wiki em português cita 7.500 pontos; a wiki em inglês e a SnootySims, 10.000."
+  },
+  {
+    "id": "excellent-groupie",
+    "nome": "Companheiro Excelente",
+    "nomeEn": "Excellent Groupie",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Saídas em grupo fazem mais sucesso.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "master-of-seduction",
+    "nome": "Mestre da Sedução",
+    "nomeEn": "Master of Seduction",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Quase toda interação romântica é aceita.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "better-mixologist",
+    "nome": "Mixólogo Melhor",
+    "nomeEn": "Better Mixologist",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Drinques de qualidade melhor.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "always-on-the-list",
+    "nome": "Sempre na Lista",
+    "nomeEn": "Always on the List",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 17500,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Entra em qualquer bar, clube ou lounge sem ser celebridade.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "map-to-the-stars",
+    "nome": "Mapa das Estrelas",
+    "nomeEn": "Map to the Stars",
+    "oficial": true,
+    "expansao": [
+      "CN"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Mostra no mapa onde moram e onde estão as celebridades.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "hover-bed",
+    "nome": "Cama Flutuante",
+    "nomeEn": "Hover Bed",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 20000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Cama excelente que dá efeitos positivos extras ao dormir.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "clean-slate",
+    "nome": "Ficha Limpa",
+    "nomeEn": "Clean Slate",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 25000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Apaga o histórico do relacionamento atual e a má reputação amorosa.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "super-nanny",
+    "nome": "Superbabá",
+    "nomeEn": "Super Nanny",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 25000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Crianças obedecem mais na profissão de babá/creche.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "inheritance",
+    "nome": "Herança",
+    "nomeEn": "Inheritance",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 30000,
+    "tipo": "outro",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Recebe entre §30.000 e §40.000 na hora.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "above-reproach",
+    "nome": "Acima de Reprovações",
+    "nomeEn": "Above Reproach",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 35000,
+    "tipo": "atributo",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Muito menos chance de ser pego traindo ou de ganhar má reputação.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "clone-voucher",
+    "nome": "Vale-Clone",
+    "nomeEn": "Clone Voucher",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 45000,
+    "tipo": "objeto",
+    "paraQuem": "Jovem adulto (humano ou alienígena)",
+    "efeito": "Troque no laboratório de ciências por um clone criança do Sim. A casa não pode estar cheia.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "motive-mobile",
+    "nome": "Veículo Motivador",
+    "nomeEn": "Motive Mobile",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 45000,
+    "tipo": "objeto",
+    "paraQuem": "Jovem adulto ou mais",
+    "efeito": "Carro que enche todas as necessidades durante o trajeto e leva a família toda.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "age-freeze-potion",
+    "nome": "Poção de Congelamento de Idade",
+    "nomeEn": "Age Freeze Potion",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 65000,
+    "tipo": "objeto",
+    "paraQuem": "Adolescente ou mais (não Plumbots)",
+    "efeito": "Quem bebe para de envelhecer.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "young-again-potion",
+    "nome": "Poção de Juventude",
+    "nomeEn": "Young Again Potion",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "custo": 70000,
+    "tipo": "objeto",
+    "paraQuem": "Jovem adulto ou mais (não Plumbots)",
+    "efeito": "Volta o Sim ao primeiro dia de jovem adulto.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "raised-by-wolves",
+    "nome": "Criado por Lobos",
+    "nomeEn": "Raised by Wolves",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (Sims)",
+    "efeito": "A necessidade Social sobe mais rápido brincando com animais.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "animal-expert",
+    "nome": "Especialista em Animais",
+    "nomeEn": "Animal Expert",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 25000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (Sims)",
+    "efeito": "Cães, gatos e cavalos da casa vivem bem mais; bichos pequenos morrem menos.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "vomit-machine",
+    "nome": "Máquina de Vômito",
+    "nomeEn": "Vomit Machine",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 1500,
+    "tipo": "atributo",
+    "paraQuem": "Cão ou gato",
+    "efeito": "O bicho pode vomitar quando você mandar.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "best-behavior",
+    "nome": "Ótimo Comportamento",
+    "nomeEn": "Best Behavior",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 2500,
+    "tipo": "atributo",
+    "paraQuem": "Cão ou gato",
+    "efeito": "Nunca mais arranha móveis, revira lixo ou faz arte por conta própria.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "never-nauseous",
+    "nome": "Imune a Náusea",
+    "nomeEn": "Never Nauseous",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 2500,
+    "tipo": "atributo",
+    "paraQuem": "Cão ou gato",
+    "efeito": "Nunca fica enjoado nem vomita.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "fearless-foals",
+    "nome": "Filhotes Destemidos",
+    "nomeEn": "Fearless Foals",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 2500,
+    "tipo": "atributo",
+    "paraQuem": "Cavalo",
+    "efeito": "Potros ficam longe da mãe sem ficarem tristes.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "steel-bladder-for-pets",
+    "nome": "Bexiga de Aço para Animais de Estimação",
+    "nomeEn": "Steel Bladder for Pets",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 4000,
+    "tipo": "atributo",
+    "paraQuem": "Cão, gato ou cavalo",
+    "efeito": "A necessidade Bexiga do bicho nunca cai.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "lucky-mount",
+    "nome": "Montaria da Sorte",
+    "nomeEn": "Lucky Mount",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 4000,
+    "tipo": "atributo",
+    "paraQuem": "Cavalo",
+    "efeito": "Vai melhor nas competições equestres.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "atomic-grazer",
+    "nome": "Pastoreio Atômico",
+    "nomeEn": "Atomic Grazer",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 4000,
+    "tipo": "atributo",
+    "paraQuem": "Cavalo",
+    "efeito": "Pasta em qualquer lugar.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "friend-of-the-herd",
+    "nome": "Amigo da Ninhada",
+    "nomeEn": "Friend of the Herd",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 4000,
+    "tipo": "atributo",
+    "paraQuem": "Cavalo",
+    "efeito": "Cavalos selvagens (e até unicórnios) aparecem no seu lote.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "fertility-treatment-for-pets",
+    "nome": "Tratamento de Fertilidade para Animais",
+    "nomeEn": "Fertility Treatment for Pets",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Cão ou gato",
+    "efeito": "Ninhadas maiores.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "beloved-animal",
+    "nome": "Animal Querido",
+    "nomeEn": "Beloved Animal",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Cão, gato ou cavalo",
+    "efeito": "Social sobe mais rápido com humanos.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "desert-pony",
+    "nome": "Pônei do Deserto",
+    "nomeEn": "Desert Pony",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Cavalo",
+    "efeito": "A sede do cavalo cai mais devagar.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "gardener-s-delight",
+    "nome": "Delírio do Jardineiro",
+    "nomeEn": "Gardener's Delight",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Cavalo",
+    "efeito": "O adubo da baia sai sempre na melhor qualidade.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "equine-zen",
+    "nome": "Zen Equino",
+    "nomeEn": "Equine Zen",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 6000,
+    "tipo": "atributo",
+    "paraQuem": "Cavalo",
+    "efeito": "A necessidade Exercício enche bem mais rápido.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "alpha-pet",
+    "nome": "Animal Alfa",
+    "nomeEn": "Alpha Pet",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 7500,
+    "tipo": "atributo",
+    "paraQuem": "Cão ou gato",
+    "efeito": "Caça melhor e acha colecionáveis mais valiosos.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "attitude-adjustment",
+    "nome": "Ajuste de Comportamento",
+    "nomeEn": "Attitude Adjustment",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 7500,
+    "tipo": "atributo",
+    "paraQuem": "Cão, gato ou cavalo",
+    "efeito": "Escolhe novos traços para o bicho.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "super-smart-pet",
+    "nome": "Animal de Estimação Superesperto",
+    "nomeEn": "Super Smart Pet",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 7500,
+    "tipo": "atributo",
+    "paraQuem": "Cão, gato ou cavalo",
+    "efeito": "Aprende truques e habilidades mais rápido; elogios e broncas funcionam melhor.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "pet-hygienator",
+    "nome": "Higienizador de Animais",
+    "nomeEn": "Pet Hygienator",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 10000,
+    "tipo": "objeto",
+    "paraQuem": "Cão ou gato",
+    "efeito": "Limpa o bicho e acaba com as pulgas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "super-swank-pet-bed",
+    "nome": "Cama para Animais Supervanglória",
+    "nomeEn": "Super Swank Pet Bed",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 10000,
+    "tipo": "objeto",
+    "paraQuem": "Cão ou gato",
+    "efeito": "Cama de luxo para o bicho.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "celestial-salt-lick",
+    "nome": "Depósito de Sal Celeste",
+    "nomeEn": "Celestial Salt Lick",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 10000,
+    "tipo": "objeto",
+    "paraQuem": "Cavalo",
+    "efeito": "Enche fome e sede e dá um efeito positivo forte.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "self-cleaning-box-stall",
+    "nome": "Estábulo Autolimpante",
+    "nomeEn": "Self Cleaning Box Stall",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 12500,
+    "tipo": "objeto",
+    "paraQuem": "Cavalo",
+    "efeito": "Baia que nunca precisa ser limpa.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "clone-voucher-for-pets",
+    "nome": "Vale-Clone para Animais de Estimação",
+    "nomeEn": "Clone Voucher for Pets",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 15000,
+    "tipo": "objeto",
+    "paraQuem": "Cão, gato ou cavalo",
+    "efeito": "Troque no laboratório por um clone filhote do bicho.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "bottomless-pet-bowl",
+    "nome": "Tigela Sem Fundo para Animais",
+    "nomeEn": "Bottomless Pet Bowl",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 15000,
+    "tipo": "objeto",
+    "paraQuem": "Cão ou gato",
+    "efeito": "Tigela que se enche sozinha com comida boa.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "young-again-potion-for-pets",
+    "nome": "Poção de Juventude para Animais de Estimação",
+    "nomeEn": "Young Again Potion for Pets",
+    "oficial": true,
+    "expansao": [
+      "PE"
+    ],
+    "custo": 20000,
+    "tipo": "objeto",
+    "paraQuem": "Cão, gato ou cavalo",
+    "efeito": "Rejuvenesce o bicho. Fica no inventário do Sim.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "SnootySims: Sims 3 Lifetime Rewards",
+        "url": "https://snootysims.com/wiki/sims-3/sims-3-lifetime-rewards/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "engaging",
+    "nome": "Encantador",
+    "nomeEn": "Engaging",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Acertos no palco rendem mais e erros pesam menos; mais chance de shows.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "that-was-deliberate",
+    "nome": "Aquilo Foi de Propósito",
+    "nomeEn": "That Was Deliberate",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais (não Plumbots)",
+    "efeito": "O público quase não percebe os erros no palco.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "perfect-host",
+    "nome": "Anfitrião Perfeito",
+    "nomeEn": "Perfect Host",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Mais dinheiro e pontos ao hospedar pelo SimPort. O SimPort era online e não funciona mais.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "fearless-voyager",
+    "nome": "Viajante Destemido",
+    "nomeEn": "Fearless Voyager",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Turnês pelo SimPort rendem mais. O SimPort era online e não funciona mais.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "extraordinaire-inator",
+    "nome": "Extraordinareador",
+    "nomeEn": "ExtraordinAIRe-Inator",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "custo": 20000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Objeto de parede: meditar 45 minutos na frente dá um efeito positivo de energia.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "born-to-cook",
+    "nome": "Nascido para Cozinhar",
+    "nomeEn": "Born to Cook",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Toda comida sai um nível de qualidade acima.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "dusty-old-lamp",
+    "nome": "Lâmpada Velha e Empoeirada",
+    "nomeEn": "Dusty Old Lamp",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "custo": 30000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Esfregue para ganhar um gênio e seus desejos.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "flying-vacuum",
+    "nome": "Aspirador Voador",
+    "nomeEn": "Flying Vacuum",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "custo": 10000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Transporte voador que também treina a habilidade oculta de voar de vassoura.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "alpha-wolf",
+    "nome": "Lobo Alfa",
+    "nomeEn": "Alpha Wolf",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Lobisomem, criança ou mais",
+    "efeito": "Libera o Uivo Aterrorizante e faz a Mordida Amaldiçoada nunca falhar.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "magic-hands",
+    "nome": "Mãos Mágicas",
+    "nomeEn": "Magic Hands",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "custo": 20000,
+    "tipo": "atributo",
+    "paraQuem": "Bruxa, adolescente ou mais",
+    "efeito": "Lança feitiços só com as mãos, sem varinha, gastando menos magia. Um feitiço ainda pode falhar sem fazer nada, mas nunca sai pela culatra contra a bruxa.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A descrição do jogo promete que os feitiços nunca falham. A wiki em inglês (página de recompensas) diz que ainda podem falhar sem efeito, só que nunca se voltam contra quem lança; a página de bruxas da mesma wiki e o guia do Carl repetem a promessa do jogo."
+  },
+  {
+    "id": "immortal",
+    "nome": "Imortal",
+    "nomeEn": "Immortal",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "custo": 30000,
+    "tipo": "atributo",
+    "paraQuem": "Vampiro, jovem adulto ou mais",
+    "efeito": "Para de envelhecer e não sofre mais com o sol.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "king-queen-of-the-fae",
+    "nome": "Rei/Rainha das Fadas",
+    "nomeEn": "King/Queen of the Fae",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "custo": 30000,
+    "tipo": "atributo",
+    "paraQuem": "Fada, jovem adulto ou mais",
+    "efeito": "Muda as asas quando quiser, chama fadas amigas e gasta menos magia.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "philosopher-s-stone",
+    "nome": "Pedra Filosofal",
+    "nomeEn": "Philosopher's Stone",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "custo": 40000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Transforma objetos em ouro e traz fantasmas para a família. Cuidado: pode matar Sims.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "competitive-eater",
+    "nome": "Competidor Comilão",
+    "nomeEn": "Competitive Eater",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Não fica enjoado nem empanturrado em competições de comida.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "festival-frequenter",
+    "nome": "Frequentador de Feiras",
+    "nomeEn": "Festival Frequenter",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Mais ingressos e descontos nos festivais, e um efeito positivo lá dentro.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "simmunity",
+    "nome": "Simunidade",
+    "nomeEn": "Simmunity",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 7500,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Imune a gripe, alergia e enjoo.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "all-weather-champion",
+    "nome": "Campeão das Estações",
+    "nomeEn": "All Weather Champion",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Habilidades secretas de esqui, patinação, ferradura e guerra de bolas no máximo.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "immune-to-cold",
+    "nome": "Imune ao Frio",
+    "nomeEn": "Immune To Cold",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Aguenta muito mais o frio antes de congelar.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "immune-to-heat",
+    "nome": "Imune ao Calor",
+    "nomeEn": "Immune To Heat",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 10000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Aguenta o dobro do calor antes de pegar fogo; não se queima no sol.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "the-cloud-inator-9000",
+    "nome": "Nuvenrizador 9000",
+    "nomeEn": "The Cloud-inator 9000",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 30000,
+    "tipo": "objeto",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Raio que solta uma nuvem de chuva ou neve em cima de outro Sim.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "climatron-control-unit",
+    "nome": "Unidade de Controle Climatron",
+    "nomeEn": "Climatron Control Unit",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "custo": 40000,
+    "tipo": "objeto",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Muda o clima na hora (sol, neblina, chuva, neve, granizo).",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      },
+      {
+        "titulo": "Prima Games: Seasons, Lifetime Rewards",
+        "url": "https://primagames.com/eguides/the-sims-3-seasons-eguide/essentials/new-simology/lifetime-rewards"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "jock-influence",
+    "nome": "Influência com Atletas",
+    "nomeEn": "Jock Influence",
+    "oficial": false,
+    "expansao": [
+      "VU"
+    ],
+    "custo": 2000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Ganha bastante influência com o grupo dos atletas.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A wiki em português lista \"Influência com Socialite\" no lugar; a wiki em inglês fala em grupo Jock (atletas). Nome oficial em PT-BR não confirmado."
+  },
+  {
+    "id": "nerd-influence",
+    "nome": "Influência com Nerds",
+    "nomeEn": "Nerd Influence",
+    "oficial": true,
+    "expansao": [
+      "VU"
+    ],
+    "custo": 2000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Ganha bastante influência com o grupo dos nerds.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "rebel-influence",
+    "nome": "Influência com Rebelde",
+    "nomeEn": "Rebel Influence",
+    "oficial": true,
+    "expansao": [
+      "VU"
+    ],
+    "custo": 2000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Ganha bastante influência com o grupo dos rebeldes.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "honorary-degree",
+    "nome": "Diploma Honorário",
+    "nomeEn": "Honorary Degree",
+    "oficial": true,
+    "expansao": [
+      "VU"
+    ],
+    "custo": 50000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Ganha um diploma à sua escolha, com nota B, sem cursar a universidade.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "strong-stomach",
+    "nome": "Estômago Forte",
+    "nomeEn": "Strong Stomach",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "custo": 2000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Muito menos enjoo no mar.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "permanent-mermaid",
+    "nome": "Sereia Permanente",
+    "nomeEn": "Permanent Mermaid",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Sereia, adolescente ou mais",
+    "efeito": "A sereia não precisa mais nadar no mar para continuar sereia.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "lungs-of-steel",
+    "nome": "Pulmões de Aço",
+    "nomeEn": "Lungs of Steel",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais (não sereias nem Plumbots)",
+    "efeito": "Nunca morre por falta de ar no mergulho.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "hotel-mogul",
+    "nome": "Magnata da Hotelaria",
+    "nomeEn": "Hotel Mogul",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "+50% de lucro nos resorts (não soma entre moradores).",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "mermadic-kelp",
+    "nome": "Alga de Sereia",
+    "nomeEn": "Mermadic Kelp",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "custo": 25000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais (não Plumbots)",
+    "efeito": "Transforma o Sim em sereia.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "uncharted-island-map",
+    "nome": "Mapa de Ilha Não Mapeada",
+    "nomeEn": "Uncharted Island Map",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "custo": 25000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Revela a ilha escondida Plunder Cove. Só pode ser comprado em Isla Paradiso.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "friend-of-the-kraken",
+    "nome": "Amigo do Kraken",
+    "nomeEn": "Friend of the Kraken",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "custo": 30000,
+    "tipo": "atributo",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "O Kraken nunca ataca seu barco e ataca os barcos que você mandar.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "portal-immunity",
+    "nome": "Imunidade a Portal",
+    "nomeEn": "Portal Immunity",
+    "oficial": true,
+    "expansao": [
+      "NF"
+    ],
+    "custo": 5000,
+    "tipo": "atributo",
+    "paraQuem": "Criança ou mais (não Plumbots)",
+    "efeito": "Não sofre os enjoos e sustos da viagem no tempo.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "future-sim",
+    "nome": "Sim do Futuro",
+    "nomeEn": "Future Sim",
+    "oficial": true,
+    "expansao": [
+      "NF"
+    ],
+    "custo": 10000,
+    "tipo": "outro",
+    "paraQuem": "Bebê ou mais (não Plumbots)",
+    "efeito": "Ganha o traço oculto Sim do Futuro e um HoloPhone; se adapta melhor a Oasis Landing.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "trait-chip-bundle",
+    "nome": "Pacote de Chips de Traços",
+    "nomeEn": "Trait Chip Bundle",
+    "oficial": true,
+    "expansao": [
+      "NF"
+    ],
+    "custo": 10000,
+    "tipo": "objeto",
+    "paraQuem": "Criança ou mais",
+    "efeito": "Recebe 7 chips de traço aleatórios para Plumbots.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "maintenance-master",
+    "nome": "Mestre da Manutenção",
+    "nomeEn": "Maintenance Master",
+    "oficial": true,
+    "expansao": [
+      "NF"
+    ],
+    "custo": 15000,
+    "tipo": "atributo",
+    "paraQuem": "Plumbot",
+    "efeito": "A necessidade de manutenção do Plumbot nunca cai.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "time-remote-control",
+    "nome": "Controle Remoto do Tempo",
+    "nomeEn": "Time Remote Control",
+    "oficial": true,
+    "expansao": [
+      "NF"
+    ],
+    "custo": 30000,
+    "tipo": "objeto",
+    "paraQuem": "Adolescente ou mais",
+    "efeito": "Troca o futuro de Oasis Landing (utópico, distópico ou normal) quando quiser.",
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lifetime reward",
+        "url": "https://sims.fandom.com/wiki/Lifetime_reward"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa duradoura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_duradoura"
+      }
+    ],
+    "verificacao": "confirmado"
+  }
+]

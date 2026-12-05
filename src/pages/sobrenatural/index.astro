@@ -1,0 +1,152 @@
+---
+import Base from '../../layouts/Base.astro';
+import Selos from '../../components/Selos.astro';
+import Fontes from '../../components/Fontes.astro';
+import Carimbo from '../../components/Carimbo.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/site';
+import quiz from '../../data/sobrenatural/quiz.json';
+
+const estados = await getCollection('estadosDeVida');
+const elixires = (await getCollection('elixires')).sort((a, b) => a.data.nivel - b.data.nivel || a.data.nome.localeCompare(b.data.nome));
+const niveis = [...new Set(elixires.map((e) => e.data.nivel))];
+const resultados = Object.fromEntries(estados.map((e) => [e.id, { nome: e.data.nome, lema: e.data.lema, url: url(`sobrenatural/${e.id}`), completo: e.data.completo }]));
+---
+<Base titulo="Sobrenatural" classe="grimorio" secao="sobrenatural" descricao="Grimório de The Sims 3: vampiros, lobisomens, bruxas, fadas, alquimia e lua cheia.">
+  <section class="heroi" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+    <Carimbo texto="Grimório" subtitulo="Moonlight Falls" icone="lua" tamanho={140} />
+    <div style="flex:1;min-width:16rem">
+      <span class="sobretitulo">Expansão · 2012</span>
+      <h1>Sobrenatural</h1>
+      <p class="lead">Fichas de cada estado de vida: como virar, como voltar a ser humano, poderes, fraquezas e o que acontece na lua cheia. Também tem todas as receitas de alquimia e um quiz.</p>
+      <Selos expansao={['SN']} />
+    </div>
+  </section>
+
+  <ul class="sumario">
+    <li><a href="#fichas">Fichas</a></li>
+    <li><a href="#lua-cheia">Lua cheia</a></li>
+    <li><a href="#alquimia">Alquimia</a></li>
+    <li><a href="#quiz">Quiz</a></li>
+  </ul>
+
+  <h2 id="fichas">Fichas de estado de vida</h2>
+  <div class="grade">
+    {estados.map((e) => (
+      <a class={`cartao ${e.data.completo ? '' : 'em-breve'}`} href={url(`sobrenatural/${e.id}`)} data-exp={e.data.expansao.join(' ')}>
+        <span class="selo-ficha">Ficha</span>
+        <h3>{e.data.nome}</h3>
+        <p class="muted">{e.data.lema}</p>
+        <Selos expansao={e.data.expansao} />
+      </a>
+    ))}
+  </div>
+
+  <h2 id="lua-cheia" class="lua">Lua cheia</h2>
+  <div class="colunas">
+    <div class="cartao">
+      <h3 style="margin-top:0">O ciclo</h3>
+      <p>A lua passa por 8 fases. Por padrão o ciclo dura 6 dias, mas dá para ajustar de 2 a 10 nas opções do jogo, ou até desligar a lua cheia.</p>
+    </div>
+    <div class="cartao">
+      <h3 style="margin-top:0">O que acontece</h3>
+      <ul class="lista-limpa">
+        <li><strong>Lobisomens</strong> se transformam sozinhos até a manhã e ficam com "Lunático" (+40).</li>
+        <li><strong>Bruxas</strong> gastam 50% menos magia e acertam 25% mais feitiços.</li>
+        <li><strong>Fadas</strong> ganham energia com o luar (na lua nova, ficam com fome de luar).</li>
+        <li><strong>Zumbis</strong> aparecem: alguns Sims viram zumbis e andam pela cidade.</li>
+        <li><strong>Fantasmas</strong> surgem em muito maior número.</li>
+        <li><strong>Sims comuns</strong> podem acordar assustados e ganham interações "lunáticas" (abraço e tapa).</li>
+        <li><strong>Pets</strong> ficam agitados.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 id="alquimia">Alquimia: receitas</h2>
+  <p>Os elixires são feitos na estação de alquimia. São 44 receitas, do nível 1 ao 10. Três livros ensinam a maioria: o volume 1 (§50, desde o começo), o 2 (§500, Alquimia 3) e o 3 (§750, Alquimia 6). Sete elixires têm livro de receita próprio, vendido à parte (§75 a §800). Bruxas aprendem Alquimia mais rápido e pagam menos na loja de elixires.</p>
+  <div class="filtros">
+    <label>Nível<select id="filtro-nivel"><option value="">Todos</option>{niveis.map((n) => <option value={n}>Nível {n}</option>)}</select></label>
+    <label>Buscar ingrediente<input type="search" id="filtro-ingrediente" placeholder="ex.: Acônito" /></label>
+  </div>
+  <div class="tabela-rolagem">
+    <table id="tabela-elixires">
+      <thead><tr><th></th><th>Nível</th><th>Elixir</th><th>Ingredientes</th><th>Efeito</th></tr></thead>
+      <tbody>
+        {elixires.map((e) => (
+          <tr data-nivel={e.data.nivel} data-busca={e.data.ingredientes.join(' ').toLowerCase()} data-exp={e.data.expansao.join(' ')}>
+            <td><label class="check"><input type="checkbox" data-check={`elixir/${e.id}`} data-grupo="elixires" aria-label={`Já fiz ${e.data.nome}`} /></label></td>
+            <td class="num">{e.data.nivel}</td>
+            <td><strong>{e.data.nome}</strong><div><Selos expansao={e.data.expansao.filter((c) => c !== 'SN')} oficial={e.data.oficial} /></div></td>
+            <td>{e.data.ingredientes.join(' + ')}</td>
+            <td>{e.data.efeito}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <div class="progresso" data-progresso="elixires" style="margin-top:.8rem">
+    <span>Elixires já feitos</span><div class="barra"><span></span></div><span data-progresso-texto>0/0</span>
+  </div>
+
+  <h2 id="quiz">Quiz: qual sobrenatural combina com você?</h2>
+  <form class="cartao" id="quiz-form">
+    {quiz.perguntas.map((p, i) => (
+      <fieldset class="quiz-pergunta" style="border:0;padding:0;margin:0 0 1.25rem">
+        <legend><strong>{i + 1}. {p.texto}</strong></legend>
+        <div class="quiz-opcoes">
+          {p.opcoes.map((o) => (
+            <label><input type="radio" name={`p${i}`} value={JSON.stringify(o.pontos)} required /> {o.texto}</label>
+          ))}
+        </div>
+      </fieldset>
+    ))}
+    <button class="botao rosa" type="submit">Ver meu resultado</button>
+    <div class="quiz-resultado nota dourada" id="quiz-resultado" aria-live="polite"></div>
+  </form>
+  <script type="application/json" id="quiz-resultados" set:html={JSON.stringify(resultados)} />
+
+  <Fontes titulo="Sobrenatural: alquimia e lua cheia" fontes={[
+    { titulo: 'The Sims Wiki (PT-BR): Alquimia', url: 'https://sims.fandom.com/pt-br/wiki/Alquimia' },
+    { titulo: 'The Sims Wiki: Alchemy (The Sims 3)', url: 'https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)' },
+    { titulo: 'The Sims Wiki: Lunar cycle', url: 'https://sims.fandom.com/wiki/Lunar_cycle' },
+  ]} />
+
+  <script>
+    const nivel = document.getElementById('filtro-nivel') as HTMLSelectElement;
+    const busca = document.getElementById('filtro-ingrediente') as HTMLInputElement;
+    function filtrar() {
+      const n = nivel.value;
+      const b = busca.value.trim().toLowerCase();
+      document.querySelectorAll<HTMLElement>('#tabela-elixires tbody tr').forEach((tr) => {
+        const ok = (!n || tr.dataset.nivel === n) && (!b || tr.dataset.busca!.includes(b));
+        if (ok) tr.removeAttribute('data-oculto-filtro');
+        else tr.setAttribute('data-oculto-filtro', '');
+      });
+    }
+    nivel.addEventListener('change', filtrar);
+    busca.addEventListener('input', filtrar);
+
+    const resultados = JSON.parse(document.getElementById('quiz-resultados')!.textContent!);
+    document.getElementById('quiz-form')!.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const soma: Record<string, number> = {};
+      new FormData(ev.target as HTMLFormElement).forEach((v) => {
+        const pts = JSON.parse(String(v)) as Record<string, number>;
+        for (const [k, p] of Object.entries(pts)) soma[k] = (soma[k] ?? 0) + p;
+      });
+      const [vencedor] = Object.entries(soma).sort((a, b) => b[1] - a[1])[0] ?? [];
+      const r = resultados[vencedor!];
+      const caixa = document.getElementById('quiz-resultado')!;
+      if (!r) return;
+      caixa.innerHTML = '';
+      const t = document.createElement('p');
+      t.innerHTML = `<strong>Você é: ${r.nome}!</strong> ${r.lema}`;
+      const a = document.createElement('a');
+      a.className = 'botao';
+      a.href = r.url;
+      a.textContent = r.completo ? 'Abrir a ficha completa' : 'Ver a ficha (em breve)';
+      caixa.append(t, a);
+      caixa.classList.add('visivel');
+    });
+  </script>
+</Base>

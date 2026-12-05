@@ -1,0 +1,96 @@
+---
+import Base from '../../layouts/Base.astro';
+import Selos from '../../components/Selos.astro';
+import Fontes from '../../components/Fontes.astro';
+import RecompensasUteis from '../../components/RecompensasUteis.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const estados = await getCollection('estadosDeVida');
+  return estados.map((e) => ({ params: { id: e.id }, props: { e } }));
+}
+const { e } = Astro.props;
+const d = e.data;
+---
+<Base titulo={d.nome} classe="grimorio" secao="sobrenatural" descricao={`Ficha de ${d.nome} em The Sims 3: como virar, poderes, fraquezas e lua cheia.`}>
+  <section class="heroi">
+    <div class="migalhas"><a href={url('sobrenatural')}>Sobrenatural</a> / Ficha</div>
+    <span class="selo-ficha">Ficha de estado de vida</span>
+    <h1>{d.nome}</h1>
+    <p class="lead"><em>{d.lema}</em></p>
+    <p>{d.resumo}</p>
+    <Selos expansao={d.expansao} oficial={d.oficial} verificacao={d.verificacao} divergencia={d.divergencia} />
+  </section>
+
+  {!d.completo ? (
+    <>
+      <div class="nota dourada"><strong>Em breve.</strong> Esta ficha completa chega na etapa 2.</div>
+      <p><strong>Lua cheia:</strong> {d.luaCheia}</p>
+    </>
+  ) : (
+    <>
+      <ul class="sumario">
+        <li><a href="#virar">Como virar</a></li><li><a href="#deixar">Como deixar</a></li>
+        <li><a href="#poderes">Poderes</a></li><li><a href="#fraquezas">Fraquezas</a></li>
+        <li><a href="#necessidades">Necessidades</a></li><li><a href="#lua">Lua cheia</a></li><li><a href="#filhos">Filhos</a></li>
+      </ul>
+
+      <div class="colunas">
+        <section class="cartao">
+          <h2 id="virar" style="margin-top:0">Como virar</h2>
+          <ul class="lista-limpa">
+            {d.comoVirar.map((m) => <li data-exp={m.expansao.join(' ')}><strong>{m.metodo}</strong> <Selos expansao={m.expansao} /><p style="margin:.3rem 0 0">{m.detalhes}</p></li>)}
+          </ul>
+        </section>
+        <section class="cartao">
+          <h2 id="deixar" style="margin-top:0">Como deixar de ser</h2>
+          <ul class="lista-limpa">
+            {d.comoDeixar.map((m) => <li data-exp={m.expansao.join(' ')}><strong>{m.metodo}</strong> <Selos expansao={m.expansao} /><p style="margin:.3rem 0 0">{m.detalhes}</p></li>)}
+          </ul>
+        </section>
+      </div>
+
+      <h2 id="poderes">Poderes</h2>
+      <div class="grade">
+        {d.poderes.map((p) => (
+          <div class="cartao" data-exp={p.expansao.join(' ')}>
+            <h3>{p.nome}</h3>
+            <Selos expansao={p.expansao} oficial={p.oficial} />
+            <p style="margin-top:.5rem">{p.descricao}</p>
+            <p class="muted" style="margin:0"><strong>Como liberar:</strong> {p.comoDesbloquear}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="colunas" style="margin-top:2rem">
+        <section class="cartao">
+          <h2 id="fraquezas" style="margin-top:0">Fraquezas</h2>
+          <ul class="lista-limpa">{d.fraquezas.map((f) => <li><strong>{f.titulo}.</strong> {f.detalhes}</li>)}</ul>
+        </section>
+        <section class="cartao">
+          <h2 id="necessidades" style="margin-top:0">Necessidades</h2>
+          <ul class="lista-limpa">{d.necessidades.map((f) => <li><strong>{f.titulo}.</strong> {f.detalhes}</li>)}</ul>
+        </section>
+      </div>
+
+      <h2 id="lua" class="lua">Lua cheia</h2>
+      <p class="nota dourada">{d.luaCheia}</p>
+
+      <h2 id="filhos">Compatibilidade e filhos</h2>
+      <div class="tabela-rolagem">
+        <table>
+          <thead><tr><th>Combinação</th><th>Resultado</th></tr></thead>
+          <tbody>{d.filhos.map((f) => <tr><td><strong>{f.combinacao}</strong></td><td>{f.resultado}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem"><strong>Expectativa de vida:</strong> {d.expectativaDeVida}</p>
+
+      <RecompensasUteis itens={d.recompensasUteis} />
+      {d.dicas.length > 0 && (<><h2>Dicas</h2><ul>{d.dicas.map((t) => <li>{t}</li>)}</ul></>)}
+      <p><a href={url('sobrenatural') + '#alquimia'}>Ver as receitas de alquimia →</a></p>
+    </>
+  )}
+
+  <Fontes titulo={`Ficha: ${d.nome}`} fontes={d.fontes} divergencia={d.divergencia} notas={d.notas} />
+</Base>

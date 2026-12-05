@@ -1,0 +1,2875 @@
+[
+  {
+    "id": "vampiro",
+    "nome": "Vampiro",
+    "nomeEn": "Vampire",
+    "oficial": true,
+    "expansao": [
+      "CN",
+      "SN"
+    ],
+    "completo": true,
+    "lema": "Noites longas, sede eterna e um charme difícil de recusar.",
+    "resumo": "Os vampiros chegaram com Caindo na Noite e ganharam poderes novos em Sobrenatural. Vivem muito mais que os humanos, aprendem rápido à noite e leem mentes. Em troca, trocam a fome pela sede de plasma e sofrem com o sol.",
+    "comoVirar": [
+      {
+        "metodo": "Pedir para ser transformado",
+        "detalhes": "Fique amigo de um vampiro e use \"Pedir para Ser Transformado\", ou espere ele oferecer. Ele recusa se houver mais de 3 não vampiros no cômodo. Depois vêm 3 dias com o efeito \"Mancha Incomum\" e, por fim, a \"Metamorfose Completa\".",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "metodo": "Mordida de Vampiro Engarrafada",
+        "detalhes": "Elixir de Alquimia nível 7: Raiz de Valeriana Vermelha, Hematita e Peixe Vampiro.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Genética",
+        "detalhes": "Filhos de um vampiro nascem vampiros e completam a transformação ao virar jovens adultos.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "metodo": "Fantasma vampiro",
+        "detalhes": "O fantasma de um vampiro ainda consegue transformar Sims vivos. Fantasmas, porém, não podem ser transformados.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "metodo": "Gerenciador de Humor",
+        "detalhes": "Depois de ser transformado por um vampiro, usar \"Curar\" do Gerenciador de Humor (recompensa duradoura) pula os 3 dias de espera e conclui a transformação na hora.",
+        "expansao": [
+          "CN"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Poção antivampirismo",
+        "detalhes": "Comprada no laboratório de ciências por §3.000.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Alquimia nível 7: Flor de Acônito, Orbes Brilhantes e Rubi.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Atenção com crianças",
+        "detalhes": "Crianças vampiras não podem ser curadas antes de virarem jovens adultas.",
+        "expansao": [
+          "CN"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Caçar",
+        "oficial": false,
+        "descricao": "Mostra uma aura térmica e um alvo. Beber do alvo faz a sede parar de cair por um tempo.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "nome": "Ler Mente",
+        "oficial": false,
+        "descricao": "Descobre um traço, a carreira, o signo ou um favorito do outro Sim. Tem tempo de recarga.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "nome": "Fazer o Sim Pensar em Mim",
+        "oficial": false,
+        "descricao": "Faz o alvo pensar no vampiro, abrindo caminho para o romance.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "nome": "Supervelocidade e resistência",
+        "oficial": false,
+        "descricao": "Corre muito rápido e malha sem se cansar.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "nome": "Aprendizado noturno",
+        "oficial": false,
+        "descricao": "Aprende habilidades mais rápido à noite (exceto Culinária e Habilidoso).",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "nome": "Visão noturna",
+        "oficial": false,
+        "descricao": "Enxerga no escuro e não sente medo em cemitérios.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "CN"
+        ]
+      },
+      {
+        "nome": "Olhar Hipnótico e Intimidar",
+        "oficial": false,
+        "descricao": "Interações novas para dominar ou assustar outros Sims.",
+        "comoDesbloquear": "Inato, com Sobrenatural instalado.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Imortal",
+        "oficial": false,
+        "descricao": "O vampiro para de envelhecer, fica imune ao sol e brilha na luz do dia.",
+        "comoDesbloquear": "Recompensa duradoura comprada com pontos de felicidade vitalícia.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Sol",
+        "detalhes": "Ao ar livre durante o dia, o vampiro fica com o efeito \"Esquentando\". Depois de 3 horas ele desmaia e fica 2 dias com \"Sol Demais\": não caça, não lê mentes e a sede cai mais rápido. O contador só corre enquanto ele está do lado de fora de dia."
+      },
+      {
+        "titulo": "Proteção contra o sol",
+        "detalhes": "Protetor Solar Vampiresco (Alquimia 3, dura 12 horas), o guarda-sol de Estações ou a recompensa Imortal."
+      },
+      {
+        "titulo": "Alho",
+        "detalhes": "Comer alho causa enjoo e pode fazer o vampiro desmaiar."
+      },
+      {
+        "titulo": "Sede",
+        "detalhes": "A sede passa por Com Sede, Muita Sede e Sede Enlouquecedora. Se zerar, o vampiro vira cinzas."
+      },
+      {
+        "titulo": "Maldição da Sede",
+        "detalhes": "Uma bruxa pode lançar a maldição da sede, que chega a matar."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Sede no lugar da fome",
+        "detalhes": "Fontes: suco de plasma (CN), suco de laranja de plasma (SN), Fruta de Plasma, sopa de Fruta de Plasma e néctar de Fruta de Plasma (VM)."
+      },
+      {
+        "titulo": "Beber de Sims",
+        "detalhes": "Precisa de permissão e amizade: pulso para amigos, pescoço para parceiros românticos. Quem foi mordido fica 12 horas com \"Enfraquecido\"."
+      },
+      {
+        "titulo": "Fontes arriscadas",
+        "detalhes": "Assaltar o banco de sangue do hospital ou a mercearia dá plasma, mas pode render prisão."
+      },
+      {
+        "titulo": "Descanso",
+        "detalhes": "Dormir em cama ou altar de vampiro dá o efeito \"Dormiu como um Morto\". À noite, ganha \"Vigor Noturno\" (+15)."
+      }
+    ],
+    "luaCheia": "Não há efeito próprio dos vampiros na lua cheia. Valem os efeitos gerais da noite: mais fantasmas, Sims virando zumbis e interações lunáticas.",
+    "filhos": [
+      {
+        "combinacao": "Vampiro + humano",
+        "resultado": "O filho nasce vampiro e completa a transformação como jovem adulto."
+      },
+      {
+        "combinacao": "Vampiro + vampiro",
+        "resultado": "Vampiro. Adolescentes com dois pais vampiros aprendem habilidades ainda mais rápido."
+      },
+      {
+        "combinacao": "Vampiro + fantasma",
+        "resultado": "Pode nascer vampiro, fantasma ou com as duas características."
+      },
+      {
+        "combinacao": "Vampiro + lobisomem",
+        "resultado": "Só aparecem híbridos por falha do jogo; o resultado normal não é confirmado."
+      }
+    ],
+    "expectativaDeVida": "5 vezes mais longa nas fases jovem adulto e adulto.",
+    "dicas": [
+      "Sims próximos ficam com o efeito \"Caçado\" (-10), exceto os Bravios, Audaciosos ou Malvados.",
+      "Se o vampiro for celebridade, morder alguém em público vira escândalo.",
+      "Bares de vampiro: Plasma 501 (Bridgeport) e Red Velvet Lounge (Sobrenatural).",
+      "Desejo duradouro de Sobrenatural \"Transformar a Cidade\": beber de 20 Sims e transformar 5."
+    ],
+    "quiz": [
+      "noite",
+      "charme",
+      "imortalidade",
+      "mente"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Vampire (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Vampire_(The_Sims_3)"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Os nomes dos poderes e efeitos são traduções nossas.",
+    "recompensasUteis": [
+      {
+        "id": "immortal",
+        "porque": "Para de envelhecer e o sol deixa de fazer mal."
+      },
+      {
+        "id": "moodlet-manager",
+        "porque": "Usado em quem está virando vampiro, conclui a transformação na hora."
+      },
+      {
+        "id": "age-freeze-potion",
+        "porque": "Outra forma de parar de envelhecer, para quem não é vampiro."
+      }
+    ]
+  },
+  {
+    "id": "lobisomem",
+    "nome": "Lobisomem",
+    "nomeEn": "Werewolf",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "completo": true,
+    "lema": "Selvagem na lua cheia, leal à matilha o mês inteiro.",
+    "resumo": "Os lobisomens de Sobrenatural se transformam na lua cheia ou quando ficam com raiva. Ganham força com a habilidade oculta Licantropia, que libera caçadas, a Mordida Amaldiçoada e o controle da transformação.",
+    "comoVirar": [
+      {
+        "metodo": "Mordida Amaldiçoada",
+        "detalhes": "Um lobisomem transformado, com Licantropia 3, morde um Sim que já foi cumprimentado. O alvo pode se defender com um jornal; Sims Bravios são imunes. Com a recompensa Lobo Alfa a mordida nunca falha. A transformação acontece 2 dias depois, ou na lua cheia se a mordida for perto dela.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Maldição de Lobisomem Engarrafada",
+        "detalhes": "Alquimia nível 8: Flor de Acônito, Pedra da Lua e Prata. Às vezes aparece à venda na loja de consignação de elixires ou na Elixires e Miudezas do Aleister.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Genética",
+        "detalhes": "Filhos de lobisomens podem herdar o estado de vida.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Alquimia nível 7: Flor de Acônito, Orbes Brilhantes e Rubi.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Pedido do parceiro",
+        "detalhes": "Um parceiro romântico pode pedir para o lobisomem abandonar os poderes, numa oportunidade especial.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Caçar colecionáveis",
+        "oficial": false,
+        "descricao": "Transformado, o lobisomem fareja e traz colecionáveis.",
+        "comoDesbloquear": "Licantropia 2.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Mordida Amaldiçoada",
+        "oficial": false,
+        "descricao": "Transforma outros Sims em lobisomens.",
+        "comoDesbloquear": "Licantropia 3.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Caçar itens específicos",
+        "oficial": false,
+        "descricao": "Escolhe o tipo de colecionável a procurar.",
+        "comoDesbloquear": "Licantropia 6.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Controle da transformação",
+        "oficial": false,
+        "descricao": "Escolhe quando e onde se transformar e fica menos propenso a virar lobo de raiva.",
+        "comoDesbloquear": "Licantropia 8.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "O melhor da espécie",
+        "oficial": false,
+        "descricao": "Até 4 colecionáveis por caçada; mordidas e uivos falham menos à noite.",
+        "comoDesbloquear": "Licantropia 10.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Atleta nato",
+        "oficial": false,
+        "descricao": "Aprende Atlético mais rápido, gasta energia mais devagar e corre rápido.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Matilha e uivo",
+        "oficial": false,
+        "descricao": "Pode formar uma matilha (vira o alfa), uivar para a lua à noite e treinar luta.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Uivo Aterrorizante",
+        "oficial": false,
+        "descricao": "Assusta os Sims ao redor.",
+        "comoDesbloquear": "Recompensa duradoura Lobo Alfa.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Raiva e humor baixo",
+        "detalhes": "Pode se transformar sem querer quando está com raiva ou com humor ruim. O efeito \"Mudança Feroz\" impede de voltar à forma humana."
+      },
+      {
+        "titulo": "Limitações",
+        "detalhes": "Grávidas não se transformam. Não caça quando está Exausto. Não patina e não usa arranhador."
+      },
+      {
+        "titulo": "Fome depois da transformação",
+        "detalhes": "A fome despenca logo após virar lobo."
+      },
+      {
+        "titulo": "Bagunça",
+        "detalhes": "Arranha móveis e revira lixo (a menos que seja Ordeiro ou Correto)."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Necessidades humanas",
+        "detalhes": "Tem as mesmas necessidades de um humano. Come carne crua e alguns peixes."
+      },
+      {
+        "titulo": "Licantropia",
+        "detalhes": "Habilidade oculta de 1 a 10. Sobe caçando e uivando."
+      }
+    ],
+    "luaCheia": "Transformação automática até a manhã seguinte e o efeito \"Lunático\" (+40). Assusta os Sims próximos.",
+    "filhos": [
+      {
+        "combinacao": "Lobisomem + outro estado de vida",
+        "resultado": "50% de chance de nascer lobisomem."
+      },
+      {
+        "combinacao": "Lobisomem + lobisomem",
+        "resultado": "100% lobisomem."
+      },
+      {
+        "combinacao": "Fases",
+        "resultado": "Bebês uivam e arranham; a transformação começa na infância; os poderes completos chegam na adolescência."
+      }
+    ],
+    "expectativaDeVida": "1,5 vez mais longa que a de um humano.",
+    "dicas": [
+      "Treine Licantropia caçando toda noite: no nível 8 você controla quando se transformar.",
+      "Deixe comida pronta antes da lua cheia, porque a fome cai rápido depois da transformação.",
+      "Sims Bravios são imunes à Mordida Amaldiçoada."
+    ],
+    "quiz": [
+      "natureza",
+      "lealdade",
+      "lua",
+      "forca"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Werewolf",
+        "url": "https://sims.fandom.com/wiki/Werewolf"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Lobisomem",
+        "url": "https://sims.fandom.com/pt-br/wiki/Lobisomem"
+      },
+      {
+        "titulo": "The Sims Wiki: Lunar cycle",
+        "url": "https://sims.fandom.com/wiki/Lunar_cycle"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Os nomes dos poderes e efeitos são traduções nossas.",
+    "recompensasUteis": [
+      {
+        "id": "alpha-wolf",
+        "porque": "Uivo Aterrorizante e Mordida Amaldiçoada que nunca falha."
+      },
+      {
+        "id": "hardly-hungry",
+        "porque": "Ajuda com a fome que despenca depois de virar lobo."
+      }
+    ]
+  },
+  {
+    "id": "bruxa",
+    "nome": "Bruxa/Bruxo",
+    "nomeEn": "Witch",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "completo": true,
+    "lema": "Varinha na mão, vassoura na garagem e uma maldição guardada para quem merece.",
+    "resumo": "Bruxas parecem Sims comuns, mas carregam uma varinha e uma barra de magia. Começam só conjurando maçãs e brincando com magia; com a prática da habilidade oculta de Feitiços chegam a congelar Sims, encantar necessidades, amaldiçoar inimigos e até trazer mortos de volta como zumbis. Não vivem mais que os humanos.",
+    "comoVirar": [
+      {
+        "metodo": "Criar um Sim",
+        "detalhes": "Escolha Bruxa em \"Tipos Sobrenaturais\", na aba Básico.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Elixir de bruxa",
+        "detalhes": "Beber (ou jogar em alguém) a Garrafa de Poção de Bruxo. Às vezes aparece à venda na loja de elixires (cerca de §2.000); com Alquimia 9 dá para fazer na estação de alquimia.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Genética",
+        "detalhes": "Filho de bruxa com não bruxa tem 50% de chance de nascer bruxo; filho de duas bruxas sempre nasce bruxo. Clones de bruxas também são bruxas.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Alquimia nível 7: Flor de Acônito, Orbes Brilhantes e Rubi. Cura quem bebe ou quem leva o frasco na cara.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Pedido do par romântico",
+        "detalhes": "O par romântico pode pedir para a bruxa abandonar a magia. Aceito, abre uma oportunidade: ela vai à Câmara da Antiguidade (ou ao laboratório de ciências) e volta humana.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Conjurar Maçã e Brincar com Magia",
+        "nomeEn": "Conjure Apple / Play with Magic",
+        "oficial": true,
+        "descricao": "Maçã no inventário e diversão para a bruxa. Bruxas malvadas podem conjurar maçã envenenada, que faz quem come desmaiar.",
+        "comoDesbloquear": "Nível 0.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Chuva Enfeitiçada",
+        "nomeEn": "Bewitching Rain",
+        "oficial": false,
+        "descricao": "Usada na pedra do clima: faz os Sims por perto dançarem na chuva. Se falhar, cai um raio.",
+        "comoDesbloquear": "Nível 0.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Encanto da Boa Sorte",
+        "nomeEn": "Good Luck Charm",
+        "oficial": true,
+        "descricao": "Dá o efeito \"Dia de Sorte\" ao alvo.",
+        "comoDesbloquear": "Nível 1.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Ritual de Conversão",
+        "nomeEn": "Conversion Ritual",
+        "oficial": true,
+        "descricao": "Transforma um colecionável (fruta, peixe, gema, inseto…) em outro. Precisa de uma mesa ou bancada.",
+        "comoDesbloquear": "Nível 1.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Bola de Fogo e Bola de Gelo",
+        "nomeEn": "Fire Blast / Ice Blast",
+        "oficial": true,
+        "descricao": "Fogo chamusca (e pode incendiar) o alvo; gelo deixa com muito frio ou congela por 2 horas. Uma desfaz o efeito da outra.",
+        "comoDesbloquear": "Nível 2.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Aprimorar Magicamente",
+        "nomeEn": "Magical Upgrade",
+        "oficial": true,
+        "descricao": "Aprimora objetos como um Sim habilidoso, sem treinar Habilidoso. Também transforma guarda-roupas grandes em portais mágicos (aventuras de texto com prêmios).",
+        "comoDesbloquear": "Nível 3.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Duelo de Feitiços",
+        "nomeEn": "Spellcasting Duel",
+        "oficial": true,
+        "descricao": "Desafia outra bruxa de nível 3 ou mais. Vence quem tem mais habilidade; o resultado dá efeito de humor por 3 horas.",
+        "comoDesbloquear": "Nível 3.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Encanto do Amor",
+        "nomeEn": "Love Charm",
+        "oficial": true,
+        "descricao": "O próximo Sim que falar com o alvo vira interesse romântico dele.",
+        "comoDesbloquear": "Nível 4.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Maldição Transformar em Sapo",
+        "nomeEn": "Toadification Curse",
+        "oficial": true,
+        "descricao": "Transforma um Sim comum em sapo. Só funciona em humanos. Um beijo desfaz.",
+        "comoDesbloquear": "Nível 4.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Maldição da Assombração",
+        "nomeEn": "Haunting Curse",
+        "oficial": true,
+        "descricao": "Um fantasma persegue o alvo por 2 dias e o deixa assustado.",
+        "comoDesbloquear": "Nível 5. A partir deste nível as animações de magia ficam mais elaboradas.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Encantos de Fome, Banheiro e Higiene",
+        "nomeEn": "Hunger / Bladder / Hygiene Charms",
+        "oficial": true,
+        "descricao": "Enchem a necessidade escolhida do alvo. Em vampiros existe também o encanto da sede.",
+        "comoDesbloquear": "Nível 6.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Maldições de Fome, Banheiro e Higiene",
+        "nomeEn": "Hunger / Bladder / Hygiene Curses",
+        "oficial": true,
+        "descricao": "Esvaziam a necessidade do alvo. A da sede, em vampiros, pode matar.",
+        "comoDesbloquear": "Nível 7.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Encanto do Sol",
+        "nomeEn": "Sunlight Charm",
+        "oficial": true,
+        "descricao": "Efeito \"Banhado pela Luz do Sol\": cura zumbis, sapos, a peste, a maldição da múmia e alergias, e protege de vampiros.",
+        "comoDesbloquear": "Nível 8.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Maldição da Peste",
+        "nomeEn": "Pestilence Curse",
+        "oficial": true,
+        "descricao": "O alvo fica doente; se não for curado em 1 dia, pega a praga (-30 por 2 dias) e pode contaminar outros. Mel, pimenta ou o Encanto do Sol curam.",
+        "comoDesbloquear": "Nível 8.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Ritual de Restauração",
+        "nomeEn": "Restoration Ritual",
+        "oficial": true,
+        "descricao": "Limpa e conserta o lote inteiro e desarma pegadinhas.",
+        "comoDesbloquear": "Nível 9.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Ritual de Reanimação",
+        "nomeEn": "Reanimation Ritual",
+        "oficial": true,
+        "descricao": "Usado numa lápide ou urna, traz o Sim de volta como zumbi (não funciona com crianças).",
+        "comoDesbloquear": "Nível 10.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Feitiços falham",
+        "detalhes": "Todo feitiço pode sair ao contrário, mais ainda com magia baixa, varinha simples ou pouca habilidade. Alguns erros são graves: falhar na Maldição da Assombração mata a bruxa, e falhar no Ritual de Reanimação a transforma em zumbi por 6 horas."
+      },
+      {
+        "titulo": "Magia esgotada",
+        "detalhes": "Com a barra em 50% aparece um aviso; em 25%, um efeito negativo. Zerada, a magia para de recarregar por várias horas (veja a divergência)."
+      },
+      {
+        "titulo": "Sem varinha, sem feitiço",
+        "detalhes": "Só Conjurar Maçã funciona sem varinha, a menos que a bruxa tenha a recompensa Mãos Mágicas."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "As mesmas de um humano",
+        "detalhes": "Fome, energia, banheiro e o resto continuam iguais."
+      },
+      {
+        "titulo": "Recarregar a magia",
+        "detalhes": "A barra se recarrega sozinha com o tempo, mais rápido voando de vassoura (ou na arena de vassouras). A Essência da Magia (Alquimia 4) enche na hora."
+      },
+      {
+        "titulo": "Familiar",
+        "detalhes": "Com Pets, ter um gato ou animal pequeno por perto dá o efeito \"Familiar\": a bruxa gasta menos magia e aprende Feitiços mais rápido."
+      }
+    ],
+    "luaCheia": "Na lua cheia, bruxas gastam metade da magia e têm 25% mais chance de sucesso nos feitiços.",
+    "filhos": [
+      {
+        "combinacao": "Bruxa + bruxa",
+        "resultado": "O bebê sempre nasce bruxo."
+      },
+      {
+        "combinacao": "Bruxa + humano ou outro sobrenatural",
+        "resultado": "50% de chance de nascer bruxo."
+      },
+      {
+        "combinacao": "Bebês e crianças bruxos",
+        "resultado": "Bebês fazem brinquedos sumirem; os feitiços só começam na adolescência."
+      }
+    ],
+    "expectativaDeVida": "Igual à de um humano: bruxas não vivem mais tempo.",
+    "dicas": [
+      "Para subir Feitiços rápido no começo, use \"Brincar com Magia\" e \"Conjurar Maçã\" e deixe a barra recarregar voando de vassoura.",
+      "Treine nas noites de lua cheia: menos gasto e menos falhas.",
+      "Bruxas aprendem Alquimia mais rápido e têm cerca de 10% de desconto na loja de elixires.",
+      "Use guarda-roupas aprimorados (nível 3) como portais: rendem gemas, sementes, peixes e obras de arte.",
+      "Evite a Maldição da Assombração com magia baixa: a falha mata a bruxa."
+    ],
+    "quiz": [
+      "magia",
+      "estudo"
+    ],
+    "recompensasUteis": [
+      {
+        "id": "magic-hands",
+        "porque": "Feitiços sem varinha, com menos gasto de magia e sem nunca sair pela culatra."
+      },
+      {
+        "id": "moodlet-manager",
+        "porque": "Tira efeitos ruins de feitiços que falharam."
+      },
+      {
+        "id": "steel-bladder",
+        "porque": "A Maldição do Banheiro de outra bruxa perde a graça."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Witch",
+        "url": "https://sims.fandom.com/wiki/Witch"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Bruxa",
+        "url": "https://sims.fandom.com/pt-br/wiki/Bruxa"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Feitiço",
+        "url": "https://sims.fandom.com/pt-br/wiki/Feiti%C3%A7o"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Witches",
+        "url": "https://www.carls-sims-3-guide.com/supernatural/witches.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Magia zerada: a wiki em inglês diz que a barra para de recarregar por 6 horas; o guia do Carl fala em um efeito de 8 horas e 4 horas para a barra voltar. Mãos Mágicas: a descrição do jogo, a página de bruxas da wiki em inglês e o Carl dizem que os feitiços nunca falham; a página de recompensas da wiki em inglês diz que ainda podem falhar sem efeito, mas nunca se voltam contra a bruxa.",
+    "notas": "Os nomes dos feitiços são os oficiais da wiki em português, menos \"Chuva Enfeitiçada\", que não achamos. A wiki em português chama o encanto de nível 8 de \"Encanto do Sol\" e também de \"Encanto da Luz\"."
+  },
+  {
+    "id": "fada",
+    "nome": "Fada",
+    "nomeEn": "Fairy",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "completo": true,
+    "lema": "Asas, travessuras e luz da lua.",
+    "resumo": "Fadas voam em vez de andar, têm dom para jardinagem e adoram pregar peças. Usam a magia de fada em auras que ajudam os Sims por perto, truques e armadilhas. Podem encolher até a forma natural, uma bolinha de luz, para entrar na casa de fada. Vivem bem mais que os humanos.",
+    "comoVirar": [
+      {
+        "metodo": "Criar um Sim",
+        "detalhes": "Escolha Fada em \"Tipos Sobrenaturais\". Na aba \"Básico de Fada\" você escolhe entre 6 formatos de asa e a cor.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Bênção de Fada Engarrafada",
+        "detalhes": "Às vezes à venda na loja de elixires (cerca de §2.000) ou feita com Alquimia 10.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Procurar fadas no Viveiro Fadástico",
+        "detalhes": "Usar \"Procurar Fadas\" no arboreto às vezes dá uma oportunidade de virar fada.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Genética",
+        "detalhes": "Filho de duas fadas sempre é fada; com humano ou outro sobrenatural, 50% de chance.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Alquimia nível 7: Flor de Acônito, Orbes Brilhantes e Rubi.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Pedir para Renunciar às Fadas",
+        "detalhes": "Interação romântica. Se a fada aceitar, ela vai a um lote da cidade e perde asas e poderes (veja a divergência sobre o local).",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Voar",
+        "nomeEn": "I Can Fly",
+        "oficial": true,
+        "descricao": "Toda fada se move voando, mais rápido que andando. A interação \"Eu Posso Voar\" dá diversão.",
+        "comoDesbloquear": "Nível 0.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Cabeça Quente e Dentadura de Corda",
+        "nomeEn": "Hot Head / Chattering Teeth",
+        "oficial": true,
+        "descricao": "Truques: o alvo solta fumaça e fogo pela boca, ou treme de frio.",
+        "comoDesbloquear": "Nível 0.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Aura da Tranquilidade",
+        "nomeEn": "Aura of Soothing",
+        "oficial": true,
+        "descricao": "Aura azul que dá um efeito de calma a todos por perto.",
+        "comoDesbloquear": "Nível 0.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Conceder Voo da Felicidade",
+        "nomeEn": "Flight of Felicity",
+        "oficial": true,
+        "descricao": "Pó de fada que faz outro Sim voar por um tempo.",
+        "comoDesbloquear": "Nível 1.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Aura da Criatividade",
+        "nomeEn": "Aura of Creativity",
+        "oficial": true,
+        "descricao": "Aura verde: acelera Escrita, Pintura, instrumentos e Culinária.",
+        "comoDesbloquear": "Nível 1.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Armadilhas no Vaso Sanitário e no Chuveiro",
+        "nomeEn": "Fairy Trap Toilet / Shower",
+        "oficial": true,
+        "descricao": "O vaso transborda na descarga; o chuveiro tinge o cabelo de uma cor berrante.",
+        "comoDesbloquear": "Nível 2.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Conserto de Fada",
+        "nomeEn": "Fairy Repair",
+        "oficial": true,
+        "descricao": "A fada encolhe e conserta objetos sem risco de choque. Não conta para os desafios de Habilidoso.",
+        "comoDesbloquear": "Nível 3.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Aura do Corpo e Mente",
+        "nomeEn": "Aura of Body and Mind",
+        "oficial": true,
+        "descricao": "Aura vermelha: acelera Atletismo, Carisma e Lógica.",
+        "comoDesbloquear": "Nível 3.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Barriga às Voltas e Armadilha na Lata de Lixo",
+        "nomeEn": "Tummy Twister / Fairy Trap Trashcan",
+        "oficial": true,
+        "descricao": "O alvo arrota; quem mexe na lata de lixo da rua leva lixo na cara.",
+        "comoDesbloquear": "Nível 4.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Florescer",
+        "nomeEn": "Bloom",
+        "oficial": true,
+        "descricao": "Faz uma planta crescer um estágio na hora (e às vezes ressuscita plantas mortas). Se falhar, aparecem ervas daninhas ou a planta morre.",
+        "comoDesbloquear": "Nível 5 (veja a divergência).",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Tirar a Roupa e Armadilha no Sofá",
+        "nomeEn": "Skivvies / Fairy Trap Sofa",
+        "oficial": true,
+        "descricao": "O alvo fica de pijama, envergonhado; quem senta no sofá ou namoradeira com armadilha cochila.",
+        "comoDesbloquear": "Nível 6.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Ouro e Sapos",
+        "nomeEn": "Gold and Toads",
+        "oficial": true,
+        "descricao": "O alvo passa horas tossindo sapos ou moedas de fada (vendidas por §77).",
+        "comoDesbloquear": "Nível 7.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Armadilha na Caixa de Correio",
+        "nomeEn": "Fairy Trap Mailbox",
+        "oficial": true,
+        "descricao": "Quem pega a correspondência é atacado por abelhas.",
+        "comoDesbloquear": "Nível 8.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Armadilha no LHAMA",
+        "nomeEn": "Fairy Trap LLAMA",
+        "oficial": true,
+        "descricao": "Quem usa o LHAMA vai parar no lugar errado.",
+        "comoDesbloquear": "Nível 9.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Beleza Interior",
+        "nomeEn": "Inner Beauty",
+        "oficial": true,
+        "descricao": "Deixa o rosto do alvo deformado por 24 horas, e cada maldade dele prolonga o efeito.",
+        "comoDesbloquear": "Nível 10.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Truques falham",
+        "detalhes": "Mesmo com muita habilidade, truques podem sair errado. Pregar peças em outras fadas ou em bruxas aumenta o risco de o feitiço voltar."
+      },
+      {
+        "titulo": "Magia esgotada",
+        "detalhes": "Sem magia, a fada fica cerca de 6 horas com um efeito negativo e sem poderes."
+      },
+      {
+        "titulo": "Lua nova",
+        "detalhes": "Na lua nova a fada fica com \"Faminta por Luar\" (-5)."
+      },
+      {
+        "titulo": "Céticos",
+        "detalhes": "Sims com o traço Cético tentam acertar a fada com um mata-moscas quando ela faz a Praga Brincalhona, e o relacionamento despenca."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "As mesmas de um humano",
+        "detalhes": "Fadas comem, dormem e usam o banheiro normalmente."
+      },
+      {
+        "titulo": "Recarregar a magia",
+        "detalhes": "A barra enche sozinha em algumas horas, mais rápido na casa de fada, no trenzinho de brinquedo ou bebendo Ponche de Pólen. A Essência da Magia enche na hora."
+      },
+      {
+        "titulo": "Casa de fada",
+        "detalhes": "Dentro dela a fada recarrega magia, mata a fome com Ponche de Pólen e usa auras sem gastar magia."
+      }
+    ],
+    "luaCheia": "Toda noite, menos na lua nova, a fada ganha \"Energizada pelo Luar\", mais forte quanto mais perto da lua cheia. Na lua nova fica com \"Faminta por Luar\" (-5).",
+    "filhos": [
+      {
+        "combinacao": "Fada + fada",
+        "resultado": "O bebê sempre é fada."
+      },
+      {
+        "combinacao": "Fada + humano ou outro sobrenatural",
+        "resultado": "50% de chance de ser fada."
+      },
+      {
+        "combinacao": "Bebês, crianças e adolescentes",
+        "resultado": "Bebês não têm asas (a cor aparece no brilho); crianças fazem só 4 truques; adolescentes já fazem quase tudo."
+      }
+    ],
+    "expectativaDeVida": "Cerca de 315 dias com a duração padrão (humanos vivem 90). Só as fases de jovem adulto e adulto ficam mais longas, com 105 dias cada.",
+    "dicas": [
+      "Use as auras o tempo todo: são o jeito mais rápido de subir Magia de Fada, e a Aura do Corpo e Mente acelera as habilidades da família toda.",
+      "Fadas nascem com o traço Dedo Verde e aprendem Carisma mais rápido: são ótimas jardineiras.",
+      "Florescer em 100 plantas, com Jardinagem 10, completa um desejo duradouro.",
+      "Pó de fada (dado pela fada) cura zumbis ou faz outro Sim flutuar.",
+      "Com Estações, a fada pode usar a pedra do clima para fazer chover flores, regando e adubando todos os jardins da cidade."
+    ],
+    "quiz": [
+      "natureza",
+      "travessura"
+    ],
+    "recompensasUteis": [
+      {
+        "id": "king-queen-of-the-fae",
+        "porque": "Troca as asas quando quiser, chama fadas conhecidas e gasta menos magia."
+      },
+      {
+        "id": "super-green-thumb",
+        "porque": "Combina com o dom natural das fadas para jardinagem."
+      },
+      {
+        "id": "moodlet-manager",
+        "porque": "Tira efeitos ruins de truques que voltaram."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Fairy",
+        "url": "https://sims.fandom.com/wiki/Fairy"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Fada",
+        "url": "https://sims.fandom.com/pt-br/wiki/Fada"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Fairies",
+        "url": "https://www.carls-sims-3-guide.com/supernatural/fairies.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Florescer: nível 4 na wiki em inglês, nível 5 na wiki em português e no guia do Carl (mostramos 5). Renunciar às Fadas: a wiki em inglês manda ir ao Viveiro Fadástico (arboreto); a em português, à Câmara da Antiguidade.",
+    "notas": "Nomes de truques, auras e armadilhas são os oficiais da wiki em português. \"Ponche de Pólen\" e \"Eu Posso Voar\" são traduções nossas."
+  },
+  {
+    "id": "zumbi",
+    "nome": "Zumbi",
+    "nomeEn": "Zombie",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "completo": true,
+    "lema": "Cérebros… digo, plantas.",
+    "resumo": "Em Sobrenatural, ser zumbi é quase sempre uma condição passageira, não um estado de vida completo. O zumbi tem pele cinza-esverdeada, anda arrastando os pés, come as plantas do quintal e tenta morder outros Sims. Não dá para criar um zumbi no Criar um Sim.",
+    "comoVirar": [
+      {
+        "metodo": "Mordida",
+        "detalhes": "Um zumbi usa \"Cééérebros\" e morde um Sim. Só funciona em humanos jovens adultos, adultos e idosos; outros sobrenaturais só fingem susto.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Elixir de Zumbificação",
+        "detalhes": "Alquimia nível 3: Raiz de Mandrágora, qualquer cogumelo e qualquer inseto. Dura 2 dias (a tabela da wiki em inglês fala em 6 horas). A Zumbificação Poderosa (Alquimia 9) deixa o Sim zumbi para sempre.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Ritual de Reanimação",
+        "detalhes": "Uma bruxa de nível 10 usa o ritual numa lápide e o morto volta como zumbi. Se o ritual falhar, quem vira zumbi é a bruxa, por 6 horas.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Sorvete Congela-Cérebro",
+        "detalhes": "Comer esse lanche rápido tem 0,6% de chance de transformar o Sim em zumbi uma hora depois.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Lua cheia",
+        "detalhes": "Em toda lua cheia o jogo transforma alguns moradores em zumbis.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Elixir de Cura ou Poderoso Elixir de Cura",
+        "detalhes": "Elixir de Cura: Alquimia 2 (Raiz de Mandrágora e Raiz de Valeriana Vermelha). Os dois curam a zumbificação.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Encanto do Sol",
+        "detalhes": "Feitiço de bruxa, nível 8.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Pó de fada",
+        "detalhes": "Um frasco de pó de fada usado no zumbi.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Gerenciador de Humor",
+        "detalhes": "A recompensa duradoura cura zumbis.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "metodo": "Esperar",
+        "detalhes": "A zumbificação comum passa sozinha depois de 48 horas.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Lança-Ervilhas",
+        "detalhes": "Zumbi derrotado por um Lança-Ervilhas volta ao normal. O objeto só vinha na edição limitada de Sobrenatural.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Arghhh e Cééérebros",
+        "nomeEn": "Arghhh / Braaaiiins",
+        "oficial": true,
+        "descricao": "As únicas interações do zumbi: assustar e tentar morder.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "nome": "Correr",
+        "nomeEn": "Run",
+        "oficial": false,
+        "descricao": "Anda devagar, mas corre se você mandar.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Efeito Zumbificado",
+        "detalhes": "-30 no humor enquanto durar."
+      },
+      {
+        "titulo": "Vida social quase zero",
+        "detalhes": "Zumbis só grunhem. Não conversam com outros zumbis, não fazem Oba-Oba e quase ninguém consegue interagir com eles (xadrez é exceção)."
+      },
+      {
+        "titulo": "Animais",
+        "detalhes": "Bichos de estimação não gostam de zumbis."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "As mesmas de antes",
+        "detalhes": "As necessidades e o tempo de vida continuam os do estado de vida anterior."
+      },
+      {
+        "titulo": "Plantas",
+        "detalhes": "Zumbis tentam comer tudo o que é colhível no lote, inclusive árvores."
+      }
+    ],
+    "luaCheia": "Na lua cheia, alguns Sims viram zumbis e se juntam nos quintais, principalmente o da família ativa. Eles passam por portões, mas quase nunca entram em casa nem em hortas cercadas.",
+    "filhos": [
+      {
+        "combinacao": "Zumbi + qualquer Sim",
+        "resultado": "Zumbis não fazem Oba-Oba, então não têm filhos enquanto estão zumbificados."
+      }
+    ],
+    "expectativaDeVida": "A mesma do estado de vida que o Sim tinha antes.",
+    "dicas": [
+      "Cerque a horta com uma cerca e um portão trancado para quem não é da família: zumbis quase nunca entram.",
+      "Quem não quer zumbis pode desligar a lua cheia nas opções (deixando uma fase fixa que não seja a cheia).",
+      "Bebês, crianças, animais, sereias, robôs e lobisomens transformados nunca viram zumbis.",
+      "Uma fada pode virar zumbi por elixir, mas não por mordida."
+    ],
+    "recompensasUteis": [
+      {
+        "id": "moodlet-manager",
+        "porque": "Cura a zumbificação na hora."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Zombie",
+        "url": "https://sims.fandom.com/wiki/Zombie"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Zumbi",
+        "url": "https://sims.fandom.com/pt-br/wiki/Zumbi"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Zombies",
+        "url": "https://www.carls-sims-3-guide.com/supernatural/zombies.php"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "\"Sorvete Congela-Cérebro\" e \"Lança-Ervilhas\" são traduções nossas."
+  },
+  {
+    "id": "fantasma",
+    "nome": "Fantasma",
+    "nomeEn": "Ghost",
+    "oficial": true,
+    "expansao": [
+      "base",
+      "SN"
+    ],
+    "completo": true,
+    "lema": "A vida continua, só que transparente.",
+    "resumo": "Sims que morrem viram fantasmas, com cor e jeito de agir que dependem de como morreram. Eles flutuam, atravessam paredes, assombram móveis e visitam casas ligadas a eles. Dá para jogar com um fantasma e até trazê-lo de volta à vida. Com Sobrenatural, fantasmas podem ser criados no Criar um Sim.",
+    "comoVirar": [
+      {
+        "metodo": "Morrer",
+        "detalhes": "Todo Sim que morre deixa uma lápide ou urna com seu fantasma.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "metodo": "Criar um Sim",
+        "detalhes": "Com Sobrenatural, escolha Fantasma e o tipo de morte (até de expansões que você não tem).",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Meu Fantasma, Meu Problema",
+        "detalhes": "Oportunidade que torna um fantasma jogável. Leve a urna ou lápide ao laboratório de ciências; repetir custa §5.000.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "metodo": "Poção Fantasma",
+        "detalhes": "Com Gerações, a Poção Fantasma (mesa de química) deixa o Sim com aparência e poderes de fantasma por 3 horas, sem morrer.",
+        "expansao": [
+          "GE"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Ambrósia",
+        "detalhes": "Prato de Culinária que traz um fantasma jogável de volta à vida.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "metodo": "Flor da Morte",
+        "detalhes": "Se o Sim tiver uma Flor da Morte no inventário ao morrer, a Morte leva a flor e deixa o Sim vivo.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "metodo": "Voltar ao Além",
+        "detalhes": "Clicar no fantasma (ou na lápide do inventário) e escolher \"Voltar ao Além\" o devolve ao túmulo.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "metodo": "Gênio",
+        "detalhes": "Um gênio pode realizar o desejo de ressuscitar alguém.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "metodo": "Máquina do tempo",
+        "detalhes": "Fantasmas que viajam no tempo têm chance de voltar vivos.",
+        "expansao": [
+          "NF"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Flutuar e atravessar paredes",
+        "nomeEn": "Float",
+        "oficial": false,
+        "descricao": "Fantasmas jogáveis flutuam e passam por paredes fechadas.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "nome": "Assombrar e possuir",
+        "nomeEn": "Haunt / Possess",
+        "oficial": false,
+        "descricao": "Fantasmas ficam invisíveis, assombram móveis e assustam Sims.",
+        "comoDesbloquear": "Inato.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "nome": "Vida normal",
+        "nomeEn": "Normal life",
+        "oficial": false,
+        "descricao": "Comem, dormem, trabalham e vão à escola, podem casar e ter filhos, inclusive bebês fantasmas.",
+        "comoDesbloquear": "Fantasma jogável.",
+        "expansao": [
+          "base"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Relacionamento zera",
+        "detalhes": "Quando o fantasma volta ao túmulo, o relacionamento com ele é zerado. Para fazer amizade, leve a urna ou lápide para casa."
+      },
+      {
+        "titulo": "Ciúme além-túmulo",
+        "detalhes": "O fantasma de um cônjuge (que não morreu de velhice) continua noivo do vivo e fica bravo se o vir com outra pessoa."
+      },
+      {
+        "titulo": "Fantasmas jogáveis envelhecem",
+        "detalhes": "Fantasmas trazidos de volta durante o jogo envelhecem e voltam ao além com o tempo, a menos que comam Ambrósia. Os criados no Criar um Sim não envelhecem."
+      },
+      {
+        "titulo": "Sem lápide, sem volta",
+        "detalhes": "Fantasmas que perderam a lápide não podem ser ressuscitados."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "As mesmas de um humano",
+        "detalhes": "Fantasmas jogáveis comem, dormem e limpam a casa como Sims vivos."
+      },
+      {
+        "titulo": "Jeito de agir pela morte",
+        "detalhes": "Afogados evitam água; eletrocutados têm medo de aparelhos quebrados; os que morreram de fome comem qualquer coisa largada."
+      }
+    ],
+    "luaCheia": "Na lua cheia aparecem muitos mais fantasmas pela cidade.",
+    "filhos": [
+      {
+        "combinacao": "Fantasma + vivo",
+        "resultado": "Cerca de 50% de chance de nascer um bebê fantasma. Um fantasma homem precisa ser jogável antes."
+      },
+      {
+        "combinacao": "Bebês fantasmas",
+        "resultado": "Envelhecem e um dia voltam ao além, como os fantasmas jogáveis."
+      }
+    ],
+    "expectativaDeVida": "Fantasmas criados no Criar um Sim não envelhecem. Os que viraram jogáveis no jogo envelhecem e voltam ao além, a não ser que comam Ambrósia.",
+    "dicas": [
+      "Tipos de morte e cores no jogo base: velhice (cinza com brilhos), afogamento (azul), choque (amarelo), fogo (laranja/vermelho) e fome (rosa-arroxeado, inclusive quem foi comido pela Planta Vaca).",
+      "Mortes das expansões: maldição da múmia (Volta ao Mundo), meteoro (Profissões dos Sonhos), sede (vampiros), estátua humana e túmulo aquático (Showtime), feijão mágico, maldição da assombração e transmutação (Sobrenatural), congelamento (Estações), trauma por pancada e discussão acalorada (Vida Universitária), desidratação, falta de ar e tubarão (Ilha Paradisíaca), queda de mochila a jato e anomalia temporal (No Futuro).",
+      "A recompensa Pedra Filosofal também traz fantasmas para a família, mas pode matar Sims."
+    ],
+    "quiz": [
+      "mistério"
+    ],
+    "recompensasUteis": [
+      {
+        "id": "philosopher-s-stone",
+        "porque": "Traz fantasmas para a família (com risco)."
+      },
+      {
+        "id": "immortal",
+        "porque": "Vampiro imortal não morre de velhice: menos fantasmas na família."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Ghost",
+        "url": "https://sims.fandom.com/wiki/Ghost"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Fantasma",
+        "url": "https://sims.fandom.com/pt-br/wiki/Fantasma"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Ghosts",
+        "url": "https://www.carls-sims-3-guide.com/info/ghosts.php"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Death",
+        "url": "https://www.carls-sims-3-guide.com/info/death.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Como receber \"Meu Fantasma, Meu Problema\": a wiki em inglês diz que a oportunidade aparece 2 a 3 dias depois da morte; a em português, depois de criar bastante relacionamento com o fantasma; o guia do Carl manda levar a urna ao laboratório de ciências. Cor da morte por fogo: laranja na wiki, vermelho no Carl.",
+    "notas": "\"Meu Fantasma, Meu Problema\" é o nome oficial (wiki em português). As cores das mortes de outras expansões vêm só da wiki em inglês."
+  },
+  {
+    "id": "genio",
+    "nome": "Gênio",
+    "nomeEn": "Genie",
+    "oficial": true,
+    "expansao": [
+      "ST"
+    ],
+    "completo": true,
+    "lema": "Três desejos por lâmpada, um dia de descanso entre eles e, quem sabe, a liberdade.",
+    "resumo": "O gênio mora numa lâmpada e concede três desejos a quem a esfrega. Fazendo amizade com ele, dá para libertá-lo e trazê-lo para a família. Um gênio livre limpa a casa e serve refeições com um gesto, flutua por aí, vive bem mais que um humano e ainda consegue banir ou enfeitiçar outros Sims.",
+    "comoVirar": [
+      {
+        "metodo": "Criar um Sim",
+        "detalhes": "Com Showtime e Sobrenatural instalados, escolha Gênio em \"Tipos Sobrenaturais\".",
+        "expansao": [
+          "ST",
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Lâmpada Velha e Empoeirada",
+        "detalhes": "Recompensa duradoura de 30.000 pontos. Também pode aparecer explorando as catacumbas do cemitério (Sims com o traço Sortudo acham com mais frequência) ou como prêmio de uma apresentação lendária no palco.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "metodo": "Portal dimensional",
+        "detalhes": "Com Habilidoso 10, o Condutor Giroscópico PlasmaPunch pode trazer uma lâmpada pelo portal.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "metodo": "Libertar o gênio",
+        "detalhes": "Fique amigo do gênio e use um dos desejos em \"Libertar o Gênio\". Abre uma sequência: congelar a lâmpada na geladeira, esquentar no forno e levar a lâmpada às catacumbas do cemitério. No fim, invocado de novo, ele entra na família.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "metodo": "Elixir",
+        "detalhes": "Beber o Pequeno Frasco de Gênio Engarrafado (Alquimia 9).",
+        "expansao": [
+          "SN",
+          "ST"
+        ]
+      },
+      {
+        "metodo": "Genética",
+        "detalhes": "Filho de gênio com outro Sim tem 50% de chance de nascer gênio. Os poderes aparecem quando ele vira criança.",
+        "expansao": [
+          "ST"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Cura o estado de gênio, como os outros estados sobrenaturais.",
+        "expansao": [
+          "SN"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Desejos da lâmpada",
+        "nomeEn": "Wishes",
+        "oficial": false,
+        "descricao": "Três desejos por lâmpada, com um dia de descanso entre um e outro: Paz Mundial (ou Miséria Mundial, se quem pede for Maldoso), Ressuscitar um Sim, Mais Desejos, Amor, Vida Longa, Família Grande (trigêmeos no próximo Oba-Oba), Felicidade (humor alegre permanente), Fortuna (§100.000), Beleza e Libertar o Gênio.",
+        "comoDesbloquear": "Ter a lâmpada.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "nome": "Limpar a casa",
+        "nomeEn": "Clean House",
+        "oficial": false,
+        "descricao": "Deixa a casa inteira limpa de uma vez.",
+        "comoDesbloquear": "Gênio livre.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "nome": "Limpar um Sim",
+        "nomeEn": "Magically Clean Sim",
+        "oficial": false,
+        "descricao": "Enche a higiene de um Sim na hora.",
+        "comoDesbloquear": "Gênio livre.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "nome": "Conjurar refeição",
+        "nomeEn": "Summon Food",
+        "oficial": false,
+        "descricao": "Faz surgir uma refeição para o grupo com qualidade perfeita (não vale para Ambrósia).",
+        "comoDesbloquear": "Gênio livre.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "nome": "Banir Sim",
+        "nomeEn": "Banish Sim",
+        "oficial": false,
+        "descricao": "Manda embora do terreno um Sim indesejado.",
+        "comoDesbloquear": "Gênio livre.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "nome": "Enfeitiçar Sim",
+        "nomeEn": "Ensorcel Sim",
+        "oficial": false,
+        "descricao": "Controla outro Sim por cerca de 4 horas.",
+        "comoDesbloquear": "Gênio livre.",
+        "expansao": [
+          "ST"
+        ]
+      },
+      {
+        "nome": "Flutuar",
+        "nomeEn": "Levitate",
+        "oficial": false,
+        "descricao": "Em distâncias longas o gênio flutua em vez de andar, e é rápido.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "ST"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Preso à lâmpada",
+        "detalhes": "Enquanto não for libertado, o gênio só aparece quando a lâmpada é esfregada e some depois de conceder o desejo."
+      },
+      {
+        "titulo": "Sem mordida de vampiro",
+        "detalhes": "Um gênio não pode virar vampiro."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "As de um Sim comum",
+        "detalhes": "Fome, energia, banheiro, higiene, social e diversão funcionam como as de um humano."
+      },
+      {
+        "titulo": "Vantagens",
+        "detalhes": "Aprende habilidades mais rápido e não sofre com fogo."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "Gênio + humano",
+        "resultado": "50% de chance de o bebê ser gênio."
+      }
+    ],
+    "expectativaDeVida": "Mais longa que a de um humano; a wiki em inglês fala em cerca do dobro.",
+    "dicas": [
+      "Escolha Mais Desejos cedo para não ficar sem nenhum antes de libertar o gênio.",
+      "Felicidade dá um humor positivo que não acaba: ótimo para acumular pontos de recompensa.",
+      "Libertar o gênio consome um desejo; use os outros dois antes.",
+      "Ressuscitar traz de volta um fantasma da família como Sim vivo."
+    ],
+    "quiz": [],
+    "recompensasUteis": [
+      {
+        "id": "dusty-old-lamp",
+        "porque": "É a forma garantida de conseguir a lâmpada."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Genie",
+        "url": "https://sims.fandom.com/wiki/Genie"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Gênio da Lâmpada",
+        "url": "https://sims.fandom.com/pt-br/wiki/G%C3%AAnio_da_L%C3%A2mpada"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Occult Life States",
+        "url": "https://www.carls-sims-3-guide.com/occultlifestates.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Desejo Vida Longa: a wiki em inglês diz que aumenta bastante o tempo de vida; o guia do Carl fala em +30 dias. Tempo de vida do gênio: a wiki fala em cerca do dobro do humano; o Carl só diz \"mais longo\".",
+    "notas": "Os nomes dos desejos e poderes são traduções nossas; a wiki em português não lista os nomes do jogo. \"Lâmpada Velha e Empoeirada\" é o nome oficial."
+  },
+  {
+    "id": "sereia",
+    "nome": "Sereia/Tritão",
+    "nomeEn": "Mermaid",
+    "oficial": true,
+    "expansao": [
+      "IP"
+    ],
+    "completo": true,
+    "lema": "Pernas em terra, cauda no mar e um encontro marcado com o oceano a cada dois dias.",
+    "resumo": "Sereias e tritões ganham cauda dentro da água e pernas com escamas em terra. Respiram embaixo d'água, nadam muito mais rápido e já nascem mergulhadoras de primeira. Em troca, precisam se hidratar o tempo todo e voltar ao mar com frequência, ou perdem as escamas e viram humanos.",
+    "comoVirar": [
+      {
+        "metodo": "Alga de Sereia",
+        "detalhes": "Fique amigo (70% ou mais) de uma sereia não jogável e, embaixo d'água, use \"Perguntar Sobre Escamas\" para ganhar a Alga de Sereia. Comer a alga transforma o Sim. Outros estados sobrenaturais não podem usar.",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "metodo": "Recompensa duradoura",
+        "detalhes": "A Alga de Sereia também custa 25.000 pontos.",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "metodo": "Trazer para a família",
+        "detalhes": "Convidar uma sereia não jogável para morar junto.",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "metodo": "Criar um Sim",
+        "detalhes": "Com Ilha Paradisíaca e Sobrenatural, Sereia aparece em \"Tipos Sobrenaturais\".",
+        "expansao": [
+          "IP",
+          "SN"
+        ]
+      },
+      {
+        "metodo": "Genética",
+        "detalhes": "Cada pai sereia dá 50% de chance; com os dois pais sereias o bebê sempre é sereia. As escamas só aparecem quando o bebê vira criança.",
+        "expansao": [
+          "IP"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Ficar longe do mar",
+        "detalhes": "Sem nadar no mar por 48 horas, a sereia ganha \"Deficiência de Água Salgada\" e depois \"Adaptando-se à Terra\" por cerca de 2 dias. Quando acaba, vira humana (mantém Mergulho 10).",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Também desfaz a transformação.",
+        "expansao": [
+          "SN",
+          "IP"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Respirar embaixo d'água",
+        "nomeEn": "Breathe underwater",
+        "oficial": false,
+        "descricao": "Mergulha sem tanque nem limite de tempo e não precisa esperar entre um mergulho e outro.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "nome": "Mergulho dominado",
+        "nomeEn": "Scuba skill",
+        "oficial": false,
+        "descricao": "Recebe Mergulho no nível 10 ao virar adolescente (ou ao se transformar).",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "nome": "Nado rápido",
+        "nomeEn": "Fast swimming",
+        "oficial": false,
+        "descricao": "Nada bem mais rápido que um humano (cerca de 50% a 70%) e não se afoga.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "nome": "Comer peixe cru e algas",
+        "nomeEn": "Eat raw fish",
+        "oficial": false,
+        "descricao": "Pode comer peixe cru e alga sem passar mal.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "nome": "Concha",
+        "nomeEn": "Conch shell",
+        "oficial": false,
+        "descricao": "Usa uma concha mágica; se for Maldosa ou Malvada, consegue chamar tubarões contra outros Sims.",
+        "comoDesbloquear": "Sempre (tubarão: traço Maldoso ou Malvado).",
+        "expansao": [
+          "IP"
+        ]
+      },
+      {
+        "nome": "Ilha escondida",
+        "nomeEn": "Hidden island",
+        "oficial": false,
+        "descricao": "Ficar amigo de uma sereia pode revelar uma ilha não mapeada.",
+        "comoDesbloquear": "Amizade com sereia.",
+        "expansao": [
+          "IP"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Seca fácil",
+        "detalhes": "A hidratação cai rápido perto de fogo, sol forte e calor. Se zerar, a sereia pode morrer."
+      },
+      {
+        "titulo": "Depende do mar",
+        "detalhes": "Piscina, banho e chuveiro hidratam, mas não substituem o mar: sem nadar no oceano ela perde as escamas."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Hidratação no lugar de Higiene",
+        "detalhes": "Sobe nadando, mergulhando, tomando banho ou ducha. Atividades físicas e calor esvaziam a barra mais rápido."
+      },
+      {
+        "titulo": "Água do mar",
+        "detalhes": "Precisa nadar, mergulhar ou fazer snorkel no mar pelo menos a cada 48 horas."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "Sereia + humano",
+        "resultado": "50% de chance de nascer sereia."
+      },
+      {
+        "combinacao": "Sereia + sereia",
+        "resultado": "Sempre sereia."
+      }
+    ],
+    "expectativaDeVida": "Igual à de um humano.",
+    "dicas": [
+      "Compre a recompensa Sereia Permanente (5.000 pontos) para não perder as escamas longe do mar.",
+      "Uma casa perto da praia resolve a hidratação e o mar ao mesmo tempo.",
+      "Sereias são ótimas para explorar os poços de mergulho e caçar tesouros no fundo do mar."
+    ],
+    "quiz": [],
+    "recompensasUteis": [
+      {
+        "id": "permanent-mermaid",
+        "porque": "A sereia não volta a ser humana por ficar longe do mar."
+      },
+      {
+        "id": "mermadic-kelp",
+        "porque": "Transforma o Sim em sereia sem precisar de amizade."
+      },
+      {
+        "id": "dirt-defiant",
+        "porque": "A hidratação ocupa o lugar da higiene e cai mais devagar."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Mermaid",
+        "url": "https://sims.fandom.com/wiki/Mermaid"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Sereia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sereia"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Occult Life States",
+        "url": "https://www.carls-sims-3-guide.com/occultlifestates.php"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "\"Alga de Sereia\", \"Perguntar Sobre Escamas\" e \"Sereia Permanente\" são nomes oficiais. Os nomes dos humores \"Deficiência de Água Salgada\" e \"Adaptando-se à Terra\" são traduções nossas."
+  },
+  {
+    "id": "mumia",
+    "nome": "Múmia",
+    "nomeEn": "Mummy",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "completo": true,
+    "lema": "Devagar e enfaixada, mas sem sono, sem banheiro e com muito tempo pela frente.",
+    "resumo": "Múmias vêm das tumbas da Volta ao Mundo. Não dormem, não vão ao banheiro, vivem muito e ganham brigas com facilidade. Em troca, são de longe o estado de vida mais lento, não correm e pegam fogo à toa por causa das faixas velhas.",
+    "comoVirar": [
+      {
+        "metodo": "Sarcófago Amaldiçoado dos Reis",
+        "detalhes": "Monte o sarcófago com as 5 partes e durma nele duas vezes (cerca de 24 horas no total). Funciona a partir da adolescência.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "metodo": "Vasos canópicos",
+        "detalhes": "Com um sarcófago montado e os 5 vasos canópicos no inventário, dá para invocar uma múmia jogável. Ela já sai idosa.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "metodo": "Elixir",
+        "detalhes": "Beber a Maldição da Múmia Engarrafada (Alquimia 7).",
+        "expansao": [
+          "SN",
+          "VM"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Sarcófago Abençoado dos Reis",
+        "detalhes": "Dormir nele por cerca de um dia (8 horas ou mais, pelo Carl) desfaz a múmia.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "metodo": "Beijo da naja",
+        "detalhes": "Tocar por bastante tempo o cesto de encantar serpentes até a naja dar um beijo.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Também desfaz o estado de múmia.",
+        "expansao": [
+          "SN",
+          "VM"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Sem sono",
+        "nomeEn": "No energy need",
+        "oficial": false,
+        "descricao": "Não precisa dormir.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "nome": "Sem banheiro",
+        "nomeEn": "No bladder need",
+        "oficial": false,
+        "descricao": "Não precisa ir ao banheiro.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "nome": "Força nas brigas",
+        "nomeEn": "Fight advantage",
+        "oficial": false,
+        "descricao": "Vence brigas com muito mais facilidade, ainda mais com Artes Marciais 1 ou mais. Resiste até ao urso zumbi do mausoléu.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "nome": "Espanta ladrão",
+        "nomeEn": "Scare burglars",
+        "oficial": false,
+        "descricao": "Um ladrão que vê uma múmia foge na hora.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "nome": "Lanche de Múmia",
+        "nomeEn": "Mummy snack",
+        "oficial": false,
+        "descricao": "Come o Lanche de Múmia sem passar mal e ganha um ótimo humor de refeição.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VM"
+        ]
+      },
+      {
+        "nome": "Conversas de múmia",
+        "nomeEn": "Mummy socials",
+        "oficial": false,
+        "descricao": "Ganha conversas próprias, como \"Conversar sobre Mumificação\" e \"Assustar\".",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VM"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Muito lenta",
+        "detalhes": "Não corre nem faz cooper (só na esteira) e manca de um lugar para outro; perde compromissos se andar a pé."
+      },
+      {
+        "titulo": "Inflamável",
+        "detalhes": "As faixas pegam fogo fácil. Fica com medo perto de lareira acesa e tenta apagá-la. Lar à Prova de Fogo ajuda."
+      },
+      {
+        "titulo": "Sem filhos",
+        "detalhes": "Múmias não podem ter bebês."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Sem Energia e sem Banheiro",
+        "detalhes": "As duas barras não existem."
+      },
+      {
+        "titulo": "Imune à temperatura",
+        "detalhes": "Não sofre com frio nem calor."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "Múmia + qualquer Sim",
+        "resultado": "Não têm filhos."
+      }
+    ],
+    "expectativaDeVida": "Bem mais longa: na duração padrão, a fase de jovem adulto passa de 100 dias.",
+    "dicas": [
+      "Para não perder o emprego, use \"Ir para o Trabalho\" ou um carro: o atraso a pé é enorme.",
+      "Não confunda com a Maldição da Múmia, que é um efeito ruim (mata em duas semanas) e tem curas próprias.",
+      "Sem sono, uma múmia treina habilidades de madrugada sem parar."
+    ],
+    "quiz": [],
+    "recompensasUteis": [
+      {
+        "id": "fireproof-homestead",
+        "porque": "Diminui o risco de a múmia pegar fogo em casa."
+      },
+      {
+        "id": "moodlet-manager",
+        "porque": "Uma das curas da Maldição da Múmia."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Mummy",
+        "url": "https://sims.fandom.com/wiki/Mummy"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Múmia",
+        "url": "https://sims.fandom.com/pt-br/wiki/M%C3%BAmia"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Mummies",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/mummies.php"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Occult Life States",
+        "url": "https://www.carls-sims-3-guide.com/occultlifestates.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Necessidades: a wiki em inglês e o guia do Carl dizem que a múmia não tem Energia nem Banheiro; a wiki em português diz Banheiro e Fome. Ficamos com Energia e Banheiro, porque a múmia ainda come (o Lanche de Múmia enche a fome).",
+    "notas": "Sarcófago Amaldiçoado dos Reis, Lanche de Múmia, \"Conversar sobre Mumificação\" e \"Assustar\" são nomes oficiais. A página de múmias do Carl estava fora do ar quando conferimos."
+  },
+  {
+    "id": "simbot",
+    "nome": "SimBot",
+    "nomeEn": "SimBot",
+    "oficial": true,
+    "expansao": [
+      "PS"
+    ],
+    "completo": true,
+    "lema": "Sucata no café da manhã, um choque para recarregar e distância de qualquer chuveiro.",
+    "resumo": "O SimBot é um robô com jeito de Sim: tem necessidades parecidas (com outros nomes), trabalha, faz amigos e até Oba-Oba, mas não tem filhos. Come sucata, não pega fogo, adora levar choque e voa com jatos nos pés. Água é o seu ponto fraco: molhado, ele entra em curto.",
+    "comoVirar": [
+      {
+        "metodo": "Meu Melhor Amigo",
+        "detalhes": "Recompensa duradoura de 40.000 pontos: um SimBot surge já como melhor amigo de quem comprou (sexo aleatório, com carcaça mais simples).",
+        "expansao": [
+          "PS"
+        ]
+      },
+      {
+        "metodo": "Inventar",
+        "detalhes": "Com Invenção 10 e a oportunidade da invenção máxima, o inventor constrói o primeiro SimBot com 1 paládio, 10 frutos da vida, 1 diamante rosa lapidado em coração e 100 sucatas. Depois pode fazer outros e escolher o sexo.",
+        "expansao": [
+          "PS"
+        ]
+      },
+      {
+        "metodo": "Elixir",
+        "detalhes": "Jogar ou dar o Conversor de SimRobô Engarrafado (Alquimia 8, ouro, ferro e paládio).",
+        "expansao": [
+          "SN",
+          "PS"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Desfaz a conversão.",
+        "expansao": [
+          "SN",
+          "PS"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Comer sucata",
+        "nomeEn": "Eat scrap",
+        "oficial": false,
+        "descricao": "Uma única sucata enche a fome (Reservas de Sucata) e dá humor de ótima refeição.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "PS"
+        ]
+      },
+      {
+        "nome": "Choque recarrega",
+        "nomeEn": "Electrocution",
+        "oficial": false,
+        "descricao": "Levar choque não faz mal: ele ganha \"Energizado\" e enche a bateria.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "PS"
+        ]
+      },
+      {
+        "nome": "À prova de fogo",
+        "nomeEn": "Fireproof",
+        "oficial": false,
+        "descricao": "Não queima nem pega fogo; pode detonar objetos sem se ferir.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "PS"
+        ]
+      },
+      {
+        "nome": "Hélice de braço",
+        "nomeEn": "Smash for scrap",
+        "oficial": false,
+        "descricao": "Gira os braços como hélice e destrói objetos para tirar sucata. Em terreno público rende multas (sem cadeia).",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "PS"
+        ]
+      },
+      {
+        "nome": "Jatos nos pés",
+        "nomeEn": "Hover",
+        "oficial": false,
+        "descricao": "Voa baixinho em vez de correr.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "PS"
+        ]
+      },
+      {
+        "nome": "Conversar com eletrodomésticos",
+        "nomeEn": "Talk to appliances",
+        "oficial": false,
+        "descricao": "Conversa com micro-ondas, cafeteira e processador para encher a necessidade social.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "PS"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Hidrofóbico",
+        "detalhes": "Todo SimBot tem o traço Hidrofóbico. Banho, chuveiro, brincar no esguicho ou armadilhas de vapor causam curto-circuito por 4 horas. Ainda pode se afogar."
+      },
+      {
+        "titulo": "Curto-circuito",
+        "detalhes": "Exausto, ele entra em curto em vez de desmaiar. Outro Sim (Habilidoso 3+) pode consertar ou reprogramar os traços, com risco de choque."
+      },
+      {
+        "titulo": "Sem filhos",
+        "detalhes": "Faz Oba-Oba, mas não engravida nem engravida ninguém."
+      },
+      {
+        "titulo": "Sem maquiagem e tatuagem",
+        "detalhes": "Não tem pele para isso."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Nomes diferentes",
+        "detalhes": "Fome vira Reservas de Sucata, Banheiro vira Acúmulo de Resíduos, Energia vira Bateria, Social vira Interação com Humanos e Diversão vira Entretenimento. Não tem Higiene."
+      },
+      {
+        "titulo": "Dorme na cama",
+        "detalhes": "Recarrega dormindo como qualquer Sim (solta uns e zeros no lugar dos \"Z\")."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "SimBot + qualquer Sim",
+        "resultado": "Não têm filhos. SimBots inventados entram na árvore como filhos do inventor."
+      }
+    ],
+    "expectativaDeVida": "SimBots contam como idosos para o jogo (não existe SimBot criança).",
+    "dicas": [
+      "Não morre de fome nem de choque nem de fogo: é a escolha certa para mexer em eletrônicos quebrados.",
+      "Detonar objetos com Engenhocas da Invenção é seguro para ele.",
+      "Para trocar um traço do SimBot, deixe-o entrar em curto e reprograme."
+    ],
+    "quiz": [],
+    "recompensasUteis": [
+      {
+        "id": "my-best-friend",
+        "porque": "Traz um SimBot pronto, sem inventar."
+      },
+      {
+        "id": "efficient-inventor",
+        "porque": "Gasta menos sucata nas invenções."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: SimBot",
+        "url": "https://sims.fandom.com/wiki/SimBot"
+      },
+      {
+        "titulo": "The Sims Wiki: Game guide:Methods for obtaining a SimBot",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Methods_for_obtaining_a_SimBot"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): SimBot",
+        "url": "https://sims.fandom.com/pt-br/wiki/SimBot"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Occult Life States",
+        "url": "https://www.carls-sims-3-guide.com/occultlifestates.php"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "\"SimBot\" e os nomes das necessidades vêm da wiki em português. O elixir aparece na nossa lista como \"Conversor de SimRobô Engarrafado\"; não achamos o nome do jogo para confirmar."
+  },
+  {
+    "id": "plumbot",
+    "nome": "Plumbot",
+    "nomeEn": "Plumbot",
+    "oficial": true,
+    "expansao": [
+      "NF"
+    ],
+    "completo": true,
+    "lema": "Monte do jeito que quiser, troque os chips quando cansar e nunca faça aniversário.",
+    "resumo": "Plumbots são os robôs do futuro: montados peça por peça na Oficina de Robôs, não envelhecem e não comem. O que fazem depende dos chips de traço instalados, de faxineiro e babá a artista, apaixonado ou até um robô com desejos e humor próprios.",
+    "comoVirar": [
+      {
+        "metodo": "Criar um Robô",
+        "detalhes": "Com Construção de Robôs 2, use a Oficina de Robôs de Reventlov (§1.750) ou a da loja de robôs de Oasis Landing. Criar custa §250; mudar a aparência de um Plumbot existente custa §100.",
+        "expansao": [
+          "NF"
+        ]
+      },
+      {
+        "metodo": "Comprar",
+        "detalhes": "A loja de robôs de Oasis Landing vende Plumbots prontos.",
+        "expansao": [
+          "NF"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Vender",
+        "detalhes": "Um Plumbot da família pode ser vendido numa banca de Plumbots ou na loja de robôs. Não há cura: é um robô.",
+        "expansao": [
+          "NF"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Chips de traço",
+        "nomeEn": "Trait chips",
+        "oficial": false,
+        "descricao": "De 3 a 7 espaços, conforme a qualidade. Os chips dão funções: Faxineiro Competente, Robô Babá, Chef de Aço, Funcionário de Escritório (pode ter carreira), Capacidade de Amar, Energia Solar, Emoções Simuladas, Senciência (desejo duradouro e oportunidades), entre outros.",
+        "comoDesbloquear": "Construção de Robôs: cada chip pede um nível.",
+        "expansao": [
+          "NF"
+        ]
+      },
+      {
+        "nome": "Habilidade no máximo",
+        "nomeEn": "Skill chips",
+        "oficial": false,
+        "descricao": "Chips como os de pesca, culinária, jardinagem, pintura e música colocam a habilidade no nível 10 na hora.",
+        "comoDesbloquear": "Chip instalado.",
+        "expansao": [
+          "NF"
+        ]
+      },
+      {
+        "nome": "Sem envelhecer",
+        "nomeEn": "No aging",
+        "oficial": false,
+        "descricao": "Não faz aniversário; bem cuidado, dura para sempre.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "NF"
+        ]
+      },
+      {
+        "nome": "Desligar",
+        "nomeEn": "Shut down",
+        "oficial": false,
+        "descricao": "Pode se desligar para recuperar bateria.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "NF"
+        ]
+      },
+      {
+        "nome": "Sugar energia",
+        "nomeEn": "Siphon power",
+        "oficial": false,
+        "descricao": "Puxa energia de eletrodomésticos, mas gasta manutenção e costuma quebrar o aparelho.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "NF"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Manutenção",
+        "detalhes": "Com a barra de manutenção vazia ele começa a falhar e se sacudir. Resolve com \"Autorrevisão\" ou bebendo 88w55 Classic no sintetizador de bebidas."
+      },
+      {
+        "titulo": "Fogo",
+        "detalhes": "Pode morrer queimado, por meteoro, caindo da mochila a jato ou se afogando no mergulho."
+      },
+      {
+        "titulo": "Muitas limitações",
+        "detalhes": "Não come, não bebe (só o 88w55), não usa chuveiro comum e não tem filhos."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Bateria e Manutenção",
+        "detalhes": "As duas principais. Quanto maior a qualidade (0 a 10), mais devagar caem. Recarrega na Estação de Carregamento Nexus-9 (§710)."
+      },
+      {
+        "titulo": "Social e Diversão",
+        "detalhes": "Só aparecem se houver chips como Funções Amigáveis, Emoções Simuladas ou Senciência."
+      },
+      {
+        "titulo": "Sem Fome, Banheiro e Higiene",
+        "detalhes": "Essas barras nem existem."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "Plumbot + qualquer Sim",
+        "resultado": "Não têm filhos."
+      }
+    ],
+    "expectativaDeVida": "Não envelhece. Um defeito do jogo às vezes faz o Plumbot ter aniversário e sumir; salve antes.",
+    "dicas": [
+      "Mais espaços de chip: o quarto aparece com Construção de Robôs 5 e os outros nos níveis 7, 9 e 10 (pelo guia do Carl).",
+      "Energia Solar e Eficiente fazem a bateria durar o dia todo.",
+      "Um Plumbot com Robô Babá e Faxineiro Competente cuida da casa sozinho.",
+      "A qualidade só sobe se quem faz a revisão tiver Construção de Robôs maior que a qualidade atual."
+    ],
+    "quiz": [],
+    "recompensasUteis": [
+      {
+        "id": "maintenance-master",
+        "porque": "Ajuda a manter a barra de manutenção cheia."
+      },
+      {
+        "id": "trait-chip-bundle",
+        "porque": "Dá chips de traço sem precisar fabricar."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Plumbot",
+        "url": "https://sims.fandom.com/wiki/Plumbot"
+      },
+      {
+        "titulo": "The Sims Wiki: Trait chip",
+        "url": "https://sims.fandom.com/wiki/Trait_chip"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Plumbot",
+        "url": "https://sims.fandom.com/pt-br/wiki/Plumbot"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Occult Life States",
+        "url": "https://www.carls-sims-3-guide.com/occultlifestates.php"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Os nomes dos chips de traço são traduções nossas; a wiki em português não os lista. \"Plumbot\" é o nome oficial."
+  },
+  {
+    "id": "plantasim",
+    "nome": "PlantaSim",
+    "nomeEn": "PlantSim",
+    "oficial": true,
+    "expansao": [
+      "VU"
+    ],
+    "completo": true,
+    "lema": "Sol e água bastam: nada de geladeira, nada de banheiro, flores a cada passo.",
+    "resumo": "PlantaSims são Sims que viraram planta: roupa de folhas, pele esverdeada e flores brotando por onde passam. Não sentem fome nem precisam de banheiro, recuperam energia e água fazendo fotossíntese ao sol e conversam com as plantas. Não engravidam: em vez disso, geram sementes de Fruto Proibido.",
+    "comoVirar": [
+      {
+        "metodo": "Fruto Proibido",
+        "detalhes": "Um Sim adolescente ou mais velho que come o Fruto Proibido ganha \"Botanitis Menoris\" por 4 horas e vira PlantaSim no fim.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "metodo": "Cobaia na universidade",
+        "detalhes": "Sims sem outro estado sobrenatural que viram cobaia no laboratório de ciências têm 20% de chance de ganhar o mesmo humor.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "metodo": "Beijo Envenenado",
+        "detalhes": "Quem recebe o beijo envenenado de um PlantaSim tem 15% de chance de virar PlantaSim quando o efeito acaba (se não tiver outro estado de vida).",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "metodo": "Colher um bebê",
+        "detalhes": "Plantando uma semente de Fruto Proibido (Jardinagem 7) e usando \"Colher\", pode sair um bebê PlantaSim.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "metodo": "Clonar",
+        "detalhes": "Com Ciência 9, uma amostra de DNA de PlantaSim clonada na estação de pesquisa vira um bebê PlantaSim.",
+        "expansao": [
+          "VU"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Laboratório de ciências",
+        "detalhes": "Pagar §3.000 no laboratório cura o humor ou o estado.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "metodo": "Supertempero",
+        "detalhes": "Criar o Supertempero na estação de pesquisa científica.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "metodo": "Poderoso Elixir de Cura",
+        "detalhes": "Também cura (costuma trocar o penteado).",
+        "expansao": [
+          "SN",
+          "VU"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Fotossíntese",
+        "nomeEn": "Photosynthesize",
+        "oficial": false,
+        "descricao": "Ao ar livre, de dia, recupera energia e água ao mesmo tempo.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "nome": "Falar com plantas",
+        "nomeEn": "Talk to plants",
+        "oficial": false,
+        "descricao": "Conversa com plantas, com assuntos que nem as fadas têm.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "nome": "Absorver poças",
+        "nomeEn": "Absorb puddles",
+        "oficial": false,
+        "descricao": "Limpa poças absorvendo a água.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "nome": "Beijo de Flor",
+        "nomeEn": "Flower Kiss",
+        "oficial": false,
+        "descricao": "Um beijo carinhoso exclusivo.",
+        "comoDesbloquear": "Sempre.",
+        "expansao": [
+          "VU"
+        ]
+      },
+      {
+        "nome": "Beijo Envenenado",
+        "nomeEn": "Poison Kiss",
+        "oficial": false,
+        "descricao": "Contra um inimigo: deixa a vítima verde e \"Envenenada\" por 3 horas; depois ela vomita ou vira PlantaSim.",
+        "comoDesbloquear": "Declarar a vítima inimiga.",
+        "expansao": [
+          "VU"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Água cai rápido",
+        "detalhes": "A barra de água funciona como a higiene: exercício e esforço físico esvaziam rápido."
+      },
+      {
+        "titulo": "Sem gravidez",
+        "detalhes": "Não engravida; tem filhos pelas sementes de Fruto Proibido."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Água no lugar de Higiene",
+        "detalhes": "Enche nadando, na chuva, na banheira de hidromassagem, no chuveiro ou fazendo fotossíntese."
+      },
+      {
+        "titulo": "Sem Fome e sem Banheiro",
+        "detalhes": "As barras ficam cobertas por folhas. Não morre de fome nem de sede."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "PlantaSim (Oba-Oba)",
+        "resultado": "Surge uma semente de Fruto Proibido no inventário. Plantada, \"Colher\" pode dar um bebê PlantaSim e \"Cuidar do Jardim\" dá o fruto."
+      },
+      {
+        "combinacao": "Pai vira PlantaSim durante a gravidez",
+        "resultado": "Há chance de o bebê nascer PlantaSim."
+      }
+    ],
+    "expectativaDeVida": "Igual à de um humano.",
+    "dicas": [
+      "Desafiador da Sujeira faz a barra de água cair bem mais devagar.",
+      "Bons em jardinagem e sempre verdes: combinam com o traço Polegar Verde.",
+      "Só Sims adolescentes ou mais velhos viram PlantaSim, mas bebês PlantaSim podem nascer."
+    ],
+    "quiz": [],
+    "recompensasUteis": [
+      {
+        "id": "dirt-defiant",
+        "porque": "A água cai como a higiene; com isso dura muito mais."
+      },
+      {
+        "id": "super-green-thumb",
+        "porque": "Combina com o lado jardineiro do PlantaSim."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: PlantSim",
+        "url": "https://sims.fandom.com/wiki/PlantSim"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Planta-Sim",
+        "url": "https://sims.fandom.com/pt-br/wiki/Planta-Sim"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: PlantSims",
+        "url": "https://www.carls-sims-3-guide.com/universitylife/plantsims.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Chance de sair um bebê ao colher o Fruto Proibido: a wiki em inglês diz 50%; a em português, 1%; o guia do Carl diz que, por um defeito, \"Colher\" sempre dá bebê (se a casa não estiver cheia).",
+    "notas": "A wiki em português usa \"Planta-Sim\" no título e \"PlantaSim\" no texto. \"Botanitis Menoris\", Fruto Proibido, \"Colher\" e \"Cuidar do Jardim\" são nomes oficiais; os nomes dos beijos e o Supertempero são traduções nossas."
+  },
+  {
+    "id": "alienigena",
+    "nome": "Alienígena",
+    "nomeEn": "Alien",
+    "oficial": true,
+    "expansao": [
+      "ES"
+    ],
+    "completo": true,
+    "lema": "Olhos pretos, pele verde, um disco voador na garagem e rochas espaciais no lanche.",
+    "resumo": "Alienígenas visitam Sims curiosos pelo espaço e podem se mudar para a família, trazendo o disco voador. Eles escaneiam traços, transmutam gemas, consertam aparelhos com a mente e chamam meteoros. Não são sobrenaturais de verdade: o DNA alienígena se mistura ao humano, e os poderes dos filhos dependem de quanto sangue alienígena eles têm.",
+    "comoVirar": [
+      {
+        "metodo": "Visita noturna",
+        "detalhes": "Alienígenas aparecem de madrugada (cerca de meia-noite às 3h). Usar o telescópio e guardar rochas espaciais no terreno aumenta a chance. Faça amizade e convide para morar junto.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "metodo": "Abdução",
+        "detalhes": "Homens humanos jovens adultos ou adultos abduzidos podem voltar \"grávidos\" e ter um bebê 100% alienígena.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "metodo": "Filho com alienígena",
+        "detalhes": "O bebê herda parte do DNA alienígena; quanto mais puro, mais poderes.",
+        "expansao": [
+          "ES"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Diluir o sangue",
+        "detalhes": "Não há cura. Com o tempo, filhos com humanos diluem o DNA até sumirem os poderes.",
+        "expansao": [
+          "ES"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Escanear Sims",
+        "nomeEn": "Scan",
+        "oficial": true,
+        "descricao": "Revela um traço do Sim escolhido a cada escaneamento.",
+        "comoDesbloquear": "Adolescente ou mais.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "nome": "Sondar Sims",
+        "nomeEn": "Probe",
+        "oficial": true,
+        "descricao": "Uma \"sondagem\" que parece sinistra mas acaba em piada.",
+        "comoDesbloquear": "Adolescente ou mais.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "nome": "Bioimpulsionador e Biodrenagem",
+        "nomeEn": "Bio Boost / Bio Drain",
+        "oficial": true,
+        "descricao": "Passa ou rouba parte das necessidades de outro Sim.",
+        "comoDesbloquear": "Adolescente ou mais.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "nome": "Recombobulação de Aparelhos Quebrados",
+        "nomeEn": "Recombobulate",
+        "oficial": true,
+        "descricao": "Conserta aparelhos quebrados com a mente em segundos.",
+        "comoDesbloquear": "Adolescente ou mais.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "nome": "Controle da Mente",
+        "nomeEn": "Mind Control",
+        "oficial": true,
+        "descricao": "Controla um Sim de fora da família por 2 horas (Sims com muita Lógica resistem).",
+        "comoDesbloquear": "Adolescente ou mais.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "nome": "Transmutação",
+        "nomeEn": "Transmute",
+        "oficial": true,
+        "descricao": "Transforma gemas e metais em outros de valor igual ou maior. Pede bom humor e gasta poder cerebral.",
+        "comoDesbloquear": "Adolescente ou mais.",
+        "expansao": [
+          "ES"
+        ]
+      },
+      {
+        "nome": "Chamar Meteoro",
+        "nomeEn": "Summon Meteor",
+        "oficial": true,
+        "descricao": "Faz um meteoro cair em 30 minutos. Pede poder cerebral acima de 80% e o esvazia.",
+        "comoDesbloquear": "Com Profissões dos Sonhos instalada.",
+        "expansao": [
+          "ES",
+          "PS"
+        ]
+      },
+      {
+        "nome": "Disco voador",
+        "nomeEn": "Galaxa Space Car",
+        "oficial": false,
+        "descricao": "Abduzir amigos de brincadeira, criar tempestades e, com Habilidoso 7 para melhorar, viajar no espaço e invadir terrenos públicos.",
+        "comoDesbloquear": "Ter o disco (vem com o alienígena).",
+        "expansao": [
+          "ES"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Sem cirurgia plástica",
+        "detalhes": "Não podem mudar o rosto no hospital."
+      },
+      {
+        "titulo": "Roubar rochas dá cadeia",
+        "detalhes": "Podem roubar rochas espaciais no laboratório à noite, mas correm o risco de ser presos."
+      },
+      {
+        "titulo": "Fora do Criar um Sim",
+        "detalhes": "Não dá para criar um alienígena de verdade no Criar um Sim; só um humano parecido."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "Poder Cerebral no lugar de Energia",
+        "detalhes": "Dormir não enche. Use \"Restaurar Poder Cerebral\" (cerca de 4 a 5 horas para encher) ou coma rochas espaciais. Crianças pequenas e crianças usam energia normal."
+      },
+      {
+        "titulo": "Não desmaia",
+        "detalhes": "Alienígenas não desmaiam."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "Alienígena + humano",
+        "resultado": "O bebê fica com parte do DNA alienígena; com 50% ou mais tem poderes e poder cerebral."
+      },
+      {
+        "combinacao": "Alienígena + sobrenatural",
+        "resultado": "Pode nascer alienígena, do outro estado de vida (com aparência alienígena, sem poderes) ou híbrido."
+      }
+    ],
+    "expectativaDeVida": "Igual à de um humano.",
+    "dicas": [
+      "Para atrair alienígenas: telescópio toda noite, várias rochas espaciais guardadas no terreno e muita Lógica.",
+      "Transmutar gemas baratas em caras é uma ótima fonte de dinheiro.",
+      "Podem trabalhar meio período como cobaia no laboratório ou vender segredos na base militar."
+    ],
+    "quiz": [],
+    "recompensasUteis": [
+      {
+        "id": "collection-helper",
+        "porque": "Mostra rochas espaciais e gemas para comer ou transmutar."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Alien",
+        "url": "https://sims.fandom.com/wiki/Alien"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alienígena",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alien%C3%ADgena"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Occult Life States",
+        "url": "https://www.carls-sims-3-guide.com/occultlifestates.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Tempo para encher o poder cerebral: a wiki em inglês fala em pouco mais de 4 horas; o guia do Carl, em cerca de 5. Chance de gravidez após a abdução: só o Carl dá um número (33%).",
+    "notas": "Os nomes dos poderes são os oficiais da wiki em português. \"Disco voador\" é nossa forma de chamar o OVNI (nome do jogo: Carro Espacial Galáxia)."
+  },
+  {
+    "id": "amigo-imaginario",
+    "nome": "Amigo Imaginário",
+    "nomeEn": "Imaginary Friend",
+    "oficial": true,
+    "expansao": [
+      "GE"
+    ],
+    "completo": true,
+    "lema": "Começa como boneco, cresce junto com a criança e um dia pode virar gente de verdade.",
+    "resumo": "O amigo imaginário chega pelo correio como um boneco para o bebê. Se a criança brincar muito com ele, ele ganha vida como um boneco de pano do tamanho dela, que só ela vê. Com uma poção especial, vira um Sim de verdade, jogável, com cabelo e olhos fora do comum e uma caminhada saltitante.",
+    "comoVirar": [
+      {
+        "metodo": "Boneco pelo correio",
+        "detalhes": "Pouco depois do nascimento de um bebê, chega um pacote com o boneco (a wiki em inglês fala em 75% de chance). Bebês criados no Criar um Sim também podem receber.",
+        "expansao": [
+          "GE"
+        ]
+      },
+      {
+        "metodo": "Ganhar vida",
+        "detalhes": "O bebê precisa brincar bastante com o boneco. Ao virar criança, com relação alta, o boneco \"quer se soltar\" e vira o amigo imaginário.",
+        "expansao": [
+          "GE"
+        ]
+      },
+      {
+        "metodo": "Virar real",
+        "detalhes": "Com a Poção Metamórfica de Amigo Imaginário (Lógica 8 e a Estação Catalisadora de Laboratório de Química) ou por uma oportunidade do laboratório: levar uma Joia Arco-Íris e comprar a poção por §4.500. Aí aparece \"Oferecer para Tornar Real\".",
+        "expansao": [
+          "GE"
+        ]
+      }
+    ],
+    "comoDeixar": [
+      {
+        "metodo": "Não criar laço",
+        "detalhes": "Se você não quiser o amigo, guarde o boneco no inventário de outro Sim e não deixe a criança brincar com ele.",
+        "expansao": [
+          "GE"
+        ]
+      }
+    ],
+    "poderes": [
+      {
+        "nome": "Visível só para o dono",
+        "nomeEn": "Only owner sees it",
+        "oficial": false,
+        "descricao": "Antes de virar real, só a criança dona vê e interage com ele.",
+        "comoDesbloquear": "Fase de boneco vivo.",
+        "expansao": [
+          "GE"
+        ]
+      },
+      {
+        "nome": "Ajudante",
+        "nomeEn": "Helper",
+        "oficial": false,
+        "descricao": "A criança pode pedir lanche, ajuda na limpeza ou que ele a deixe em paz.",
+        "comoDesbloquear": "Fase de boneco vivo.",
+        "expansao": [
+          "GE"
+        ]
+      },
+      {
+        "nome": "Cresce com o dono",
+        "nomeEn": "Grows up",
+        "oficial": false,
+        "descricao": "Fica do tamanho da criança e cresce de novo quando ela vira adolescente e jovem adulta.",
+        "comoDesbloquear": "Fase de boneco vivo.",
+        "expansao": [
+          "GE"
+        ]
+      },
+      {
+        "nome": "Trocar de forma",
+        "nomeEn": "Switch forms",
+        "oficial": false,
+        "descricao": "Depois de real, alterna entre a forma humana e a de boneco de pano.",
+        "comoDesbloquear": "Amigo real.",
+        "expansao": [
+          "GE"
+        ]
+      },
+      {
+        "nome": "Desfilar",
+        "nomeEn": "Strut",
+        "oficial": false,
+        "descricao": "Caminhada própria e saltitante, rápida, mesmo na forma humana.",
+        "comoDesbloquear": "Amigo real.",
+        "expansao": [
+          "GE"
+        ]
+      }
+    ],
+    "fraquezas": [
+      {
+        "titulo": "Não é humano",
+        "detalhes": "Mesmo real, não pode ser mordido por vampiros nem lobisomens, e fazer Oba-Oba com ele desonra uma celebridade."
+      },
+      {
+        "titulo": "Casa cheia",
+        "detalhes": "Não vira real numa família de 8 Sims."
+      }
+    ],
+    "necessidades": [
+      {
+        "titulo": "As de um Sim comum",
+        "detalhes": "Depois de real, tem as mesmas necessidades de um humano e pode estudar e trabalhar."
+      }
+    ],
+    "luaCheia": "Não muda na lua cheia.",
+    "filhos": [
+      {
+        "combinacao": "Amigo real + qualquer Sim",
+        "resultado": "Pode ter filhos; eles podem herdar o cabelo e os olhos diferentes e a forma de boneco, e ainda podem ganhar o próprio amigo imaginário."
+      }
+    ],
+    "expectativaDeVida": "Depois de real, começa na mesma idade do dono e envelhece normalmente.",
+    "dicas": [
+      "Dê um nome ao boneco: o nome escolhido define se o amigo real será homem ou mulher.",
+      "Salve antes do aniversário da criança: às vezes a ação de crescer do amigo trava a fila do dono.",
+      "Com Volta ao Mundo, viajar antes de tornar o amigo real pode \"quebrar\" o boneco."
+    ],
+    "quiz": [],
+    "recompensasUteis": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Imaginary friend",
+        "url": "https://sims.fandom.com/wiki/Imaginary_friend"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Amigo imaginário",
+        "url": "https://sims.fandom.com/pt-br/wiki/Amigo_imagin%C3%A1rio"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Occult Life States",
+        "url": "https://www.carls-sims-3-guide.com/occultlifestates.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Para se livrar do boneco, a wiki em português diz que dá para vendê-lo no modo Compra; a em inglês diz que não dá para vender sem mods. A chance de 75% de receber o boneco aparece só na wiki em inglês. O guia do Carl não cita o nível de Lógica nem o preço da poção.",
+    "notas": "Joia Arco-Íris e Estação Catalisadora de Laboratório de Química são nomes oficiais; \"Poção Metamórfica de Amigo Imaginário\" e os nomes das habilidades são traduções nossas."
+  }
+]

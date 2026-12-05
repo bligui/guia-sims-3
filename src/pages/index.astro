@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+import Selos from '../components/Selos.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../lib/site';
+
+const expansoes = (await getCollection('expansoes')).filter((e) => e.data.tipo === 'base' || e.data.tipo === 'expansao');
+const colecoes = (await getCollection('expansoes')).filter((e) => e.data.tipo === 'colecao');
+const estados = await getCollection('estadosDeVida');
+const carreiras = await getCollection('carreiras');
+const familias = await getCollection('familias');
+const recompensas = await getCollection('recompensas');
+const elixires = await getCollection('elixires');
+
+/** Páginas de expansão que já existem. As outras chegam na etapa 4. */
+const paginas: Record<string, string> = { VM: 'volta-ao-mundo', SN: 'sobrenatural' };
+const resumos: Record<string, string> = {
+  base: 'Sunset Valley, traços, desejos, carreiras e habilidades.',
+  VM: 'Viagens ao Egito, à China e à França, tumbas e vistos.',
+  PS: 'Profissões autônomas, como bombeiro, caça-fantasmas e estilista.',
+  CN: 'Bridgeport, celebridades, bandas e vampiros.',
+  GE: 'Infância, adolescência, mesada, festas e creche.',
+  PE: 'Cães, gatos e cavalos com traços e habilidades.',
+  ST: 'Palco, cantores, mágicos e acrobatas.',
+  SN: 'Moonlight Falls, bruxas, fadas, lobisomens e alquimia.',
+  ES: 'Clima, festivais e as quatro estações.',
+  VU: 'Faculdade, cursos, grupos sociais e diplomas.',
+  IP: 'Isla Paradiso, sereias, resorts e mergulho.',
+  NF: 'Oasis Landing, Plumbots e viagem no tempo.',
+};
+
+const guias = [
+  { href: 'profissoes', rotulo: 'Carreiras', titulo: 'Profissões', texto: 'Salário, horário e requisitos de cada nível, ramos, oportunidades e diplomas.', info: `${carreiras.filter((c) => c.data.completo).length} carreira pronta` },
+  { href: 'sobrenatural', rotulo: 'Estados de vida', titulo: 'Sobrenatural', texto: 'Como virar e deixar de ser vampiro, lobisomem, bruxa e outros, mais toda a alquimia.', info: `${estados.filter((e) => e.data.completo).length} fichas · ${elixires.length} elixires` },
+  { href: 'personagens', rotulo: 'Famílias', titulo: 'Personagens', texto: 'Fichas com traços, desejos e favoritos, árvores genealógicas e mistérios.', info: `${familias.length} família` },
+  { href: 'recompensas-duradouras', rotulo: 'Felicidade duradoura', titulo: 'Recompensas duradouras', texto: 'Todas as recompensas compradas com pontos de felicidade, com custo e efeito.', info: `${recompensas.length} recompensas` },
+  { href: 'volta-ao-mundo', rotulo: 'Viagens', titulo: 'Volta ao Mundo', texto: 'Aventuras, tumbas, vistos e colecionáveis dos três destinos.', info: '3 destinos completos' },
+  { href: 'glossario', rotulo: 'Referência', titulo: 'Glossário EN → PT-BR', texto: 'Os nomes do jogo em inglês e português, com o que ainda não tem tradução oficial.', info: 'nomes conferidos' },
+];
+---
+<Base titulo="Guia Sims 3" secao="inicio" descricao="Guia não oficial de The Sims 3 em português: profissões, sobrenaturais, personagens, recompensas, expansões e viagens.">
+  <section class="heroi">
+    <span class="sobretitulo">The Sims 3 · jogo base, 11 expansões e coleções</span>
+    <h1>Tudo de The Sims 3,<br />em português</h1>
+    <p class="lead">Um guia para consultar enquanto joga: carreiras nível a nível, estados de vida sobrenaturais, famílias famosas, recompensas duradouras e cada expansão. Toda informação mostra a expansão necessária e de onde veio.</p>
+    <p style="display:flex;gap:.6rem;flex-wrap:wrap">
+      <a class="botao" href="#guias">Ver os guias</a>
+      <button class="botao secundario" type="button" onclick="document.getElementById('abrir-filtro').click()">Escolher minhas expansões</button>
+    </p>
+  </section>
+
+  <h2 id="guias">Guias</h2>
+  <div class="grade">
+    {guias.map((g) => (
+      <a class="cartao" href={url(g.href)}>
+        <span class="rotulo">{g.rotulo}</span>
+        <h3>{g.titulo}</h3>
+        <p>{g.texto}</p>
+        <span class="muted" style="font-size:.9rem">{g.info}</span>
+      </a>
+    ))}
+  </div>
+
+  <h2 id="expansoes">Expansões</h2>
+  <p class="muted">As que você não marcou em "minhas expansões" aparecem com o selo "não tenho". Cada expansão vai ganhar sua própria página.</p>
+  <div class="grade">
+    {expansoes.map((e) => {
+      const pagina = paginas[e.id];
+      const conteudo = (
+        <>
+          <span class="rotulo">{e.data.ano}{e.data.nomeEn !== e.data.nome ? ` · ${e.data.nomeEn}` : ''}</span>
+          <h3>{e.data.nome}</h3>
+          <p>{resumos[e.id]}</p>
+          <Selos expansao={[e.id]} />
+        </>
+      );
+      return pagina
+        ? <a class="cartao" href={url(pagina)}>{conteudo}</a>
+        : <div class="cartao em-breve">{conteudo}</div>;
+    })}
+  </div>
+
+  <h3>Coleções (stuff packs)</h3>
+  <div class="pilulas">
+    {colecoes.map((c) => <span class="selo selo-exp" data-selo-exp={c.id}>{c.data.nome}</span>)}
+  </div>
+
+  <div class="nota dourada" style="margin-top:2.5rem">
+    <strong>Em construção.</strong> Já estão prontos a Carreira Musical, as fichas dos 14 estados de vida, a família Goth, as recompensas duradouras e os três destinos de Volta ao Mundo. O resto chega nas próximas etapas.
+  </div>
+</Base>

@@ -1,0 +1,12 @@
+---
+/**
+ * Foto do personagem. Enquanto não houver imagem em public/img/, mostra as
+ * iniciais. Para trocar, coloque o .webp e preencha "imagem" no JSON.
+ */
+import { iniciais, url } from '../lib/site';
+interface Props { nome: string; imagem?: string; classe?: string }
+const { nome, imagem, classe = '' } = Astro.props;
+---
+{imagem
+  ? <img class={`avatar ${classe}`} src={url(imagem)} alt={`Foto de ${nome} (imagem do jogo, © EA/Maxis)`} loading="lazy" decoding="async" />
+  : <span class={`avatar ${classe}`} aria-hidden="true">{iniciais(nome)}</span>}

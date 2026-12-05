@@ -1,0 +1,32 @@
+[
+  {
+    "id": "familia-goth",
+    "nome": "Família Goth",
+    "oficial": true,
+    "expansao": ["base"],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "13 Skyborough Boulevard: mansão vitoriana ao lado do Cemitério Pleasant Rest, a primeira casa construída na cidade",
+    "fundos": 50000,
+    "resumo": "A família mais tradicional de Sunset Valley, com dinheiro antigo e muito mau humor: dos 6 Sims rabugentos da cidade, 4 têm parentesco com os Goth. No The Sims 3 eles aparecem cerca de 50 anos antes do The Sims 2, e Mortimer ainda é criança.",
+    "moradores": ["gunther-goth", "cornelia-goth", "mortimer-goth"],
+    "arvore": [
+      { "pais": ["Victor Goth", "Gretle Goth"], "filhos": ["gunther-goth", "Frida Goth"] },
+      { "pais": ["Simon Crumplebottom", "Prudence Crumplebottom"], "filhos": ["cornelia-goth", "Agnes Crumplebottom"] },
+      { "pais": ["gunther-goth", "cornelia-goth"], "filhos": ["mortimer-goth"] },
+      { "pais": ["Simis Bachelor", "Jocasta Bachelor"], "filhos": ["bella-bachelor", "Michael Bachelor"] }
+    ],
+    "misterios": [
+      { "titulo": "Onde foi parar Bella?", "texto": "No The Sims 2, Bella Goth some, abduzida e levada a Strangetown. No The Sims 3 ela ainda é criança. Mensagens do futuro em No Futuro sugerem que ela virou imperatriz dos alienígenas, e o túmulo dela fica em Lunar Lakes, mundo vendido à parte na Loja.", "expansao": ["base", "NF", "LOJA"] },
+      { "titulo": "Os Goth fantasmas de Moonlight Falls", "texto": "Em Sobrenatural, uma casa em Moonlight Falls (249 Valley View Drive) abriga Samuel, Olivia e Frida Goth, todos fantasmas, mais a cartomante humana Helen Hall. Frida fugiu de um casamento com um Landgraab. Samuel morreu por causa de uma jujuba mágica; Olivia morreu eletrocutada, num acidente que causou o incêndio que também matou Frida.", "expansao": ["SN"] },
+      { "titulo": "Quem está enterrado na mansão?", "texto": "Lolita Goth tem um túmulo no terreno da mansão de Sunset Valley. Os jogos não explicam quem ela foi.", "expansao": ["base"] },
+      { "titulo": "Rivais de sempre", "texto": "A rivalidade entre Goth, Alto e Landgraab atravessa os mundos. Os Goth começam amigos de Vita Alto. Em Moonlight Falls existem a Biblioteca Gothique e o \"Livro de Feitiços de Lady Ravendancer Goth\".", "expansao": ["base", "SN"] }
+    ],
+    "fontes": [
+      { "titulo": "The Sims Wiki: Goth family", "url": "https://sims.fandom.com/wiki/Goth_family" },
+      { "titulo": "The Sims Wiki: Bella Goth", "url": "https://sims.fandom.com/wiki/Bella_Goth" }
+    ],
+    "verificacao": "confirmado",
+    "notas": "A linha do tempo entre os jogos é interpretação de fãs, sem confirmação oficial."
+  }
+]

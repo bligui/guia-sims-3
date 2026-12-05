@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "cobre",
+    "nome": "Cobre",
+    "nomeEn": "Copper",
+    "oficial": true,
+    "tipo": "metal",
+    "raridade": "Comum",
+    "valor": "§15–31",
+    "onde": "Pedras de mineração espalhadas pelo deserto e dentro das tumbas.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "mumitomio",
+    "nome": "Mumitômio",
+    "nomeEn": "Mummitomium",
+    "oficial": true,
+    "tipo": "metal",
+    "raridade": "Raro",
+    "valor": "§750–1.200",
+    "onde": "Raramente nas areias ao redor da cidade. O Comerciante de Relíquias vende, caro.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "ouro",
+    "nome": "Ouro",
+    "nomeEn": "Gold",
+    "oficial": true,
+    "tipo": "metal",
+    "raridade": "Incomum",
+    "onde": "Pedras de mineração no deserto; também aparece em outros mundos.",
+    "destino": "al-simhara",
+    "expansao": [
+      "base"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "alabastro",
+    "nome": "Alabastro",
+    "nomeEn": "Alabaster",
+    "oficial": true,
+    "tipo": "gema",
+    "raridade": "Comum",
+    "valor": "§9–55",
+    "onde": "Pedras de mineração no deserto e baús de tumba.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "turquesa",
+    "nome": "Turquesa",
+    "nomeEn": "Turquoise",
+    "oficial": true,
+    "tipo": "gema",
+    "raridade": "Incomum",
+    "valor": "§60–70",
+    "onde": "Perto das pirâmides, do outro lado do rio.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "traca-de-cripta",
+    "nome": "Traça de Cripta",
+    "nomeEn": "Crypt Moth",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Incomum",
+    "valor": "§65",
+    "onde": "Dentro das tumbas, sobretudo à noite. Ingrediente da Maldição da Múmia Engarrafada.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "escaravelho-egito",
+    "nome": "Escaravelho Egito",
+    "nomeEn": "Scarab Beetle",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Incomum",
+    "valor": "§180",
+    "onde": "Areia do deserto, perto das ruínas.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "borboleta-cleopatra",
+    "nome": "Borboleta Cleópatra",
+    "nomeEn": "Cleopatra Butterfly",
+    "oficial": false,
+    "tipo": "inseto",
+    "raridade": "Extraordinariamente incomum",
+    "valor": "§1.200",
+    "onde": "Muito rara, perto da vegetação às margens do rio.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "crocodilo",
+    "nome": "Crocodilo",
+    "nomeEn": "Crocodile",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Incomum",
+    "valor": "§14–40",
+    "onde": "Pesca no rio de Al Simhara.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "peixe-mumia",
+    "nome": "Peixe Múmia",
+    "nomeEn": "Mummy Fish",
+    "oficial": false,
+    "tipo": "peixe",
+    "raridade": "Raro",
+    "valor": "§280–1.200",
+    "onde": "Poços de pesca dentro das tumbas.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "roma",
+    "nome": "Romã",
+    "nomeEn": "Pomegranate",
+    "oficial": true,
+    "tipo": "planta",
+    "raridade": "Incomum",
+    "valor": "§8",
+    "onde": "Sementes no Egito; cresce em qualquer horta.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "ameixa",
+    "nome": "Ameixa",
+    "nomeEn": "Plum",
+    "oficial": false,
+    "tipo": "planta",
+    "raridade": "Incomum",
+    "valor": "§7",
+    "onde": "Sementes encontradas no Egito.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "pomelo",
+    "nome": "Pomelo",
+    "nomeEn": "Pomelo",
+    "oficial": false,
+    "tipo": "planta",
+    "raridade": "Rara",
+    "valor": "§15",
+    "onde": "Sementes encontradas no Egito e na França.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "fruta-flambada",
+    "nome": "Fruta Flambada",
+    "nomeEn": "Flame Fruit",
+    "oficial": true,
+    "tipo": "planta",
+    "raridade": "Especial",
+    "onde": "Só cresce na segunda metade da Pirâmide das Areias Ardentes.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "fruta-da-vida",
+    "nome": "Fruta da Vida",
+    "nomeEn": "Life Fruit",
+    "oficial": false,
+    "tipo": "planta",
+    "raridade": "Especial",
+    "onde": "Última câmara da Tumba do Oceano Deserto.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "flor-da-morte",
+    "nome": "Flor da Morte",
+    "nomeEn": "Death Flower",
+    "oficial": false,
+    "tipo": "planta",
+    "raridade": "Especial",
+    "onde": "Tumba do Oceano Deserto. Dar a flor à Morte salva o Sim de morrer.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "sinetes-al-simhara",
+    "nome": "Sinetes de Al Simhara (13)",
+    "nomeEn": "Al Simhara Sigils",
+    "oficial": false,
+    "tipo": "reliquia",
+    "raridade": "Único por tumba",
+    "onde": "Um em cada tumba: Covil das Almas Perdidas, Oceano Deserto, Rainha Hatshepsut, Câmaras da Paz da Alma, Porão do Mercado, Pedreira de Cobre, Areias Ardentes, Biblioteca Antiga, Tumba da Rocha, Centro de Comando de James Vaughan, QG Criminoso, Tumba da Descoberta e Santuário de Hórus.",
+    "destino": "al-simhara",
+    "colecao": "Sinetes",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "vasos-canopicos",
+    "nome": "Vasos canópicos (5)",
+    "nomeEn": "Canopic Jars",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Baús e salas escondidas das tumbas. Modelos: Gato, Águia, Pequeno Faraó, Mumificado e Chorão.",
+    "destino": "al-simhara",
+    "colecao": "Vasos canópicos",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "estatuetas-de-ouro",
+    "nome": "Estatuetas de ouro (4)",
+    "nomeEn": "Gold Figurines",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Tumbas grandes: Seth do Deserto, Sultão da Esfinge, Estátua da Cobra e Hórus do Céu.",
+    "destino": "al-simhara",
+    "colecao": "Estatuetas",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "estatuas-ammit-anubis",
+    "nome": "Estátuas de Ammit e de Anúbis",
+    "nomeEn": "Statue of Ammit / Statue of Anubis",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Baús de tumba. Fazem parte da coleção Criaturas Perigosas.",
+    "destino": "al-simhara",
+    "colecao": "Criaturas Perigosas",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "pedras-dropa",
+    "nome": "Pedras Dropa",
+    "nomeEn": "Dropa Stones",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Baús de tumba e escavações.",
+    "destino": "al-simhara",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "platina",
+    "nome": "Platina",
+    "nomeEn": "Platinum",
+    "oficial": true,
+    "tipo": "metal",
+    "raridade": "Incomum",
+    "valor": "§250–336",
+    "onde": "Pedras de mineração pela vila e nas tumbas. Pedida em várias aventuras.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "mercurio",
+    "nome": "Mercúrio",
+    "nomeEn": "Mercury",
+    "oficial": true,
+    "tipo": "metal",
+    "raridade": "Incomum",
+    "valor": "§100–400",
+    "onde": "Pedras de mineração. Entregue sem fundir na cadeia do túmulo em miniatura.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "lapis-lazuli",
+    "nome": "Lápis-Lázuli",
+    "nomeEn": "Lapis Lazuli",
+    "oficial": true,
+    "tipo": "gema",
+    "raridade": "Comum",
+    "valor": "§12–30",
+    "onde": "Rochas pela vila. É a entrega mais pedida da China.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "jade",
+    "nome": "Jade",
+    "nomeEn": "Jade",
+    "oficial": true,
+    "tipo": "gema",
+    "raridade": "Rara",
+    "valor": "§120–240",
+    "onde": "Rochas pela vila e baús de tumba. Pedida em \"Procura-se Jade\".",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "borboleta-de-bambuzal",
+    "nome": "Borboleta de Bambuzal",
+    "nomeEn": "Bamboo Straight Swift Butterfly",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Comum",
+    "valor": "§20",
+    "onde": "Perto de bambus e jardins.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "borboleta-de-dardos-amarelos",
+    "nome": "Borboleta de Dardos Amarelos",
+    "nomeEn": "Yellow Band Dart Butterfly",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Rara",
+    "valor": "§430",
+    "onde": "Pela vila, mais rara.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "reduvideo-vermelho",
+    "nome": "Reduvídeo Vermelho",
+    "nomeEn": "Red Assassin Bug",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Rara",
+    "valor": "§800",
+    "onde": "Pela vila; difícil de pegar (65% de chance). Pedido na cadeia do túmulo em miniatura.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "carpa-doitsu",
+    "nome": "Carpa Doitsu",
+    "nomeEn": "Doitsu Koi",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Comum",
+    "valor": "§7–14",
+    "onde": "Lagos de água doce. Serve para \"O Peixe do Erudito\".",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "carpa-kawarimono",
+    "nome": "Carpa Kawarimono",
+    "nomeEn": "Kawarimono Koi",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Comum",
+    "valor": "§14–28",
+    "onde": "Lagos de água doce (Pesca 3).",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "carpa-ochiba",
+    "nome": "Carpa Ochiba",
+    "nomeEn": "Ochiba Koi",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Incomum",
+    "valor": "§20–65",
+    "onde": "Lagos de água doce (Pesca 5).",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "carpa-tancho",
+    "nome": "Carpa Tancho",
+    "nomeEn": "Tancho Koi",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Incomum",
+    "valor": "§25–90",
+    "onde": "Lagos de água doce (Pesca 7).",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "aruana",
+    "nome": "Aruanã",
+    "nomeEn": "Dragon Fish",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Raro",
+    "valor": "§60–300",
+    "onde": "Lagos da Nascente do Dragão (Pesca 9).",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Em inglês é Dragon Fish; o nome oficial em português é Aruanã."
+  },
+  {
+    "id": "cereja",
+    "nome": "Cereja",
+    "nomeEn": "Cherries",
+    "oficial": false,
+    "tipo": "planta",
+    "raridade": "Rara",
+    "valor": "§12",
+    "onde": "Cerejeiras da vila. Ingrediente de culinária, néctar e geleia.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "sinetes-shang-simla",
+    "nome": "Sinetes das tumbas chinesas (9)",
+    "nomeEn": "Chinese Tomb Symbols",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Um em cada tumba grande, quase sempre no último baú.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica",
+    "colecao": "Sinetes"
+  },
+  {
+    "id": "vasos-chineses",
+    "nome": "Vasos chineses (8)",
+    "nomeEn": "Chinese Vases",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Baús de tumba e escavações.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica",
+    "colecao": "Vasos"
+  },
+  {
+    "id": "animais-do-zodiaco",
+    "nome": "Animais do zodíaco (3)",
+    "nomeEn": "Zodiac Animals",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Baús de tumba. Inclui o Dragão Verde.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica",
+    "colecao": "Zodíaco"
+  },
+  {
+    "id": "cao-fu",
+    "nome": "Cão de Fu",
+    "nomeEn": "Fu Dog",
+    "oficial": false,
+    "tipo": "reliquia",
+    "onde": "Baús de tumba. Faz parte da coleção Criaturas Perigosas.",
+    "destino": "shang-simla",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica",
+    "colecao": "Criaturas Perigosas"
+  },
+  {
+    "id": "iridio",
+    "nome": "Irídio",
+    "nomeEn": "Iridium",
+    "oficial": true,
+    "tipo": "metal",
+    "raridade": "Incomum",
+    "valor": "§75–155",
+    "onde": "Pedras de mineração. A descrição fala em desertos, mas ele só aparece na França.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "titanio",
+    "nome": "Titânio",
+    "nomeEn": "Titanium",
+    "oficial": true,
+    "tipo": "metal",
+    "raridade": "Raro",
+    "valor": "§450–700",
+    "onde": "Pedras de mineração e salas escondidas (há um na Mamoa Esquecida). Pedido em \"A Nova Máquina de Néctar\".",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "ametista",
+    "nome": "Ametista",
+    "nomeEn": "Amethyst",
+    "oficial": true,
+    "tipo": "gema",
+    "raridade": "Comum",
+    "valor": "§18–24",
+    "onde": "Rochas pela vila e tumbas. Pedida na cadeia do almirante.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "citrino",
+    "nome": "Citrino",
+    "nomeEn": "Citrine",
+    "oficial": false,
+    "tipo": "gema",
+    "raridade": "Incomum",
+    "valor": "§35–53",
+    "onde": "Rochas pela vila.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Não achei o nome oficial em português."
+  },
+  {
+    "id": "opala",
+    "nome": "Opala",
+    "nomeEn": "Opal",
+    "oficial": true,
+    "tipo": "gema",
+    "raridade": "Rara",
+    "valor": "§350–520",
+    "onde": "Rochas pela vila, rara.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "besouro-cerambyx",
+    "nome": "Besouro Cerambyx",
+    "nomeEn": "Cerambyx Beetle",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Comum",
+    "valor": "§70",
+    "onde": "Pela vila; demora a aparecer. São 5 na cadeia final, para levar ao Egito.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A wiki em inglês diz §70; a em português, §1.400 (provável erro)."
+  },
+  {
+    "id": "borboleta-paxa",
+    "nome": "Borboleta Paxá de Duas Caudas",
+    "nomeEn": "Two-Tailed Pasha Butterfly",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Incomum",
+    "valor": "§110",
+    "onde": "Pela vila, de dia.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "mosca-brilhante",
+    "nome": "Mosca Brilhante",
+    "nomeEn": "Glowy Fly",
+    "oficial": true,
+    "tipo": "inseto",
+    "raridade": "Muito rara",
+    "valor": "§1.500",
+    "onde": "Pela vila. É o inseto mais valioso dos três destinos.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "ra",
+    "nome": "Rã",
+    "nomeEn": "Frog",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Comum",
+    "valor": "§6–13",
+    "onde": "Pesca em água doce. Pedida no Banquete e em \"Rãs de Estimação\".",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "lesma",
+    "nome": "Lesma",
+    "nomeEn": "Snails",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Incomum",
+    "valor": "§8–20",
+    "onde": "Pesca em água doce (Pesca 3).",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Em inglês é Snails (caracóis); o nome em português do jogo é Lesma."
+  },
+  {
+    "id": "lagostim",
+    "nome": "Lagostim",
+    "nomeEn": "Crawfish",
+    "oficial": true,
+    "tipo": "peixe",
+    "raridade": "Incomum",
+    "valor": "§15–45",
+    "onde": "Pesca em água doce (Pesca 5).",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "uvas-renoit",
+    "nome": "Uvas Renoit",
+    "nomeEn": "Renoit Grapes",
+    "oficial": false,
+    "tipo": "planta",
+    "raridade": "Comum",
+    "valor": "§4",
+    "onde": "Videiras pela vila. Para néctar.",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "uvas-cherimola-blan",
+    "nome": "Uvas Cherimola Blan",
+    "nomeEn": "Cherimola Blan Grapes",
+    "oficial": true,
+    "tipo": "planta",
+    "raridade": "Comum",
+    "valor": "§4",
+    "onde": "Videiras pela vila. São 10 em \"Em Busca do Sabor\".",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "uvas-avornalino",
+    "nome": "Uvas Avornalino",
+    "nomeEn": "Avornalino Grapes",
+    "oficial": true,
+    "tipo": "planta",
+    "raridade": "Incomum",
+    "valor": "§7",
+    "onde": "Comerciante especial (visto 1).",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "uvas-meloire",
+    "nome": "Uvas Meloire",
+    "nomeEn": "Meloire Grapes",
+    "oficial": true,
+    "tipo": "planta",
+    "raridade": "Incomum",
+    "valor": "§8",
+    "onde": "Comerciante especial (visto 2).",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "uvas-gralladina-fran",
+    "nome": "Uvas Gralladina Fran",
+    "nomeEn": "Gralladina Fran Grapes",
+    "oficial": true,
+    "tipo": "planta",
+    "raridade": "Rara",
+    "valor": "§10",
+    "onde": "Comerciante especial (visto 3).",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "uvas-cranerlet-nuala",
+    "nome": "Uvas Cranerlet Nuala",
+    "nomeEn": "Cranerlet Nuala Grapes",
+    "oficial": true,
+    "tipo": "planta",
+    "raridade": "Rara",
+    "valor": "§13",
+    "onde": "Comerciante especial (visto 3).",
+    "destino": "champs-les-sims",
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Collecting (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Collecting_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  }
+]

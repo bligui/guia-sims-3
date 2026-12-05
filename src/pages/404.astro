@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/site';
+---
+<Base titulo="Página não encontrada">
+  <section class="heroi"><h1>Ops, rota errada</h1><p class="lead">Essa página não existe (ou ainda não foi escrita).</p><a class="botao" href={url()}>Voltar ao início</a></section>
+</Base>

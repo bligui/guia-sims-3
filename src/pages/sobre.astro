@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { REPO } from '../lib/site';
+---
+<Base titulo="Sobre e fontes" secao="sobre">
+  <section class="heroi">
+    <h1>Sobre este guia</h1>
+    <p class="lead">Um guia de fã, em português, feito para consultar enquanto se joga The Sims 3.</p>
+  </section>
+  <h2>Como as informações são conferidas</h2>
+  <p>A base é o The Sims Wiki, mas cada dado é comparado com outras fontes (guias como o Carl's Sims 3 Guide, a GamesRadar e sites brasileiros). Os textos são escritos com nossas palavras. Cada informação mostra um selo:</p>
+  <ul>
+    <li><strong>sem selo:</strong> duas ou mais fontes concordam;</li>
+    <li><span class="selo selo-fonte-unica">fonte única</span> só encontramos uma fonte;</li>
+    <li><span class="selo selo-divergente">fontes divergem</span> as fontes discordam; a diferença aparece junto;</li>
+    <li><span class="selo selo-nao-confirmado">não confirmado</span> não conseguimos confirmar;</li>
+    <li><span class="selo selo-nao-oficial">tradução não oficial</span> não achamos o nome oficial do jogo em PT-BR.</li>
+  </ul>
+  <h2>Achou um erro?</h2>
+  <p>Toda seção tem um link "Reportar erro", que abre uma issue já preenchida no <a href={`https://github.com/${REPO}/issues`} target="_blank" rel="noopener">GitHub do projeto</a>.</p>
+  <h2>Seus dados</h2>
+  <p>O site não tem contas nem coleta nada. Suas expansões, checklists e o tema escolhido ficam salvos só neste navegador (localStorage).</p>
+  <h2>Créditos e direitos</h2>
+  <p>The Sims é marca registrada da Electronic Arts Inc. Este site não é afiliado, patrocinado nem aprovado pela EA ou pela Maxis. Imagens do jogo © EA/Maxis. Conteúdo derivado do <a href="https://sims.fandom.com/" target="_blank" rel="noopener">The Sims Wiki</a> segue a licença <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br" target="_blank" rel="noopener">CC BY-SA 3.0</a>.</p>
+  <h2>Principais fontes</h2>
+  <ul>
+    <li><a href="https://sims.fandom.com/wiki/" target="_blank" rel="noopener">The Sims Wiki (inglês)</a> e <a href="https://sims.fandom.com/pt-br/wiki/" target="_blank" rel="noopener">The Sims Wiki (português)</a></li>
+    <li><a href="https://www.carls-sims-3-guide.com/" target="_blank" rel="noopener">Carl's Sims 3 Guide</a></li>
+    <li><a href="https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/" target="_blank" rel="noopener">GamesRadar: guias de Volta ao Mundo</a></li>
+    <li><a href="https://criticalhits.com.br/" target="_blank" rel="noopener">Critical Hits</a></li>
+  </ul>
+</Base>

@@ -1,0 +1,34 @@
+{
+  "perguntas": [
+    { "texto": "Seu horário preferido é…", "opcoes": [
+      { "texto": "A madrugada, quando todo mundo dorme", "pontos": { "vampiro": 2, "fantasma": 1 } },
+      { "texto": "Noite de lua cheia, ao ar livre", "pontos": { "lobisomem": 2, "fada": 1 } },
+      { "texto": "O entardecer, com um livro de feitiços", "pontos": { "bruxa": 2 } },
+      { "texto": "Uma manhã ensolarada no jardim", "pontos": { "fada": 2, "zumbi": 1 } }
+    ]},
+    { "texto": "Num grupo de amigos, você é quem…", "opcoes": [
+      { "texto": "Encanta todo mundo sem esforço", "pontos": { "vampiro": 2 } },
+      { "texto": "Protege a turma como uma matilha", "pontos": { "lobisomem": 2 } },
+      { "texto": "Resolve problemas com uma ideia genial", "pontos": { "bruxa": 2 } },
+      { "texto": "Apronta pegadinhas", "pontos": { "fada": 2 } }
+    ]},
+    { "texto": "Qual poder você escolheria?", "opcoes": [
+      { "texto": "Ler a mente das pessoas", "pontos": { "vampiro": 2 } },
+      { "texto": "Força e velocidade animal", "pontos": { "lobisomem": 2 } },
+      { "texto": "Lançar feitiços", "pontos": { "bruxa": 2 } },
+      { "texto": "Atravessar paredes", "pontos": { "fantasma": 2 } }
+    ]},
+    { "texto": "Seu ponto fraco é…", "opcoes": [
+      { "texto": "Não aguento sol forte", "pontos": { "vampiro": 2 } },
+      { "texto": "Perco a cabeça quando fico com raiva", "pontos": { "lobisomem": 2 } },
+      { "texto": "Sempre tem uma planta morrendo aqui em casa", "pontos": { "zumbi": 2 } },
+      { "texto": "Fico preso ao passado", "pontos": { "fantasma": 2 } }
+    ]},
+    { "texto": "Uma noite perfeita termina…", "opcoes": [
+      { "texto": "Num bar elegante, de taça na mão", "pontos": { "vampiro": 2 } },
+      { "texto": "Uivando com os amigos no parque", "pontos": { "lobisomem": 2 } },
+      { "texto": "Fazendo poções na cozinha", "pontos": { "bruxa": 1, "fada": 1 } },
+      { "texto": "Assombrando… digo, visitando a vizinhança", "pontos": { "fantasma": 1, "zumbi": 1 } }
+    ]}
+  ]
+}

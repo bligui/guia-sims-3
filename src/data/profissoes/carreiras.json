@@ -1,0 +1,527 @@
+[
+  {
+    "id": "musica",
+    "nome": "Carreira Musical",
+    "nomeEn": "Music",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Teatro",
+    "resumo": "Carreira do jogo base para quem toca violão (guitarra). Nos 5 primeiros níveis seu Sim trabalha nos bastidores; no nível 6 escolhe entre o Rock Elétrico, que leva ao estrelato com shows, e a Sinfônica, mais estável e com horário de tarde.",
+    "habilidades": [
+      "Violão",
+      "Lógica (só no ramo Sinfônica)"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Fã",
+        "oficial": true,
+        "salarioHora": 21,
+        "bonus": null,
+        "horario": "15h–21h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Violão 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Roadie",
+        "oficial": true,
+        "salarioHora": 25,
+        "bonus": 252,
+        "horario": "15h–21h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Violão 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Assistente de Palco",
+        "oficial": true,
+        "salarioHora": 30,
+        "bonus": 300,
+        "horario": "16h–22h",
+        "horarioBridgeport": "14h–19h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Violão 6",
+          "Bom humor",
+          "Relacionamento com os membros da banda"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Gerente de Banda",
+        "oficial": true,
+        "salarioHora": 48,
+        "bonus": 360,
+        "horario": "16h–21h30",
+        "horarioBridgeport": "14h–18h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Violão 7",
+          "Bom humor",
+          "Relacionamento com os membros da banda"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Caçador(a) de Talentos",
+        "oficial": true,
+        "salarioHora": 57,
+        "bonus": 576,
+        "horario": "17h–22h30",
+        "horarioBridgeport": "15h–19h30",
+        "dias": [
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Violão 8",
+          "Bom humor",
+          "Relacionamento com os membros da banda"
+        ]
+      }
+    ],
+    "ramos": [
+      {
+        "id": "rock-eletrico",
+        "nome": "Rock Elétrico",
+        "oficial": true,
+        "aPartirDo": 6,
+        "resumo": "Shows, fãs e fama. Paga mais no topo, mas o nível 10 não tem salário fixo: cada show rende conforme o humor, o Violão e a experiência.",
+        "diferencas": [
+          "Horário noturno, terminando de madrugada",
+          "Nível 10 recebe por show",
+          "Ganha o traço oculto Roqueiro no nível 7"
+        ],
+        "niveis": [
+          {
+            "nivel": 6,
+            "nome": "Compositor(a)",
+            "oficial": true,
+            "salarioHora": 97,
+            "bonus": 980,
+            "horario": "18h–23h",
+            "horarioBridgeport": "14h–18h30",
+            "dias": [
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 9",
+              "Membros da banda",
+              "Apresentações"
+            ],
+            "beneficio": "Pode fazer shows; carona em ônibus de turnê"
+          },
+          {
+            "nivel": 7,
+            "nome": "Vocalista Substituto(a)",
+            "oficial": true,
+            "salarioHora": 126,
+            "bonus": 1273,
+            "horario": "19h–0h",
+            "horarioBridgeport": "14h–18h30",
+            "dias": [
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 9"
+            ],
+            "beneficio": "Traço oculto Roqueiro"
+          },
+          {
+            "nivel": 8,
+            "nome": "Guitarrista Solo",
+            "oficial": true,
+            "salarioHora": 182,
+            "bonus": 1839,
+            "horario": "20h–0h30",
+            "horarioBridgeport": "16h–20h",
+            "dias": [
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 10"
+            ]
+          },
+          {
+            "nivel": 9,
+            "nome": "Ícone Pop",
+            "oficial": true,
+            "salarioHora": 286,
+            "bonus": null,
+            "horario": "21h–1h",
+            "horarioBridgeport": "17h–20h30",
+            "dias": [
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 10"
+            ]
+          },
+          {
+            "nivel": 10,
+            "nome": "Estrela do Rock",
+            "oficial": true,
+            "salarioHora": null,
+            "bonus": null,
+            "horario": "Shows em qualquer dia, das 15h às 23h",
+            "dias": [
+              "dom",
+              "seg",
+              "ter",
+              "qua",
+              "qui",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 10"
+            ],
+            "beneficio": "Sessões de autógrafos, aura de celebridade, carona de limusine",
+            "diasObs": "Sem horário fixo: você marca os shows.",
+            "descricao": "O pagamento de cada show depende do humor, do nível de Violão e do número de shows já feitos."
+          }
+        ]
+      },
+      {
+        "id": "sinfonica",
+        "nome": "Sinfônica",
+        "oficial": true,
+        "aPartirDo": 6,
+        "resumo": "Orquestra, regência e trilhas de cinema. Horário de tarde e salário fixo até o fim; pede Lógica nos níveis altos.",
+        "diferencas": [
+          "Horário de tarde (termina por volta das 20h)",
+          "Salário fixo também no nível 10",
+          "Pede Lógica a partir do nível 8"
+        ],
+        "niveis": [
+          {
+            "nivel": 6,
+            "nome": "Membro de Quarteto",
+            "oficial": true,
+            "salarioHora": 85,
+            "bonus": 780,
+            "horario": "15h–20h30",
+            "horarioBridgeport": "13h–17h30",
+            "dias": [
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 9",
+              "Relacionamento com os membros da orquestra"
+            ]
+          },
+          {
+            "nivel": 7,
+            "nome": "Membro da Orquestra",
+            "oficial": true,
+            "salarioHora": 111,
+            "bonus": 1121,
+            "horario": "15h–20h30",
+            "horarioBridgeport": "13h–17h30",
+            "dias": [
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 9",
+              "Relacionamento com os membros da orquestra"
+            ],
+            "diasObs": "Dias vindos da wiki em inglês; a wiki em português não lista."
+          },
+          {
+            "nivel": 8,
+            "nome": "Músico(a) Principal",
+            "oficial": true,
+            "salarioHora": 144,
+            "bonus": 1455,
+            "horario": "15h–20h30",
+            "horarioBridgeport": "13h–17h30",
+            "dias": [
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 10",
+              "Lógica 3"
+            ],
+            "beneficio": "Entrada grátis no teatro"
+          },
+          {
+            "nivel": 9,
+            "nome": "Condutor(a)",
+            "oficial": true,
+            "salarioHora": 206,
+            "bonus": 2081,
+            "horario": "15h–20h",
+            "horarioBridgeport": "13h–17h30",
+            "dias": [
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 10",
+              "Lógica 6"
+            ]
+          },
+          {
+            "nivel": 10,
+            "nome": "Compositor(a) de Filmes de Sucesso",
+            "oficial": true,
+            "salarioHora": 361,
+            "bonus": null,
+            "horario": "13h–18h",
+            "horarioBridgeport": "12h–17h",
+            "dias": [
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Violão 10",
+              "Lógica (nível exato varia entre fontes: 5 a 10)"
+            ],
+            "beneficio": "Recebe da Landgraab Industries o aparelho de som \"Explosão Sonora 85g\" (nome não oficial); sessões de autógrafos, aura de celebridade e carona de limusine"
+          }
+        ]
+      }
+    ],
+    "oportunidades": [
+      {
+        "nome": "Leituras obrigatórias",
+        "oficial": false,
+        "objetivo": "Ler um livro específico da carreira (por exemplo, sobre bandas, turnês ou regência).",
+        "dica": "Compre na livraria; ler à noite com a TV desligada é mais rápido."
+      },
+      {
+        "nome": "Aprenda Essa Música!",
+        "oficial": false,
+        "objetivo": "Aprender uma composição específica no violão."
+      },
+      {
+        "nome": "Entregue a Inscrição",
+        "oficial": false,
+        "objetivo": "Levar uma inscrição à prefeitura."
+      },
+      {
+        "nome": "Em Turnê!",
+        "oficial": false,
+        "objetivo": "Fazer 3 shows no teatro."
+      },
+      {
+        "nome": "Um Guitarrista Talentoso",
+        "oficial": false,
+        "objetivo": "Tocar para um Sim indicado ou alcançar um nível de Violão."
+      },
+      {
+        "nome": "Batalha de Bandas",
+        "oficial": false,
+        "objetivo": "Tocar no estádio. Paga cerca de §5.000.",
+        "dica": "Vá com humor alto e Violão bem treinado."
+      },
+      {
+        "nome": "A Trilha Sonora",
+        "oficial": false,
+        "objetivo": "Apresentar uma sinfonia no teatro (ramo Sinfônica)."
+      },
+      {
+        "nome": "Estudo de Áudio",
+        "oficial": false,
+        "objetivo": "Escutar música num aparelho de som por um tempo."
+      },
+      {
+        "nome": "Aula de Música",
+        "oficial": false,
+        "objetivo": "Dar uma aula de música na escola."
+      },
+      {
+        "nome": "Fique até Mais Tarde",
+        "oficial": false,
+        "objetivo": "Ficar além do horário no trabalho para ganhar desempenho."
+      }
+    ],
+    "sobreOportunidades": "No The Sims 3 não existem os cartões de escolha do The Sims 2. No lugar deles há oportunidades: tarefas opcionais que aparecem no celular e rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Carona em ônibus de turnê",
+        "nivel": "Rock 6",
+        "efeito": "Seu Sim vai trabalhar num ônibus de turnê.",
+        "oficial": false
+      },
+      {
+        "titulo": "Traço oculto Roqueiro",
+        "nivel": "Rock 7",
+        "efeito": "Traço oculto ligado à carreira.",
+        "oficial": false
+      },
+      {
+        "titulo": "Entrada grátis no teatro",
+        "nivel": "Sinfônica 8",
+        "efeito": "Assiste aos shows do teatro sem pagar.",
+        "oficial": false
+      },
+      {
+        "titulo": "Explosão Sonora 85g",
+        "nivel": "Sinfônica 10",
+        "efeito": "Aparelho de som enviado pela Landgraab Industries.",
+        "oficial": false
+      },
+      {
+        "titulo": "Celebridade",
+        "nivel": "10 (ambos)",
+        "efeito": "Sessões de autógrafos, aura de celebridade e carona de limusine.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "Estrela do Rock",
+        "nomeEn": "Rock Star",
+        "oficial": true,
+        "meta": "Chegar ao nível 10 do Rock Elétrico.",
+        "pontos": 30000
+      },
+      {
+        "nome": "Compositor de Filmes de Sucesso",
+        "nomeEn": "Hit Movie Composer",
+        "oficial": true,
+        "meta": "Chegar ao nível 10 da Sinfônica.",
+        "pontos": 30000
+      }
+    ],
+    "diploma": {
+      "curso": "Belas Artes",
+      "oficial": false,
+      "efeito": [
+        "Curso de Vida Universitária que vale para as carreiras Culinária, Música e Cinema.",
+        "Nota A: começa no nível 4, ganha +150% de salário e +100% de desempenho.",
+        "Nota B: começa no nível 3, +75%.",
+        "Nota C: começa no nível 2, +50%.",
+        "Nota D: +25%.",
+        "Depois de formado, envie o currículo pelo computador para usar o diploma.",
+        "Sem Vida Universitária na prática? A recompensa duradoura Diploma Honorário (50.000 pontos) dá o diploma com nota B."
+      ]
+    },
+    "tracosQueAjudam": [
+      {
+        "traco": "Virtuoso",
+        "porque": "Aprende instrumentos mais rápido e toca melhor."
+      },
+      {
+        "traco": "Carismático",
+        "porque": "Facilita os relacionamentos com a banda e a orquestra, exigidos em vários níveis."
+      },
+      {
+        "traco": "Viciado em Trabalho",
+        "porque": "Fica feliz trabalhando e não se estressa com as horas extras."
+      }
+    ],
+    "dicas": [
+      "Treine Violão antes de entrar: o nível 1 já pede Violão 3.",
+      "No nível 5, pense no estilo de vida: o Rock paga mais no topo, mas trabalha de madrugada; a Sinfônica tem horário de tarde e salário fixo.",
+      "Para a Sinfônica, comece a estudar Lógica (xadrez ou telescópio) por volta do nível 6.",
+      "Cantor (Showtime) é outra carreira, separada desta."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Music (career)",
+        "url": "https://sims.fandom.com/wiki/Music_(career)"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Musical",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Musical"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Os bônus vêm da wiki em português, porque a wiki em inglês mostra \"???\". O nível de Lógica do nível 10 da Sinfônica varia entre as fontes (5 a 10).",
+    "notas": "Os nomes das oportunidades e recompensas são traduções nossas.",
+    "recompensasUteis": [
+      {
+        "id": "entrepreneurial-mindset",
+        "porque": "Muito mais chance de promoção."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Treina Violão (e Lógica) mais rápido."
+      },
+      {
+        "id": "multi-tasker",
+        "porque": "O desempenho sobe sem o tom \"trabalhar duro\"."
+      },
+      {
+        "id": "office-hero",
+        "porque": "Relacionamento com colegas, exigido nos níveis 3 a 7, sobe mais rápido."
+      },
+      {
+        "id": "professional-slacker",
+        "porque": "Você nunca é rebaixado."
+      },
+      {
+        "id": "vacationer",
+        "porque": "Faltar ao trabalho quase não derruba o desempenho."
+      },
+      {
+        "id": "honorary-degree",
+        "porque": "Compra o diploma de Belas Artes com nota B sem ir à faculdade: começa no nível 3 com +75% de salário."
+      }
+    ]
+  }
+]

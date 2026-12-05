@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const termos = (await getCollection('glossario')).sort((a, b) => a.data.en.localeCompare(b.data.en));
+const categorias = [...new Set(termos.map((t) => t.data.categoria))].sort();
+---
+<Base titulo="Glossário" secao="glossario" descricao="Glossário inglês → português dos nomes de The Sims 3.">
+  <section class="heroi">
+    <span class="sobretitulo">Referência</span>
+    <h1>Glossário EN → PT-BR</h1>
+    <p class="lead">Os nomes que o site usa. Quando não achamos o nome oficial do jogo em português, o termo aparece como <span class="selo selo-nao-oficial">tradução não oficial</span>.</p>
+  </section>
+  <div class="filtros">
+    <label>Buscar<input type="search" id="busca-glossario" placeholder="em inglês ou português" /></label>
+    <label>Categoria<select id="cat-glossario"><option value="">Todas</option>{categorias.map((c) => <option>{c}</option>)}</select></label>
+  </div>
+  <div class="tabela-rolagem">
+    <table>
+      <thead><tr><th>Inglês</th><th>Português</th><th>Categoria</th><th>Observação</th></tr></thead>
+      <tbody id="lista-glossario">
+        {termos.map((t) => (
+          <tr data-busca={`${t.data.en} ${t.data.pt}`.toLowerCase()} data-cat={t.data.categoria}>
+            <td>{t.data.en}</td>
+            <td><strong>{t.data.pt}</strong> {!t.data.oficial && <span class="selo selo-nao-oficial">não oficial</span>}</td>
+            <td>{t.data.categoria}</td>
+            <td class="muted">{t.data.nota ?? ''}{t.data.fonte && <> <span class="mono" style="font-size:.8rem">({t.data.fonte})</span></>}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <script>
+    const b = document.getElementById('busca-glossario') as HTMLInputElement;
+    const c = document.getElementById('cat-glossario') as HTMLSelectElement;
+    const f = () => document.querySelectorAll<HTMLElement>('#lista-glossario tr').forEach((tr) => {
+      const ok = tr.dataset.busca!.includes(b.value.trim().toLowerCase()) && (!c.value || tr.dataset.cat === c.value);
+      if (ok) tr.removeAttribute('data-oculto-filtro'); else tr.setAttribute('data-oculto-filtro', '');
+    });
+    b.addEventListener('input', f); c.addEventListener('change', f);
+  </script>
+</Base>

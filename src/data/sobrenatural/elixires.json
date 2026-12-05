@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "frasco-da-felicidade",
+    "nivel": 1,
+    "nome": "Frasco da Felicidade",
+    "nomeEn": "Vial of Bliss",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer comida"
+    ],
+    "efeito": "Social e Diversão sobem 25% e param de cair por 6 horas.",
+    "tipoEfeito": "humor",
+    "valor": 16,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "elixir-revigorante",
+    "nivel": 1,
+    "nome": "Elixir Revigorante",
+    "nomeEn": "Invigorating Elixir",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Flor de Acônito"
+    ],
+    "efeito": "Energia sobe 25% e para de cair por 6 horas.",
+    "tipoEfeito": "necessidades",
+    "valor": 20,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "frasco-do-sono",
+    "nivel": 1,
+    "nome": "Frasco do Sono",
+    "nomeEn": "Flask of Sleep",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer cogumelo"
+    ],
+    "efeito": "Energia cai 40% e não sobe por 6 horas.",
+    "tipoEfeito": "necessidades",
+    "valor": 27,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "enjo-o",
+    "nivel": 1,
+    "nome": "Enjo-Ô",
+    "nomeEn": "Ad Nauseum",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer inseto"
+    ],
+    "efeito": "Dá o efeito \"Nauseado\" por 2 horas.",
+    "tipoEfeito": "travessura",
+    "valor": 16,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "elixir-de-cura",
+    "nivel": 2,
+    "nome": "Elixir de Cura",
+    "nomeEn": "Cure Elixir",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Mandrágora",
+      "Raiz de Valeriana Vermelha"
+    ],
+    "efeito": "Desfaz sapo, zumbi, Palhaço Triste e a praga da Maldição da Peste.",
+    "tipoEfeito": "cura",
+    "valor": 28,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "jarro-da-discordia",
+    "nivel": 2,
+    "nome": "Jarro da Discórdia",
+    "nomeEn": "Jar of Discord",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Mandrágora"
+    ],
+    "efeito": "Jogado em alguém: o relacionamento cai 20 pontos e a vítima fica \"Irritada\".",
+    "tipoEfeito": "social",
+    "valor": 18,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "frasco-de-abelhas-raivosas",
+    "nivel": 2,
+    "nome": "Frasco de Abelhas Raivosas",
+    "nomeEn": "Flask of Angry Bees",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Cera de Abelha",
+      "Mel"
+    ],
+    "efeito": "Um enxame de abelhas ataca o alvo.",
+    "tipoEfeito": "travessura",
+    "valor": 64,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "jarro-da-amizade",
+    "nivel": 2,
+    "nome": "Jarro da Amizade",
+    "nomeEn": "Jar of Friendship",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Valeriana Vermelha"
+    ],
+    "efeito": "Jogado em alguém: o relacionamento sobe 40 pontos e o alvo ganha \"Dia Alegrado\".",
+    "tipoEfeito": "social",
+    "valor": 14,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "protetor-solar-vampiresco",
+    "nivel": 3,
+    "nome": "Protetor Solar Vampiresco",
+    "nomeEn": "Vampiric Sunscreen",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer metal",
+      "Qualquer inseto"
+    ],
+    "efeito": "O vampiro fica 12 horas no sol sem nenhum efeito ruim.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 87,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "frasco-de-iluminacao",
+    "nivel": 3,
+    "nome": "Frasco de Iluminação",
+    "nomeEn": "Vial of Enlightenment",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer cogumelo",
+      "Qualquer joia ou pó de joia"
+    ],
+    "efeito": "Na próxima vez que dormir, o Sim ganha um nível numa habilidade aleatória.",
+    "tipoEfeito": "habilidades",
+    "valor": 68,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "zumbificacao",
+    "nivel": 3,
+    "nome": "Zumbificação",
+    "nomeEn": "Zombification",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Mandrágora",
+      "Qualquer cogumelo",
+      "Qualquer inseto"
+    ],
+    "efeito": "Transforma o Sim em zumbi por um tempo.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 62,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Duração: a tabela da wiki em inglês diz 6 horas; a wiki em português e a página de zumbis em inglês dizem 2 dias (48 horas)."
+  },
+  {
+    "id": "soro-da-melancolia",
+    "nivel": 3,
+    "nome": "Soro da Melancolia",
+    "nomeEn": "Melancholy Serum",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Mandrágora",
+      "Qualquer peixe"
+    ],
+    "efeito": "Diversão cai 40% e não sobe por 6 horas.",
+    "tipoEfeito": "humor",
+    "valor": 33,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "agil-e-forte",
+    "nivel": 4,
+    "nome": "Ágil e Forte",
+    "nomeEn": "Lean and Mean",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Flor de Acônito",
+      "Maçã"
+    ],
+    "efeito": "Deixa o Sim o mais magro possível.",
+    "tipoEfeito": "corpo",
+    "valor": 60,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "grande-e-no-comando",
+    "nivel": 4,
+    "nome": "Grande e no Comando",
+    "nomeEn": "Large and in Charge",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Flor de Acônito",
+      "Salsicha"
+    ],
+    "efeito": "Deixa o Sim o mais gordo possível.",
+    "tipoEfeito": "corpo",
+    "valor": 60,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "essencia-da-magia",
+    "nivel": 4,
+    "nome": "Essência da Magia",
+    "nomeEn": "Essence of Magic",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Mel",
+      "Qualquer cogumelo"
+    ],
+    "efeito": "Enche toda a magia de bruxas e fadas. Nos outros Sims não faz nada.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 48,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "acelerador-de-habilidades",
+    "nivel": 4,
+    "nome": "Acelerador de Habilidades",
+    "nomeEn": "Skill Booster",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Valeriana Vermelha",
+      "Qualquer joia ou pó de joia"
+    ],
+    "efeito": "Vale 2 horas de treino numa habilidade aleatória.",
+    "tipoEfeito": "habilidades",
+    "valor": 104,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "frasco-de-felicidade-poderosa",
+    "nivel": 4,
+    "nome": "Frasco de Felicidade Poderosa",
+    "nomeEn": "Vial of Potent Bliss",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer comida",
+      "Cogumelos Vermelhos"
+    ],
+    "efeito": "Enche Social e Diversão e eles não caem por 24 horas.",
+    "tipoEfeito": "humor",
+    "valor": 45,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "elixir-da-procriacao",
+    "nivel": 5,
+    "nome": "Elixir da Procriação",
+    "nomeEn": "Procreation Elixir",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Flor de Acônito",
+      "Cogumelos Vermelhos"
+    ],
+    "efeito": "Aumenta a fertilidade por 8 horas.",
+    "tipoEfeito": "familia",
+    "valor": 167,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Também tem livro de receita próprio (§75, Alquimia 5)."
+  },
+  {
+    "id": "ajustador-de-personalidade",
+    "nivel": 5,
+    "nome": "Ajustador de Personalidade",
+    "nomeEn": "Personality Adjuster",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Valeriana Vermelha",
+      "Borboleta Monarca"
+    ],
+    "efeito": "Troca um traço do Sim por outro, aleatório.",
+    "tipoEfeito": "tracos",
+    "valor": 246,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "poderoso-soro-da-melancolia",
+    "nivel": 5,
+    "nome": "Poderoso Soro da Melancolia",
+    "nomeEn": "Potent Melancholy Serum",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Mandrágora",
+      "Qualquer peixe",
+      "Cogumelos Refletores"
+    ],
+    "efeito": "Zera a Diversão, que não sobe por 24 horas.",
+    "tipoEfeito": "humor",
+    "valor": 159,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "frasco-do-poderoso-sono",
+    "nivel": 5,
+    "nome": "Frasco do Poderoso Sono",
+    "nomeEn": "Flask of Potent Sleep",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer cogumelo",
+      "Cogumelos Vermelhos"
+    ],
+    "efeito": "Zera a Energia, que não sobe por 24 horas.",
+    "tipoEfeito": "necessidades",
+    "valor": 90,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "liquido-de-reforco-no-trabalho",
+    "nivel": 6,
+    "nome": "Líquido de Reforço no Trabalho",
+    "nomeEn": "Liquid Job Booster",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Cogumelos Refletores",
+      "Quartzo Fumado"
+    ],
+    "efeito": "Melhora o desempenho no trabalho por 24 horas.",
+    "tipoEfeito": "carreira",
+    "valor": 252,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Quanto melhora: 25% na wiki em inglês, 20% na em português.",
+    "notas": "Tem livro de receita próprio (§132, Alquimia 6)."
+  },
+  {
+    "id": "jarro-da-amizade-poderosa",
+    "nivel": 6,
+    "nome": "Jarro da Amizade Poderosa",
+    "nomeEn": "Jar of Potent Friendship",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Valeriana Vermelha",
+      "Cera de Abelha"
+    ],
+    "efeito": "O relacionamento vai ao máximo (+100), o alvo ganha \"Dia Alegrado\" e quem jogou ganha \"Novo Amigo\".",
+    "tipoEfeito": "social",
+    "valor": 328,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "jarro-da-discordia-potente",
+    "nivel": 6,
+    "nome": "Jarro da Discórdia Potente",
+    "nomeEn": "Jar of Potent Discord",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Mandrágora",
+      "Cera de Abelha"
+    ],
+    "efeito": "O relacionamento despenca até -100 e a vítima fica \"Irritada\".",
+    "tipoEfeito": "social",
+    "valor": 268,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "poderoso-elixir-revigorante",
+    "nivel": 6,
+    "nome": "Poderoso Elixir Revigorante",
+    "nomeEn": "Potent Invigorating Elixir",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Flor de Acônito",
+      "Cogumelos Refletores"
+    ],
+    "efeito": "Enche a Energia, que não cai por 24 horas.",
+    "tipoEfeito": "necessidades",
+    "valor": 257,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "frasco-de-iluminacao-poderosa",
+    "nivel": 7,
+    "nome": "Frasco de Iluminação Poderosa",
+    "nomeEn": "Vial of Potent Enlightenment",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer cogumelo",
+      "Esmeralda",
+      "Cogumelos Vermelhos"
+    ],
+    "efeito": "Na próxima vez que dormir, o Sim ganha dois níveis numa habilidade aleatória.",
+    "tipoEfeito": "habilidades",
+    "valor": 295,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Tem livro de receita próprio (§187, Alquimia 7)."
+  },
+  {
+    "id": "personalidade-oposta",
+    "nivel": 7,
+    "nome": "Personalidade Oposta",
+    "nomeEn": "Opposite Personality",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Sapo",
+      "Qualquer metal",
+      "Micena"
+    ],
+    "efeito": "Troca traços do Sim pelos opostos.",
+    "tipoEfeito": "tracos",
+    "valor": 295,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A wiki em inglês diz que inverte um traço e pede Micena como terceiro ingrediente; a em português diz que inverte dois traços e lista só Sapo e qualquer metal."
+  },
+  {
+    "id": "maldicao-da-mumia-engarrafada",
+    "nivel": 7,
+    "nome": "Maldição da Múmia Engarrafada",
+    "nomeEn": "Bottled Mummy Curse",
+    "oficial": true,
+    "expansao": [
+      "SN",
+      "VM"
+    ],
+    "ingredientes": [
+      "Traça de Cripta",
+      "Escaravelho Egito",
+      "Peixe Dourado Preto"
+    ],
+    "efeito": "Transforma o Sim em múmia.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 1413,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "mordida-de-vampiro-engarrafada",
+    "nivel": 7,
+    "nome": "Mordida de Vampiro Engarrafada",
+    "nomeEn": "Bottled Vampire's Bite",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Valeriana Vermelha",
+      "Hematita",
+      "Peixe Vampiro"
+    ],
+    "efeito": "Transforma o Sim em vampiro.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 1475,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "poderoso-elixir-de-cura",
+    "nivel": 7,
+    "nome": "Poderoso Elixir de Cura",
+    "nomeEn": "Potent Cure Elixir",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Flor de Acônito",
+      "Orbes Brilhantes",
+      "Rubi"
+    ],
+    "efeito": "Faz tudo o que o Elixir de Cura faz e também tira qualquer estado de vida sobrenatural.",
+    "tipoEfeito": "cura",
+    "valor": 664,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "poderoso-ajustador-de-personalidade",
+    "nivel": 8,
+    "nome": "Poderoso Ajustador de Personalidade",
+    "nomeEn": "Potent Personality Adjuster",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Valeriana Vermelha",
+      "Borboleta Monarca",
+      "Orbes Brilhantes"
+    ],
+    "efeito": "Troca todos os traços do Sim por outros, aleatórios.",
+    "tipoEfeito": "tracos",
+    "valor": 432,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Tem livro de receita próprio (§225, Alquimia 8)."
+  },
+  {
+    "id": "conversor-de-simrobo-engarrafado",
+    "nivel": 8,
+    "nome": "Conversor de SimRobô Engarrafado",
+    "nomeEn": "Bottled SimBot Converter",
+    "oficial": true,
+    "expansao": [
+      "SN",
+      "PS"
+    ],
+    "ingredientes": [
+      "Ferro",
+      "Ouro",
+      "Paládio"
+    ],
+    "efeito": "Transforma o Sim em SimRobô. Ele ganha pelo menos Invenção 2 e Habilidoso 6, e um traço vira Hidrofóbico.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 1862,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "maldicao-de-lobisomem-engarrafada",
+    "nivel": 8,
+    "nome": "Maldição de Lobisomem Engarrafada",
+    "nomeEn": "Bottled Curse of the Lycan",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Flor de Acônito",
+      "Pedra da Lua",
+      "Prata"
+    ],
+    "efeito": "Transforma o Sim em lobisomem.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 1937,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "clone-escravo",
+    "nivel": 8,
+    "nome": "Clone Escravo",
+    "nomeEn": "Clone Drone",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer metal",
+      "Salamandra Reluzente",
+      "Diamante"
+    ],
+    "efeito": "Cria um clone do Sim.",
+    "tipoEfeito": "familia",
+    "valor": 856,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "envelhecimento-instantaneo",
+    "nivel": 8,
+    "nome": "Envelhecimento Instantâneo",
+    "nomeEn": "Age of Instant",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Borboleta Roxa Real",
+      "Qualquer peixe",
+      "Raiz de Valeriana Vermelha"
+    ],
+    "efeito": "Faz o Sim passar na hora para a próxima fase da vida, como um bolo de aniversário.",
+    "tipoEfeito": "familia",
+    "valor": 462,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "zumbificacao-poderosa",
+    "nivel": 9,
+    "nome": "Zumbificação Poderosa",
+    "nomeEn": "Potent Zombification",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Mandrágora",
+      "Orbes Brilhantes",
+      "Besouro Tropical"
+    ],
+    "efeito": "Transforma o Sim em zumbi para sempre (até ser curado).",
+    "tipoEfeito": "sobrenatural",
+    "valor": 655,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Tem livro de receita próprio (§607, Alquimia 9)."
+  },
+  {
+    "id": "elixir-da-fonte-da-juventude",
+    "nivel": 9,
+    "nome": "Elixir da Fonte da Juventude",
+    "nomeEn": "Fountain of Youth Elixir",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Tanzanita",
+      "Borboleta Verde Papilonídea",
+      "Qualquer cogumelo"
+    ],
+    "efeito": "Jovem adulto, adulto ou idoso volta para o primeiro dia da fase jovem adulta.",
+    "tipoEfeito": "familia",
+    "valor": 597,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Tem livro de receita próprio (§471, Alquimia 9)."
+  },
+  {
+    "id": "poderoso-impulsionador-de-habilidades",
+    "nivel": 9,
+    "nome": "Poderoso Impulsionador de Habilidades",
+    "nomeEn": "Potent Skill Booster",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Raiz de Valeriana Vermelha",
+      "Qualquer joia ou pó de joia",
+      "Micena"
+    ],
+    "efeito": "Vale 4 horas de treino numa habilidade aleatória.",
+    "tipoEfeito": "habilidades",
+    "valor": 554,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A wiki em português diz \"um ponto numa habilidade\" e valor §2.039 (o mesmo do gênio, provável erro); a em inglês diz 4 horas de treino e §554."
+  },
+  {
+    "id": "pequeno-frasco-de-genio-engarrafado",
+    "nivel": 9,
+    "nome": "Pequeno Frasco de Gênio Engarrafado",
+    "nomeEn": "Vial of Bottled Genie",
+    "oficial": true,
+    "expansao": [
+      "SN",
+      "ST"
+    ],
+    "ingredientes": [
+      "Vaga-lume Pratinus",
+      "Vaga-lume Caeruleus",
+      "Vaga-lume Purpureus"
+    ],
+    "efeito": "Transforma o Sim em gênio.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 2039,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "garrafa-de-pocao-de-bruxo",
+    "nivel": 9,
+    "nome": "Garrafa de Poção de Bruxo",
+    "nomeEn": "Bottled Witches' Brew",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Sapo",
+      "Besouro Leve",
+      "Pedra da Lua"
+    ],
+    "efeito": "Transforma o Sim em bruxa.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 1964,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "a-origem-do-palhaco-triste",
+    "nivel": 10,
+    "nome": "A Origem do Palhaço Triste",
+    "nomeEn": "Origin of the Tragic Clown",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Qualquer inseto",
+      "Micena",
+      "Peixe Palhaço Triste"
+    ],
+    "efeito": "O Sim vira o Palhaço Triste: roupa de palhaço e -40 no humor; quem estiver perto ganha -20.",
+    "tipoEfeito": "travessura",
+    "valor": 836,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Duração: 24 horas na wiki em inglês, dois dias na em português.",
+    "notas": "Tem livro de receita próprio (§800, Alquimia 10)."
+  },
+  {
+    "id": "soro-do-desejo-acentuado",
+    "nivel": 10,
+    "nome": "Soro do Desejo Acentuado",
+    "nomeEn": "Wish Enhancing Serum",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Borboleta Vermelha Atalanta",
+      "Qualquer joia ou pó de joia",
+      "Qualquer cogumelo"
+    ],
+    "efeito": "Os pontos de felicidade dos desejos realizados dobram por 24 horas.",
+    "tipoEfeito": "habilidades",
+    "valor": 1238,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "bencao-de-fada-engarrafada",
+    "nivel": 10,
+    "nome": "Bênção de Fada Engarrafada",
+    "nomeEn": "Bottled Blessing of the Fae",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Cogumelos Vermelhos",
+      "Pedra do Sol",
+      "Peixe Fada Donzela"
+    ],
+    "efeito": "Transforma o Sim em fada.",
+    "tipoEfeito": "sobrenatural",
+    "valor": 2114,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "toque-de-midas",
+    "nivel": 10,
+    "nome": "Toque de Midas",
+    "nomeEn": "Midas Touch",
+    "oficial": true,
+    "expansao": [
+      "SN"
+    ],
+    "ingredientes": [
+      "Ouro",
+      "Safira Amarela",
+      "Salamandra Reluzente"
+    ],
+    "efeito": "Por 6 horas, o Sim transforma certos objetos (e outros Sims) em ouro.",
+    "tipoEfeito": "travessura",
+    "valor": 1627,
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Alquimia",
+        "url": "https://sims.fandom.com/pt-br/wiki/Alquimia"
+      },
+      {
+        "titulo": "The Sims Wiki: Alchemy (The Sims 3)",
+        "url": "https://sims.fandom.com/wiki/Alchemy_(The_Sims_3)"
+      }
+    ],
+    "verificacao": "confirmado"
+  }
+]

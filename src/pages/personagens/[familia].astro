@@ -1,0 +1,108 @@
+---
+import Base from '../../layouts/Base.astro';
+import Selos from '../../components/Selos.astro';
+import Fontes from '../../components/Fontes.astro';
+import Avatar from '../../components/Avatar.astro';
+import Carimbo from '../../components/Carimbo.astro';
+import { getCollection } from 'astro:content';
+import { url, FAIXAS } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const familias = await getCollection('familias');
+  return familias.map((f) => ({ params: { familia: f.id }, props: { f } }));
+}
+const { f } = Astro.props;
+const d = f.data;
+const todos = await getCollection('personagens');
+const porId = new Map(todos.map((p) => [p.id, p]));
+const moradores = d.moradores.map((id) => porId.get(id)).filter((p) => !!p);
+const ligados = d.arvore.flatMap((a) => [...a.pais, ...a.filhos]).map((id) => porId.get(id)).filter((p) => p && !d.moradores.includes(p.id));
+const fichas = [...moradores, ...ligados] as typeof moradores;
+const nomeDe = (id: string) => porId.get(id)?.data.nome ?? id;
+---
+<Base titulo={d.nome} secao="personagens" descricao={`${d.nome} em The Sims 3: membros, árvore genealógica e mistérios.`}>
+  <section class="heroi" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+    <Carimbo texto={d.nome} subtitulo={d.cidade} icone="arvore" tamanho={140} />
+    <div style="flex:1;min-width:16rem">
+      <div class="migalhas"><a href={url('personagens')}>Personagens</a> / {d.nome}</div>
+      <h1>{d.nome}</h1>
+      <p class="lead">{d.resumo}</p>
+      <Selos expansao={d.expansao} oficial={d.oficial} verificacao={d.verificacao} />
+      <dl class="dados" style="margin-top:.8rem">
+        <dt>Cidade</dt><dd>{d.cidade}</dd>
+        {d.lote && (<><dt>Casa</dt><dd>{d.lote}</dd></>)}
+        {d.fundos && (<><dt>Fundos</dt><dd class="mono">§{d.fundos.toLocaleString('pt-BR')}</dd></>)}
+      </dl>
+    </div>
+  </section>
+
+  <h2>Árvore genealógica</h2>
+  <div class="arvore-familia">
+    {d.arvore.map((a) => (
+      <div class="geracao">
+        <div class="casal">
+          <div class="casal-pais">
+            {a.pais.map((p, i) => <>{i > 0 && <span class="mais" aria-label="e">+</span>}{porId.has(p) ? <a class="pessoa" href={`#${p}`}><Avatar nome={nomeDe(p)} imagem={porId.get(p)?.data.imagem} />{nomeDe(p)}</a> : <span class="pessoa"><Avatar nome={p} />{p}</span>}</>)}
+          </div>
+          <div class="casal-filhos">
+            {a.filhos.map((p) => porId.has(p) ? <a class="pessoa" href={`#${p}`}><Avatar nome={nomeDe(p)} imagem={porId.get(p)?.data.imagem} />{nomeDe(p)}</a> : <span class="pessoa"><Avatar nome={p} />{p}</span>)}
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+  <p class="muted" style="font-size:.9rem">Nomes com link têm ficha nesta página.</p>
+
+  <h2>Fichas</h2>
+  {fichas.map((p) => {
+    const x = p.data;
+    return (
+      <article class="cartao" id={p.id} style="margin-bottom:1.1rem" data-exp={x.expansao.join(' ')}>
+        <div class="ficha">
+          <Avatar nome={x.nome} imagem={x.imagem} classe="foto-ficha" />
+          <div>
+            <h3 style="margin-top:0">{x.nome}</h3>
+            <Selos expansao={x.expansao} verificacao={x.verificacao} />
+            {x.biografia && <p style="margin-top:.6rem">{x.biografia}</p>}
+            <dl class="dados">
+              <dt>Idade</dt><dd>{x.faixaEtaria ? FAIXAS[x.faixaEtaria] : '—'}</dd>
+              <dt>Estado de vida</dt><dd>{x.estadoDeVida}</dd>
+              <dt>Traços</dt><dd><div class="pilulas">{x.tracos.map((t) => <span class="pilula">{t}</span>)}</div></dd>
+              <dt>Desejo duradouro</dt><dd>{x.desejoDuradouro ?? <span class="muted">— (crianças não têm)</span>}</dd>
+              <dt>Signo</dt><dd>{x.signo ?? <span class="selo selo-nao-confirmado">não confirmado</span>}</dd>
+              {x.favoritos && (<>
+                <dt>Comida favorita</dt><dd>{x.favoritos.comida}</dd>
+                <dt>Música favorita</dt><dd>{x.favoritos.musica}</dd>
+                <dt>Cor favorita</dt><dd>{x.favoritos.cor}</dd>
+              </>)}
+              {x.carreira && (<><dt>Ocupação</dt><dd>{x.carreira}</dd></>)}
+              {x.habilidades.length > 0 && (<><dt>Habilidades</dt><dd>{x.habilidades.join(', ')}</dd></>)}
+              {x.pais.length > 0 && (<><dt>Pais</dt><dd>{x.pais.map(nomeDe).join(' e ')}</dd></>)}
+              {x.conjuge && (<><dt>Cônjuge</dt><dd>{nomeDe(x.conjuge)}</dd></>)}
+              {x.irmaos.length > 0 && (<><dt>Irmãos</dt><dd>{x.irmaos.map(nomeDe).join(', ')}</dd></>)}
+            </dl>
+            {x.curiosidades.length > 0 && <ul style="font-size:.95rem">{x.curiosidades.map((c) => <li>{c}</li>)}</ul>}
+            <Fontes titulo={`Personagem: ${x.nome}`} fontes={x.fontes} notas={x.notas} />
+          </div>
+        </div>
+      </article>
+    );
+  })}
+
+  {d.misterios.length > 0 && (
+    <>
+      <h2>Mistérios</h2>
+      <div class="grade">
+        {d.misterios.map((m) => (
+          <div class="cartao" data-exp={m.expansao.join(' ')}>
+            <h3>{m.titulo}</h3>
+            <Selos expansao={m.expansao} />
+            <p style="margin-top:.5rem">{m.texto}</p>
+          </div>
+        ))}
+      </div>
+    </>
+  )}
+
+  <Fontes titulo={d.nome} fontes={d.fontes} notas={d.notas} />
+</Base>

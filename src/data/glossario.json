@@ -1,0 +1,858 @@
+[
+  {
+    "id": "visa",
+    "en": "Visa",
+    "pt": "Visto",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "visa-points",
+    "en": "Visa points",
+    "pt": "Pontos de visto",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "ancient-coins",
+    "en": "Ancient coins",
+    "pt": "Moedas ancestrais",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)",
+    "nota": "Em alguns textos do jogo aparece também \"Moedas Antigas\"."
+  },
+  {
+    "id": "adventure",
+    "en": "Adventure",
+    "pt": "Aventura",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "dried-food",
+    "en": "Dried food",
+    "pt": "Comida seca",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "shower-in-a-can",
+    "en": "Shower-in-a-Can",
+    "pt": "Chuveiro Enlatado",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "collection-helper",
+    "en": "Collection Helper",
+    "pt": "Assistente de Coleções",
+    "oficial": true,
+    "categoria": "Recompensas duradouras",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "tomb-of-discovery",
+    "en": "Tomb of Discovery",
+    "pt": "Tumba da Descoberta",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "great-pyramid",
+    "en": "The Great Pyramid",
+    "pt": "A Grande Pirâmide",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "great-sphinx",
+    "en": "The Great Sphinx",
+    "pt": "A Grande Esfinge",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "burning-sands",
+    "en": "Pyramid / Tomb of the Burning Sands",
+    "pt": "Pirâmide / Tumba das Areias Ardentes",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "desert-ocean",
+    "en": "Tomb of the Desert Ocean",
+    "pt": "Tumba do Oceano Deserto",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "pyramid-sky",
+    "en": "Pyramid of the Sky",
+    "pt": "Pirâmide do Céu",
+    "oficial": false,
+    "categoria": "Al Simhara",
+    "nota": "É a mesma tumba que o jogo chama de Tumba do Oceano Deserto nas aventuras."
+  },
+  {
+    "id": "pyramid-wind",
+    "en": "Pyramid of the Wind",
+    "pt": "Pirâmide dos Ventos",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "hatshepsut",
+    "en": "Temple of Queen Hatshepsut",
+    "pt": "Templo da Rainha Hatshepsut",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "karnak",
+    "en": "Ruins of Karnak",
+    "pt": "Ruínas de Karnak",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "abu-simbel",
+    "en": "Abu Simbel",
+    "pt": "Abu Simbel",
+    "oficial": true,
+    "categoria": "Al Simhara"
+  },
+  {
+    "id": "copper-quarry",
+    "en": "Copper Quarry",
+    "pt": "Pedreira de Cobre",
+    "oficial": false,
+    "categoria": "Al Simhara"
+  },
+  {
+    "id": "relic-sun",
+    "en": "Relic of the Sun",
+    "pt": "Relíquia do Sol",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "relic-life",
+    "en": "Relic of Life",
+    "pt": "Relíquia da Vida",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "relic-eternity",
+    "en": "Relic of Eternity",
+    "pt": "Relíquia da Eternidade",
+    "oficial": true,
+    "categoria": "Al Simhara",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "flame-fruit",
+    "en": "Flame Fruit",
+    "pt": "Fruta Flambada",
+    "oficial": true,
+    "categoria": "Plantas",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "mummitomium",
+    "en": "Mummitomium",
+    "pt": "Mumitômio",
+    "oficial": true,
+    "categoria": "Metais",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "copper",
+    "en": "Copper",
+    "pt": "Cobre",
+    "oficial": true,
+    "categoria": "Metais",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "gold",
+    "en": "Gold",
+    "pt": "Ouro",
+    "oficial": true,
+    "categoria": "Metais",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "turquoise",
+    "en": "Turquoise",
+    "pt": "Turquesa",
+    "oficial": true,
+    "categoria": "Gemas",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "alabaster",
+    "en": "Alabaster",
+    "pt": "Alabastro",
+    "oficial": true,
+    "categoria": "Gemas",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "pomegranate",
+    "en": "Pomegranate",
+    "pt": "Romã",
+    "oficial": true,
+    "categoria": "Plantas",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "shawarma",
+    "en": "Shawarma",
+    "pt": "Churrasco Grego",
+    "oficial": true,
+    "categoria": "Comidas",
+    "fonte": "Wiki PT-BR (Aventura/Al Simhara)"
+  },
+  {
+    "id": "crypt-moth",
+    "en": "Crypt Moth",
+    "pt": "Traça de Cripta",
+    "oficial": true,
+    "categoria": "Insetos",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "scarab",
+    "en": "Scarab (Egyptian Scarab Beetle)",
+    "pt": "Escaravelho Egito",
+    "oficial": true,
+    "categoria": "Insetos",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "morcucorp",
+    "en": "MorcuCorp",
+    "pt": "MorcuCorp",
+    "oficial": true,
+    "categoria": "Al Simhara"
+  },
+  {
+    "id": "life-state",
+    "en": "Life state",
+    "pt": "Estado de vida",
+    "oficial": true,
+    "categoria": "Sobrenatural",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "vampire",
+    "en": "Vampire",
+    "pt": "Vampiro",
+    "oficial": true,
+    "categoria": "Sobrenatural",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "werewolf",
+    "en": "Werewolf",
+    "pt": "Lobisomem",
+    "oficial": true,
+    "categoria": "Sobrenatural",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "lycanthropy",
+    "en": "Lycanthropy",
+    "pt": "Licantropia",
+    "oficial": true,
+    "categoria": "Sobrenatural",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "alchemy",
+    "en": "Alchemy",
+    "pt": "Alquimia",
+    "oficial": true,
+    "categoria": "Habilidades",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "elixir",
+    "en": "Elixir",
+    "pt": "Elixir",
+    "oficial": true,
+    "categoria": "Sobrenatural",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "potent-cure",
+    "en": "Potent Cure Elixir",
+    "pt": "Poderoso Elixir de Cura",
+    "oficial": true,
+    "categoria": "Elixires",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "cure-elixir",
+    "en": "Cure Elixir",
+    "pt": "Elixir de Cura",
+    "oficial": true,
+    "categoria": "Elixires",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "vampiric-sunscreen",
+    "en": "Vampiric Sunscreen",
+    "pt": "Protetor Solar Vampiresco",
+    "oficial": true,
+    "categoria": "Elixires",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "bottled-vampire",
+    "en": "Bottled Vampire's Bite",
+    "pt": "Mordida de Vampiro Engarrafada",
+    "oficial": true,
+    "categoria": "Elixires",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "bottled-lycan",
+    "en": "Bottled Curse of the Lycan",
+    "pt": "Maldição de Lobisomem Engarrafada",
+    "oficial": true,
+    "categoria": "Elixires",
+    "fonte": "Wiki PT-BR (Alquimia)",
+    "nota": "Um guia brasileiro (Critical Hits) chama de \"Maldição do Licantropo\"; seguimos a wiki em português."
+  },
+  {
+    "id": "wolfsbane",
+    "en": "Wolfsbane",
+    "pt": "Flor de Acônito",
+    "oficial": true,
+    "categoria": "Ingredientes",
+    "fonte": "Wiki PT-BR (Alquimia)",
+    "nota": "Também traduzida por fãs como \"Erva-de-Lobo\"."
+  },
+  {
+    "id": "moonstone",
+    "en": "Moonstone",
+    "pt": "Pedra da Lua",
+    "oficial": true,
+    "categoria": "Gemas",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "silver",
+    "en": "Silver",
+    "pt": "Prata",
+    "oficial": true,
+    "categoria": "Metais",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "red-valerian",
+    "en": "Red Valerian Root",
+    "pt": "Raiz de Valeriana Vermelha",
+    "oficial": true,
+    "categoria": "Ingredientes",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "hematite",
+    "en": "Hematite",
+    "pt": "Hematita",
+    "oficial": true,
+    "categoria": "Gemas",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "vampire-fish",
+    "en": "Vampire Fish",
+    "pt": "Peixe Vampiro",
+    "oficial": true,
+    "categoria": "Peixes",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "glowing-orbs",
+    "en": "Glowing Orbs",
+    "pt": "Orbes Brilhantes",
+    "oficial": true,
+    "categoria": "Ingredientes",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "ruby",
+    "en": "Ruby",
+    "pt": "Rubi",
+    "oficial": true,
+    "categoria": "Gemas",
+    "fonte": "Wiki PT-BR (Alquimia)"
+  },
+  {
+    "id": "aleister",
+    "en": "Aleister's Elixirs and Sundries",
+    "pt": "Elixires e Miudezas do Aleister",
+    "oficial": true,
+    "categoria": "Lugares",
+    "fonte": "Wiki PT-BR (Lobisomem)"
+  },
+  {
+    "id": "plasma-fruit",
+    "en": "Plasma Fruit",
+    "pt": "Fruta de Plasma",
+    "oficial": false,
+    "categoria": "Plantas",
+    "nota": "Nome mais usado por fãs; não encontrei confirmação no texto do jogo."
+  },
+  {
+    "id": "full-moon",
+    "en": "Full moon",
+    "pt": "Lua cheia",
+    "oficial": false,
+    "categoria": "Sobrenatural"
+  },
+  {
+    "id": "career",
+    "en": "Career",
+    "pt": "Carreira",
+    "oficial": true,
+    "categoria": "Profissões"
+  },
+  {
+    "id": "music-career",
+    "en": "Music career",
+    "pt": "Carreira Musical",
+    "oficial": true,
+    "categoria": "Profissões",
+    "fonte": "Wiki PT-BR (Carreira Musical)"
+  },
+  {
+    "id": "rock-branch",
+    "en": "Rock branch",
+    "pt": "Rock Elétrico",
+    "oficial": true,
+    "categoria": "Profissões",
+    "fonte": "Wiki PT-BR (Carreira Musical)"
+  },
+  {
+    "id": "symphonic-branch",
+    "en": "Symphonic branch",
+    "pt": "Sinfônica",
+    "oficial": true,
+    "categoria": "Profissões",
+    "fonte": "Wiki PT-BR (Carreira Musical)"
+  },
+  {
+    "id": "guitar",
+    "en": "Guitar (skill)",
+    "pt": "Violão",
+    "oficial": true,
+    "categoria": "Habilidades",
+    "fonte": "Wiki PT-BR (Carreira Musical)"
+  },
+  {
+    "id": "logic",
+    "en": "Logic (skill)",
+    "pt": "Lógica",
+    "oficial": true,
+    "categoria": "Habilidades",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "lifetime-wish",
+    "en": "Lifetime wish",
+    "pt": "Desejo duradouro",
+    "oficial": true,
+    "categoria": "Geral",
+    "fonte": "Wiki PT-BR (Desejo duradouro)",
+    "nota": "É o \"desejo para a vida\" do Sim."
+  },
+  {
+    "id": "fine-arts",
+    "en": "Fine Arts (degree)",
+    "pt": "Belas Artes",
+    "oficial": false,
+    "categoria": "Vida Universitária"
+  },
+  {
+    "id": "trait",
+    "en": "Trait",
+    "pt": "Traço de personalidade",
+    "oficial": true,
+    "categoria": "Geral",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "brave",
+    "en": "Brave",
+    "pt": "Bravio",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)",
+    "nota": "Correspondência feita pela categoria do traço (físico)."
+  },
+  {
+    "id": "daredevil",
+    "en": "Daredevil",
+    "pt": "Audacioso",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "charismatic",
+    "en": "Charismatic",
+    "pt": "Carismático",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "frugal",
+    "en": "Frugal",
+    "pt": "Mão Fechada",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "grumpy",
+    "en": "Grumpy",
+    "pt": "Rabugento",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "workaholic",
+    "en": "Workaholic",
+    "pt": "Viciado em Trabalho",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "neat",
+    "en": "Neat",
+    "pt": "Ordeiro",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "perfectionist",
+    "en": "Perfectionist",
+    "pt": "Perfeccionista",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "unflirty",
+    "en": "Unflirty",
+    "pt": "Não Galanteador",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "artistic",
+    "en": "Artistic",
+    "pt": "Artístico",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "ambitious",
+    "en": "Ambitious",
+    "pt": "Ambicioso",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "lucky",
+    "en": "Lucky",
+    "pt": "Sortudo",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "good",
+    "en": "Good",
+    "pt": "Bondoso",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "virtuoso",
+    "en": "Virtuoso",
+    "pt": "Virtuoso",
+    "oficial": true,
+    "categoria": "Traços",
+    "fonte": "Wiki PT-BR (Lista de traços)"
+  },
+  {
+    "id": "renaissance-sim",
+    "en": "Renaissance Sim",
+    "pt": "Sim Renascentista",
+    "oficial": true,
+    "categoria": "Desejos duradouros",
+    "fonte": "Wiki PT-BR (Desejo duradouro)"
+  },
+  {
+    "id": "perfect-garden",
+    "en": "The Perfect Garden",
+    "pt": "O Jardim Perfeito",
+    "oficial": true,
+    "categoria": "Desejos duradouros",
+    "fonte": "Wiki PT-BR (Desejo duradouro)"
+  },
+  {
+    "id": "rock-star-ltw",
+    "en": "Rock Star",
+    "pt": "Estrela do Rock",
+    "oficial": true,
+    "categoria": "Desejos duradouros",
+    "fonte": "Wiki PT-BR (Desejo duradouro)"
+  },
+  {
+    "id": "hit-movie-composer",
+    "en": "Hit Movie Composer",
+    "pt": "Compositor de Filmes de Sucesso",
+    "oficial": true,
+    "categoria": "Desejos duradouros",
+    "fonte": "Wiki PT-BR (Desejo duradouro)"
+  },
+  {
+    "id": "halls-lost-army",
+    "en": "Halls of the Lost Army",
+    "pt": "Salões do Exército Perdido",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "dragons-maw",
+    "en": "The Dragon's Maw",
+    "pt": "Ventre do Dragão",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "dragon-springs",
+    "en": "Dragon Springs",
+    "pt": "Nascente do Dragão",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "resolute-fist-retreat",
+    "en": "Resolute Fist Retreat",
+    "pt": "Refúgio do Punho Firme",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "temple-of-heaven",
+    "en": "The Temple of Heaven",
+    "pt": "Templo do Paraíso",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "terracotta-army",
+    "en": "The Terracotta Army",
+    "pt": "Exército de Terracota",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "phoenix-academy",
+    "en": "Phoenix Academy",
+    "pt": "Dojô Fênix de Artes Marciais",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "scholars-garden",
+    "en": "Scholar's Garden",
+    "pt": "Jardim do Sábio",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "hot-springs",
+    "en": "Hot Springs",
+    "pt": "Termas Quentes",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "pangus-axe",
+    "en": "Pangu's Axe",
+    "pt": "Machado de Pangu",
+    "oficial": true,
+    "categoria": "Shang Simla",
+    "fonte": "Uso comum (wiki PT)"
+  },
+  {
+    "id": "forgotten-burial-mound",
+    "en": "Forgotten Burial Mound",
+    "pt": "Mamoa Esquecida",
+    "oficial": true,
+    "categoria": "Champs Les Sims",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "chateau-landgraab",
+    "en": "Chateau du Landgraab",
+    "pt": "Château Quero-Tudo-Que-É-Seu",
+    "oficial": true,
+    "categoria": "Champs Les Sims",
+    "fonte": "Wiki PT-BR",
+    "nota": "Landgraab virou \"Quero-Tudo-Que-É-Seu\" no jogo em português."
+  },
+  {
+    "id": "nectary",
+    "en": "Nectary",
+    "pt": "Produtora de Néctar",
+    "oficial": true,
+    "categoria": "Champs Les Sims",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "tuathas-garden",
+    "en": "Tuatha's Garden",
+    "pt": "Jardim de Tuatha",
+    "oficial": true,
+    "categoria": "Champs Les Sims",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "eastern-hills-cemetery",
+    "en": "Eastern Hills Cemetery",
+    "pt": "Cemitério da Encosta Leste",
+    "oficial": true,
+    "categoria": "Champs Les Sims",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "pemmican",
+    "en": "Pemmican",
+    "pt": "Carne Seca",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Recompensa de aventura)"
+  },
+  {
+    "id": "escape-dust",
+    "en": "Escape Dust",
+    "pt": "Poeira de Fuga",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Recompensa de aventura)"
+  },
+  {
+    "id": "skeleton-keystone",
+    "en": "Skeleton Keystone",
+    "pt": "Pedra de Chave Mestra",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Recompensa de aventura)"
+  },
+  {
+    "id": "sands-of-understanding",
+    "en": "Sands of Understanding",
+    "pt": "Areias do Entendimento",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Recompensa de aventura)"
+  },
+  {
+    "id": "master-thiefs-coin",
+    "en": "Master Thief's Coin",
+    "pt": "Moeda do Ladrão",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Recompensa de aventura)"
+  },
+  {
+    "id": "mummy-snacks",
+    "en": "Mummy Snacks",
+    "pt": "Lanche de Múmia",
+    "oficial": true,
+    "categoria": "Volta ao Mundo",
+    "fonte": "Wiki PT-BR (Recompensa de aventura)"
+  },
+  {
+    "id": "red-assassin-bug",
+    "en": "Red Assassin Bug",
+    "pt": "Reduvídeo Vermelho",
+    "oficial": true,
+    "categoria": "Insetos",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "dragon-fish",
+    "en": "Dragon Fish",
+    "pt": "Aruanã",
+    "oficial": true,
+    "categoria": "Peixes",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "lapis-lazuli",
+    "en": "Lapis Lazuli",
+    "pt": "Lápis-Lázuli",
+    "oficial": true,
+    "categoria": "Gemas",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "cerambyx-beetle",
+    "en": "Cerambyx Beetle",
+    "pt": "Besouro Cerambyx",
+    "oficial": true,
+    "categoria": "Insetos",
+    "fonte": "Wiki PT-BR"
+  },
+  {
+    "id": "glowy-fly",
+    "en": "Glowy Fly",
+    "pt": "Mosca Brilhante",
+    "oficial": true,
+    "categoria": "Insetos",
+    "fonte": "Wiki PT-BR"
+  }
+]

@@ -1,0 +1,16 @@
+---
+import { formatarSimoleons } from '../lib/site';
+interface Props {
+  r?: { visto?: number; moedas?: number; simoleons?: number | 'variavel'; itens?: string[] };
+}
+const { r } = Astro.props;
+const vazio = !r || (!r.visto && !r.moedas && r.simoleons === undefined && !(r.itens?.length));
+---
+{!vazio && r && (
+  <div class="recompensa" aria-label="Recompensa">
+    {r.visto && <span class="ficha-recompensa visto">+{r.visto} visto</span>}
+    {r.moedas && <span class="ficha-recompensa">+{r.moedas} moedas ancestrais</span>}
+    {r.simoleons !== undefined && <span class="ficha-recompensa">{formatarSimoleons(r.simoleons)}</span>}
+    {r.itens?.map((i) => <span class="ficha-recompensa">{i}</span>)}
+  </div>
+)}

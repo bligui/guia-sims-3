@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "tumba-da-descoberta",
+    "destino": "al-simhara",
+    "ordem": 1,
+    "nome": "Tumba da Descoberta",
+    "nomeEn": "Tomb of Discovery",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "endereco": "34 Quarry View Place, ao lado do acampamento",
+    "acesso": "Livre. É a tumba-tutorial, usada na etapa \"Um Teste Inicial\".",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Sinete da Tumba da Descoberta",
+      "Um vaso canópico",
+      "Moedas e relíquias pequenas"
+    ],
+    "passos": [
+      "Pegue a pedra de chave em meia-lua no baú da primeira sala e use-a na fechadura de meia-lua.",
+      "As placas de engrenagem no chão só ficam ligadas com peso em cima: empurre as estátuas até elas.",
+      "Os papéis da aventura estão no baú brilhante da última sala. Ao abri-lo, uma porta secreta aparece.",
+      "Procure paredes com rachaduras: atrás de uma delas há um vaso canópico e o sinete da tumba."
+    ],
+    "aventuras": [
+      "al-simhara-negocios-no-exterior"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "GamesRadar: Al Simhara guide",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "piramide-das-areias-ardentes",
+    "destino": "al-simhara",
+    "ordem": 2,
+    "nome": "Pirâmide das Areias Ardentes",
+    "nomeEn": "Pyramid of the Burning Sands",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "A primeira metade é livre. A segunda precisa da chave recebida em \"Em Direção ao Fogo\".",
+    "dificuldade": "media",
+    "habilidades": [
+      "Atlético (portas escondidas e entulho)"
+    ],
+    "itensNecessarios": [
+      "Chuveiros Enlatados",
+      "Machado de Pangu (opcional, para a sala da pedra gigante)"
+    ],
+    "destaques": [
+      "Sinete da Tumba da Rocha (primeira metade)",
+      "Sala do tesouro com 6 baús e uma múmia",
+      "Frutas Flambadas na segunda metade",
+      "Sinete da Tumba das Areias Ardentes"
+    ],
+    "passos": [
+      "Na primeira metade, empurre estátuas para cima das armadilhas de fogo para desarmá-las.",
+      "Há portas escondidas à esquerda e à direita da sala grande: procure as paredes com marcas.",
+      "A sala com 6 baús tem uma múmia. Leve Petiscos para Múmia se não quiser lutar.",
+      "Com a chave de \"Em Direção ao Fogo\", abra a segunda metade. As Frutas Flambadas crescem lá dentro: colha 5.",
+      "Uma pedra gigante bloqueia uma sala extra; só o Machado de Pangu (de Shang Simla) a quebra."
+    ],
+    "aventuras": [
+      "al-simhara-negocios-no-exterior"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "GamesRadar: Al Simhara guide (pág. 2)",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/2/"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "O glossário traz \"Areias Ardentes\" como nome oficial; \"Tumba da Rocha\" é tradução nossa."
+  },
+  {
+    "id": "grande-piramide",
+    "destino": "al-simhara",
+    "ordem": 3,
+    "nome": "A Grande Pirâmide",
+    "nomeEn": "The Great Pyramid",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "Livre. A Relíquia da Eternidade (\"A Terceira Relíquia\") fica lá dentro.",
+    "dificuldade": "dificil",
+    "habilidades": [
+      "Atlético",
+      "Habilidoso (desarmar armadilhas)"
+    ],
+    "itensNecessarios": [
+      "Muita comida seca",
+      "Chuveiros Enlatados",
+      "Barraca",
+      "Machado de Pangu (opcional)"
+    ],
+    "destaques": [
+      "Relíquia da Eternidade",
+      "Sinete do Covil das Almas Perdidas",
+      "Nível superior de tesouro (com o Machado de Pangu)"
+    ],
+    "passos": [
+      "Junte as pedras de chave em estrela pelo caminho. Paredes com hieróglifos escondem portas secretas.",
+      "A pedra de chave do núcleo da terra fica dentro de um sarcófago.",
+      "A chave das Profundezas da Tumba da Morte está na sala do pântano.",
+      "Na sala da caveira, inspecione primeiro o olho esquerdo e depois o direito.",
+      "A sala final tem múmias. A relíquia fica ali; o sinete, na mesma área.",
+      "Com o Machado de Pangu, quebre a pedra que leva ao nível superior de tesouro."
+    ],
+    "aventuras": [
+      "al-simhara-negocios-no-exterior",
+      "al-simhara-passeios-pelas-tumbas"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      },
+      {
+        "titulo": "Critical Hits: pirâmide de Al Simhara",
+        "url": "https://criticalhits.com.br/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "grande-esfinge",
+    "destino": "al-simhara",
+    "ordem": 4,
+    "nome": "A Grande Esfinge",
+    "nomeEn": "The Great Sphinx",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "Livre. Também é o lugar da cura da maldição da múmia.",
+    "dificuldade": "media",
+    "habilidades": [
+      "Atlético"
+    ],
+    "itensNecessarios": [
+      "Chuveiros Enlatados"
+    ],
+    "destaques": [
+      "Estátua da Paz da Alma (cura a maldição da múmia)",
+      "Sinete das Câmaras da Paz da Alma",
+      "Porão lateral com gemas valiosas"
+    ],
+    "passos": [
+      "Pise na placa do chão logo no início: ela desliga 4 armadilhas.",
+      "Na sala com o poço de mergulho, mergulhe na água rosa para abrir uma porta secreta.",
+      "Atrás das cadeiras há uma porta escondida com uma pedra de chave em estrela.",
+      "Passe pelo labirinto até a Estátua da Paz da Alma. O sinete fica em salas escondidas perto da sala com dez cadeiras.",
+      "Do lado de fora, procure uma placa de pé: ela abre um porão lateral com gemas valiosas."
+    ],
+    "aventuras": [
+      "al-simhara-maldicao-da-mumia",
+      "al-simhara-passeios-pelas-tumbas"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "GamesRadar: Al Simhara guide (pág. 3)",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/3/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "tumba-do-oceano-deserto",
+    "destino": "al-simhara",
+    "ordem": 5,
+    "nome": "Tumba do Oceano Deserto (Pirâmide do Céu)",
+    "nomeEn": "Tomb of the Desert Ocean (Sky Pyramid)",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "A entrada abre durante a cadeia principal, depois de invadir o QG da MorcuCorp.",
+    "dificuldade": "dificil",
+    "habilidades": [
+      "Atlético",
+      "Habilidoso"
+    ],
+    "itensNecessarios": [
+      "Machado de Pangu (para 3 pedras gigantes)",
+      "Chuveiros Enlatados"
+    ],
+    "destaques": [
+      "Relíquia da Vida",
+      "Plantas raras: Fruta da Vida, Flor da Morte e árvore de dinheiro",
+      "Sinete da Tumba do Oceano Deserto"
+    ],
+    "passos": [
+      "Atravesse as piscinas recolhendo as pedras de chave em estrela.",
+      "Cuidado com as armadilhas elétricas: desarme ou contorne.",
+      "A pedra de chave do Coração do Templo da Água abre a parte final.",
+      "Na última câmara há 4 portas escondidas e as plantas raras. A Relíquia da Vida está lá.",
+      "Três pedras gigantes só saem com o Machado de Pangu."
+    ],
+    "aventuras": [
+      "al-simhara-negocios-no-exterior"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "GamesRadar: Al Simhara guide (pág. 3)",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/3/"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "\"Pirâmide do Céu\" e \"Tumba do Oceano Deserto\" são traduções nossas."
+  },
+  {
+    "id": "piramide-dos-ventos",
+    "destino": "al-simhara",
+    "ordem": 6,
+    "nome": "Pirâmide dos Ventos",
+    "nomeEn": "Pyramid of the Winds",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "Livre. É a última parada de \"Passeios pelas Tumbas\".",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Um baú e um sarcófago"
+    ],
+    "passos": [
+      "É pequena: um baú, três escadarias e um sarcófago.",
+      "O objetivo de \"A Terceira Relíquia\" aponta para cá por engano. A relíquia está na Grande Pirâmide."
+    ],
+    "aventuras": [
+      "al-simhara-passeios-pelas-tumbas"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "templo-hatshepsut",
+    "destino": "al-simhara",
+    "ordem": 7,
+    "nome": "Templo da Rainha Hatshepsut",
+    "nomeEn": "Temple of Queen Hatshepsut",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "As salas internas só abrem pela cadeia \"Em Busca do Amor\".",
+    "dificuldade": "media",
+    "habilidades": [
+      "Atlético"
+    ],
+    "itensNecessarios": [],
+    "destaques": [
+      "Aposentos dos Servos",
+      "Aposentos pessoais da rainha (diário)",
+      "Sinete da Rainha Hatshepsut"
+    ],
+    "passos": [
+      "A entrada fica do lado esquerdo do templo, subindo uma escadinha.",
+      "Nos Aposentos dos Servos, o corredor é longo; os dois últimos quartos têm portas escondidas.",
+      "Os aposentos pessoais da rainha abrem na etapa final, \"Deixando o Amor para Lá\"."
+    ],
+    "aventuras": [
+      "al-simhara-rainha-hatshepsut",
+      "al-simhara-passeios-pelas-tumbas"
+    ],
+    "fontes": [
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      },
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "porao-do-mercado",
+    "destino": "al-simhara",
+    "ordem": 8,
+    "nome": "Porão do Mercado",
+    "nomeEn": "Bazaar Basement",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": true,
+    "acesso": "Pelo prédio pequeno com feno ou madeira no mercado. Algumas portas pedem chaves das aventuras.",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Chave do depósito 5 (cadeia da Hatshepsut)",
+      "Chave 4 (\"O Amor Está Debaixo da Terra\")"
+    ],
+    "destaques": [
+      "Pedra da Lua escondida atrás dos fardos de feno",
+      "Sinete do Porão do Mercado"
+    ],
+    "passos": [
+      "Procure a pedra da lua atrás dos fardos de feno.",
+      "Use \"Olhar Através\" na janela para descobrir salas.",
+      "As portas numeradas abrem com as chaves das etapas da cadeia da Hatshepsut."
+    ],
+    "aventuras": [
+      "al-simhara-rainha-hatshepsut"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "Critical Hits: mercado de Al Simhara",
+        "url": "https://criticalhits.com.br/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "pedreira-de-cobre",
+    "destino": "al-simhara",
+    "ordem": 9,
+    "nome": "Pedreira de Cobre",
+    "nomeEn": "Copper Quarry",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": true,
+    "acesso": "Fica numa ilha. Precisa do Machado de Pangu ou do Zeneporte (Artes Marciais) para entrar.",
+    "dificuldade": "media",
+    "habilidades": [
+      "Artes Marciais (Zeneporte, opcional)"
+    ],
+    "itensNecessarios": [
+      "Machado de Pangu ou Zeneporte"
+    ],
+    "destaques": [
+      "Sinete da Pedreira de Cobre",
+      "Muito cobre"
+    ],
+    "passos": [
+      "Chegue à ilha e abra caminho com o Machado de Pangu (ou use o Zeneporte).",
+      "Procure a porta dupla escondida.",
+      "O baú que pede pedra de chave em estrela guarda o sinete."
+    ],
+    "aventuras": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "abu-simbel",
+    "destino": "al-simhara",
+    "ordem": 10,
+    "nome": "Abu Simbel",
+    "nomeEn": "Abu Simbel",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "Para entrar, doe uma relíquia Antiga (ou mais velha) e uma pedra espacial minúscula, que aparece perto da margem do rio.",
+    "dificuldade": "dificil",
+    "habilidades": [
+      "Artes Marciais (Zeneporte)"
+    ],
+    "itensNecessarios": [
+      "Relíquia Antiga ou mais velha",
+      "Pedra espacial minúscula"
+    ],
+    "destaques": [
+      "Sinete do Santuário de Hórus",
+      "Olhos de Hórus (estatuetas)",
+      "Salas dos sacerdotes vermelho e azul"
+    ],
+    "passos": [
+      "Faça as duas doações na entrada.",
+      "Use o Zeneporte para alcançar a estátua que precisa ser movida; atrás dela está o sinete.",
+      "Nos Olhos de Hórus, doe as estatuetas antes de pegá-las.",
+      "Explore as salas dos sacerdotes vermelho e azul."
+    ],
+    "aventuras": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "ruinas-de-karnak",
+    "destino": "al-simhara",
+    "ordem": 11,
+    "nome": "Ruínas de Karnak",
+    "nomeEn": "Karnak Ruins",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": false,
+    "acesso": "Livre. A tumba grande que ficaria embaixo foi cortada do jogo.",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Fragmento de sarcófago",
+      "Alabastro e moedas"
+    ],
+    "passos": [
+      "Uma sala só, com um baú: fragmento de sarcófago, alabastro e moedas."
+    ],
+    "aventuras": [
+      "al-simhara-passeios-pelas-tumbas"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "nexo-das-armadilhas",
+    "destino": "al-simhara",
+    "ordem": 12,
+    "nome": "Nexo das Armadilhas Antigas",
+    "nomeEn": "Ancient Trap Nexus",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "escondida": true,
+    "endereco": "7 Marketview Place (família Rashid)",
+    "acesso": "Escada no pátio da casa. Aberto pela aventura \"Armadilhas em Casa\".",
+    "dificuldade": "facil",
+    "habilidades": [
+      "Habilidoso"
+    ],
+    "itensNecessarios": [],
+    "destaques": [
+      "Treino de desarmar armadilhas"
+    ],
+    "passos": [
+      "Use \"Tentar Atravessar\" nos ladrilhos vermelhos: atravessar com sucesso desarma a armadilha."
+    ],
+    "aventuras": [
+      "al-simhara-armadilhas-em-casa"
+    ],
+    "fontes": [
+      {
+        "titulo": "GamesRadar: Al Simhara guide (pág. 4)",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/4/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "saloes-do-exercito-perdido",
+    "destino": "shang-simla",
+    "ordem": 1,
+    "nome": "Salões do Exército Perdido",
+    "nomeEn": "Halls of the Lost Army",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "endereco": "Palácio Proibido",
+    "acesso": "Pedra de chave recebida em \"Procurando Aventura?\".",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Relíquia da aventura",
+      "Baús escondidos",
+      "Moedas ancestrais"
+    ],
+    "passos": [
+      "Pise no interruptor da entrada para revelar a escada e use a pedra de chave na fechadura.",
+      "Puxe a estátua até a placa e pise no interruptor ao lado quando ela estiver no lugar.",
+      "Uma armadilha elétrica bloqueia a sala: empurre uma estátua por cima dela para desarmá-la. Quebre o entulho do canto, que esconde um interruptor.",
+      "Mergulhe no poço, aceite o túnel e pegue a pedra de chave em estrela no baú. Volte e use-a na última porta.",
+      "Na sala final, um interruptor abre a porta secreta de volta para a escada."
+    ],
+    "aventuras": [
+      "shang-simla-exercito-perdido"
+    ]
+  },
+  {
+    "id": "ventre-do-dragao",
+    "destino": "shang-simla",
+    "ordem": 2,
+    "nome": "Ventre do Dragão",
+    "nomeEn": "The Dragon's Maw",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "endereco": "Alameda do Dragão do Oeste, 10",
+    "acesso": "Entrada pela boca do dragão. As partes de baixo pedem pedras de chave das aventuras do Ventre do Dragão.",
+    "dificuldade": "dificil",
+    "habilidades": [
+      "Artes Marciais (ajuda contra as múmias)"
+    ],
+    "itensNecessarios": [
+      "Comida seca",
+      "Barraca",
+      "Lanche de Múmia ou Poção de Coragem Líquida"
+    ],
+    "destaques": [
+      "Múmia de Dong Huo",
+      "Sala que parece uma biblioteca",
+      "Sarcófagos e moedas ancestrais"
+    ],
+    "passos": [
+      "Use a pedra de chave na fechadura dourada e desça. Há três estátuas: uma esconde uma placa atrás dela; acerte as estátuas nas placas para abrir as portas.",
+      "Puxe uma estátua para achar um buraco na parede atrás dela, quebre os entulhos e resolva as salas do meio.",
+      "Os andares de baixo têm muitas armadilhas. Tirar as estátuas de cima das placas desliga parte delas.",
+      "Pegue as pedras de chave nas mesas, abra as duas portas e chegue à sala de Dong Huo. Duas outras múmias saem dos sarcófagos.",
+      "Abra o baú do meio e fique pisando nos interruptores até aparecer o aviso de que Dong Huo está preso. A porta do tesouro se abre."
+    ],
+    "aventuras": [
+      "shang-simla-ventre-do-dragao-1",
+      "shang-simla-ventre-do-dragao-2",
+      "shang-simla-ventre-do-dragao-3"
+    ]
+  },
+  {
+    "id": "refugio-do-punho-firme",
+    "destino": "shang-simla",
+    "ordem": 3,
+    "nome": "Refúgio do Punho Firme",
+    "nomeEn": "Resolute Fist Retreat",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "endereco": "Vale do Paraíso, 110",
+    "acesso": "Pedra de chave da cadeia \"A Ordem do Punho Firme\".",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Pertences dos monges"
+    ],
+    "passos": [
+      "Pise no interruptor da entrada, desça e use a pedra de chave na fechadura dourada.",
+      "Puxe a estátua de cima e inspecione o buraco atrás dela: aparecem duas placas. Leve as estátuas até elas e passe pela porta lateral.",
+      "Na porta do meio há 3 ou 4 armadilhas perto do interruptor. Leve a estátua até ele.",
+      "Pegue o tesouro, mergulhe no poço e entregue o que encontrou."
+    ],
+    "aventuras": [
+      "shang-simla-ordem-punho-firme"
+    ]
+  },
+  {
+    "id": "templo-do-paraiso",
+    "destino": "shang-simla",
+    "ordem": 4,
+    "nome": "Templo do Paraíso",
+    "nomeEn": "The Temple of Heaven",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "endereco": "Rua do Paraíso, 100",
+    "acesso": "A tumba fica no prédio da direita, nos fundos. Cada parte abre com uma pedra de chave de aventura.",
+    "dificuldade": "dificil",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Comida seca",
+      "Barraca"
+    ],
+    "destaques": [
+      "Machado de Pangu",
+      "Escritos de Qin Shan Hu (Refúgio do Monge Ancestral)",
+      "Pertences dos monges"
+    ],
+    "passos": [
+      "Machado de Pangu: num dos cantos cobertos há uma escada. Quebre o entulho, use a pedra de chave e siga até o salão com escada cercada de pilares.",
+      "Mergulhe no poço, aceite o túnel e suba e desça as escadas indicadas até a escada nova do canto. O machado está na parede.",
+      "Com o machado, quebre as pedras gigantes: três, depois duas, depois mais uma, subindo a cada grupo.",
+      "Refúgio do Monge Ancestral: na sala com dois quartinhos, inspecione o buraco dentro de um deles, mergulhe no poço e inspecione o buraco dourado.",
+      "Na segunda visita, mova as estátuas dos cantos para revelar um buraco, depois leve-as às placas. Siga as portas até a sala do meio e abra o baú dourado."
+    ],
+    "aventuras": [
+      "shang-simla-machado-de-pangu",
+      "shang-simla-qin-shan-hu",
+      "shang-simla-ordem-punho-firme"
+    ]
+  },
+  {
+    "id": "exercito-de-terracota",
+    "destino": "shang-simla",
+    "ordem": 5,
+    "nome": "Exército de Terracota",
+    "nomeEn": "The Terracotta Army",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "endereco": "Alameda do Dragão do Oeste, 5",
+    "acesso": "Pedra de Chave do Primeiro Imperador, da cadeia \"Ajudando um Ancião\" (visto 3).",
+    "dificuldade": "dificil",
+    "habilidades": [
+      "Artes Marciais (ajuda contra as múmias)"
+    ],
+    "itensNecessarios": [
+      "Poeira de Fuga (ou Zeneporte)",
+      "Lanche de Múmia",
+      "Machado de Pangu"
+    ],
+    "destaques": [
+      "Lança do Dragão",
+      "Sinete da Tumba do Primeiro Imperador",
+      "Biblioteca escondida"
+    ],
+    "passos": [
+      "Use a pedra de chave do Primeiro Imperador e desça. Uma estátua na direita vai até a placa e revela a escada do lado oposto.",
+      "Há dardos escondidos em volta dos assentos do centro. No corredor em U, os interruptores desligam as armadilhas.",
+      "Volte para pegar a pedra de chave das Câmaras Internas. Abrir o baú cinza revela duas portas secretas.",
+      "Pista da parede: o caminho dos justos é de jade. Ande só pelos ladrilhos verdes.",
+      "Sala da esquerda: estátua na placa do caminho verde, quebre a pedra gigante com o machado, mergulhe e pegue a pedra de chave no sarcófago verde.",
+      "Sala da direita: não dá para contornar todas as armadilhas, então leve Poeira de Fuga ou use o Zeneporte. Os interruptores abrem a escada da biblioteca.",
+      "Da biblioteca, siga até os baús do tesouro, onde está a Lança do Dragão."
+    ],
+    "aventuras": [
+      "shang-simla-primeiro-imperador"
+    ]
+  },
+  {
+    "id": "cavernas-do-mercado",
+    "destino": "shang-simla",
+    "ordem": 6,
+    "nome": "Cavernas do Mercado",
+    "nomeEn": "Market Caverns",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": true,
+    "endereco": "Embaixo do Mercado de Shang Simla",
+    "acesso": "Buraco branco atrás da loja do mercado, na cadeia \"O Tesouro de Dong Huo\".",
+    "dificuldade": "media",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Carruagem antiga",
+      "Pedra de chave em meia-lua"
+    ],
+    "passos": [
+      "Inspecione o buraco branco atrás da loja e desça. Abra o sarcófago para liberar uma sala nova.",
+      "Prestar homenagem nos dois túmulos libera buracos extras (opcional).",
+      "Mergulhe no poço, passe pela porta secreta e desça dois andares. Procure o buraco na parede logo à vista.",
+      "Ache a carruagem: a porta acima dela leva a uma sala cheia de estátuas. Leve a certa até a placa.",
+      "Pegue a pedra de meia-lua no pedestal, abra a porta vermelha dupla e leve o item ao Sim da aventura."
+    ],
+    "aventuras": [
+      "shang-simla-tesouro-dong-huo"
+    ]
+  },
+  {
+    "id": "tesouro-de-dong-huo",
+    "destino": "shang-simla",
+    "ordem": 7,
+    "nome": "Tesouro de Dong Huo",
+    "nomeEn": "Dong Huo's Treasure Trove",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": true,
+    "endereco": "Entre as árvores da vila",
+    "acesso": "Interruptor escondido no chão; pedra de chave dourada da cadeia \"O Tesouro de Dong Huo\".",
+    "dificuldade": "media",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Poeira de Fuga (se não achar as 4 pedras de meia-lua)"
+    ],
+    "destaques": [
+      "Ouro do senhor da guerra",
+      "Muitas pedras de meia-lua"
+    ],
+    "passos": [
+      "Pise no interruptor entre as árvores e desça. Use a pedra dourada.",
+      "São quatro salas grandes: pegue todas as pedras de meia-lua (no mínimo três).",
+      "No corredor comprido há 4 fechaduras de meia-lua. Cada pedra colocada faz surgir um interruptor que desarma uma armadilha.",
+      "Afaste as duas estátuas da vermelha e empurre a vermelha até a placa. A porta da direita leva ao baú dourado."
+    ],
+    "aventuras": [
+      "shang-simla-tesouro-dong-huo"
+    ]
+  },
+  {
+    "id": "caverna-das-termas-quentes",
+    "destino": "shang-simla",
+    "ordem": 8,
+    "nome": "Caverna das Termas Quentes",
+    "nomeEn": "Hot Springs Cave",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": true,
+    "endereco": "Embaixo do parque Termas Quentes",
+    "acesso": "Pedra gigante que só o Machado de Pangu quebra.",
+    "dificuldade": "media",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Machado de Pangu",
+      "Barraca",
+      "Comida seca"
+    ],
+    "destaques": [
+      "Relíquia de \"Pedra Esmagada!\"",
+      "Sinete da Caverna das Termas Quentes"
+    ],
+    "passos": [
+      "Quebre a pedra e mergulhe no poço. O interruptor tem fogo: espere ele apagar ou use o Zeneporte.",
+      "Duas placas: leve as estátuas até elas.",
+      "Na sala do meio, leve a estátua de placa em placa para desarmar as armadilhas enquanto pisa nos interruptores.",
+      "Mergulhe de novo, passe pelas portas laterais e aceite o túnel no último poço para voltar à superfície."
+    ],
+    "aventuras": [
+      "shang-simla-machado-de-pangu"
+    ]
+  },
+  {
+    "id": "mamoa-esquecida",
+    "destino": "champs-les-sims",
+    "ordem": 1,
+    "nome": "Mamoa Esquecida",
+    "nomeEn": "Forgotten Burial Mound",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "acesso": "Livre. Fica atrás da Produtora de Néctar. É a tumba-tutorial da França.",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Bola de beisebol da aventura",
+      "Pedra de chave em coração",
+      "Titânio e ametista escondidos"
+    ],
+    "passos": [
+      "Desça a escada da entrada, limpe o entulho e inspecione a parede larga atrás dele: é uma porta secreta.",
+      "Pise nas placas para abrir as portas. Inspecione o buraquinho na parede (podem sair insetos, mas a porta abre).",
+      "Limpe o entulho do meio (não o do canto) para pegar a pedra de coração e abrir a próxima porta.",
+      "Puxe as estátuas para as placas até descer ao jardim interno. A porta grande de cima leva ao fim; as outras guardam baús, moedas e titânio.",
+      "Inspecione o buraco no chão para achar a bola de beisebol. A porta do canto superior direito é um atalho para sair."
+    ],
+    "aventuras": [
+      "champs-les-sims-pilhagem-celta"
+    ],
+    "notas": "Um interruptor no canto do círculo de pedras abre uma segunda tumba curta, boa para colecionáveis."
+  },
+  {
+    "id": "chateau-quero-tudo",
+    "destino": "champs-les-sims",
+    "ordem": 2,
+    "nome": "Château Quero-Tudo-Que-É-Seu",
+    "nomeEn": "Chateau du Landgraab",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "acesso": "Cada ala abre com a pedra de chave de uma aventura (biblioteca, documentos).",
+    "dificuldade": "media",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Papéis sobre Néctar (biblioteca)",
+      "Documentos do almirante (3º andar)"
+    ],
+    "passos": [
+      "Biblioteca: entre pela porta do poste de luz. A fechadura fica na sala logo à frente.",
+      "Para desarmar as armadilhas da biblioteca, leia o recado na parede da sala do meio e ligue a música. O item está no baú dourado.",
+      "Documentos: use a pedra de chave, ligue a música e empurre as estátuas para as placas. O 2º e o 3º andar ficam livres.",
+      "Resolva os quebra-cabeças de cada sala; os documentos estão no escritório do 3º andar."
+    ],
+    "aventuras": [
+      "champs-les-sims-historia-do-nectar",
+      "champs-les-sims-quero-tudo"
+    ]
+  },
+  {
+    "id": "casebre-do-caseiro",
+    "destino": "champs-les-sims",
+    "ordem": 3,
+    "nome": "Casebre do Caseiro",
+    "nomeEn": "Groundkeeper's Shack",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "acesso": "Pedra de chave em coração ao lado da porta. Se não tiver, há uma no porão.",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Pedra de chave em coração"
+    ],
+    "destaques": [
+      "Diário do caseiro",
+      "Relíquia francesa"
+    ],
+    "passos": [
+      "Fica atrás do château. Encaixe a pedra de coração ao lado da porta.",
+      "Sem pedra? Desça ao porão: há uma na mesa, junto com uma relíquia francesa.",
+      "Entre e siga até o último cômodo escuro."
+    ],
+    "aventuras": [
+      "champs-les-sims-quero-tudo"
+    ]
+  },
+  {
+    "id": "adega-produtora-de-nectar",
+    "destino": "champs-les-sims",
+    "ordem": 4,
+    "nome": "Adega da Produtora de Néctar e Tumba de Isael",
+    "nomeEn": "Nectary Cellar / Tomb of Isael",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": false,
+    "acesso": "Pedras de chave da cadeia Necteaux (visto 3). Cada parte abre numa etapa.",
+    "dificuldade": "dificil",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Pedra de chave em coração (achada lá dentro)",
+      "Comida seca",
+      "Barraca"
+    ],
+    "destaques": [
+      "Néctar de 5.000 anos",
+      "Os três buracos das joias",
+      "Safira da Lua Crescente"
+    ],
+    "passos": [
+      "Pela porta aberta do porão, procure o piso marrom redondo: é uma porta secreta. A pedra de chave do Mercador abre a sala da arca.",
+      "Abrir a arca revela duas portas escondidas e a sala dos três buracos. Um interruptor à direita é saída rápida.",
+      "Depois do Egito, inspecione os buracos: o rubi se encaixa sozinho. Pegue a pedra do pedestal e procure a porta secreta entre as duas cabeças de faraó.",
+      "Tumba de Isael: desça dois andares. Use o banheiro para abrir a porta dos tesouros e vá pela porta dupla da esquerda.",
+      "Inspecione o buraco branco, leve a estátua à placa do meio e guarde a pedra de coração que aparece.",
+      "Pela porta dupla da direita, procure a porta com ladrilhos brancos. Coloque algo no pedestal, quebre o entulho e suba para pegar a safira."
+    ],
+    "aventuras": [
+      "champs-les-sims-necteaux"
+    ]
+  },
+  {
+    "id": "tumba-de-necteaux",
+    "destino": "champs-les-sims",
+    "ordem": 5,
+    "nome": "Tumba de Jean Necteaux",
+    "nomeEn": "Tomb of Jean Necteaux",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": true,
+    "acesso": "Encaixar a esmeralda no último buraco da adega.",
+    "dificuldade": "media",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Receita Ancestral de Néctar",
+      "Saco de dinheiro",
+      "Relíquia francesa"
+    ],
+    "passos": [
+      "Desça e procure a porta secreta na parede entre os cachos de uva.",
+      "Abra os sarcófagos e passe pela porta; o interruptor lá em cima leva para fora.",
+      "Antes de sair, desça de novo: pegue o saco de dinheiro e a garrafa de néctar e puxe a estátua para achar um buraco com relíquia."
+    ],
+    "aventuras": [
+      "champs-les-sims-necteaux"
+    ]
+  },
+  {
+    "id": "jardim-de-tuatha",
+    "destino": "champs-les-sims",
+    "ordem": 6,
+    "nome": "Jardim de Tuatha (Ilhota)",
+    "nomeEn": "Tuatha's Garden / The Little Island",
+    "oficial": true,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": true,
+    "acesso": "Pedras gigantes na entrada: precisa do Machado de Pangu.",
+    "dificuldade": "dificil",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Machado de Pangu",
+      "Poeira de Fuga ou Zeneporte"
+    ],
+    "destaques": [
+      "Frutas raras para colher",
+      "Saída numa ilhota no mar"
+    ],
+    "passos": [
+      "Quebre as pedras e desça. Leve todas as estátuas às placas (a estátua suja cobre duas).",
+      "Em certo ponto você precisa ficar preso num canto para revelar um buraco; saia com Poeira de Fuga ou Zeneporte.",
+      "Há salas com frutas para colher. Siga as escadas novas que aparecem na sala do meio.",
+      "Mergulhe no poço (se não der, desarme uma armadilha e tente de novo) e aceite o túnel: você sai na ilhota.",
+      "Na ilhota, estátuas nas placas abrem os baús e a porta dupla de saída."
+    ],
+    "aventuras": []
+  },
+  {
+    "id": "catacumbas-do-museu",
+    "destino": "champs-les-sims",
+    "ordem": 7,
+    "nome": "Catacumbas da La Gallerie d'Art",
+    "nomeEn": "Museum Catacombs",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Game guide: Completing tombs",
+        "url": "https://sims.fandom.com/wiki/Game_guide:Completing_tombs"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "escondida": true,
+    "acesso": "Buraco dourado na exposição chinesa, na cadeia do museu.",
+    "dificuldade": "media",
+    "habilidades": [],
+    "itensNecessarios": [
+      "Poeira de Fuga ou Zeneporte"
+    ],
+    "destaques": [
+      "Restos do curador",
+      "Sarcófago Amaldiçoado dos Reis (exposto no museu)"
+    ],
+    "passos": [
+      "Inspecione o buraco dourado; a porta secreta leva para baixo. Ao lado da escada, um dos três triângulos do chão marca uma porta secreta.",
+      "Use a tocha perto das duas estátuas: aparecem duas placas para as estátuas.",
+      "Na sala da escada dupla, vá pela porta mais distante e depois pela do meio.",
+      "Chegue à sala do sarcófago (o guia sugere Zeneporte), preste homenagem, leia o recado e pegue os restos do curador no buraco diante da lápide."
+    ],
+    "aventuras": [
+      "champs-les-sims-museu"
+    ]
+  },
+  {
+    "id": "jardim-secreto-casa-do-alecrim",
+    "destino": "champs-les-sims",
+    "ordem": 8,
+    "nome": "Jardim secreto da Casa do Alecrim",
+    "nomeEn": "Secret Garden Basement",
+    "oficial": false,
+    "expansao": [
+      "VM"
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      },
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      }
+    ],
+    "verificacao": "fonte-unica",
+    "escondida": true,
+    "endereco": "Embaixo da Casa do Alecrim (família Dutiel)",
+    "acesso": "Pedra de chave dada por Gaston Dutiel em \"O Aposento Misterioso\".",
+    "dificuldade": "facil",
+    "habilidades": [],
+    "itensNecessarios": [],
+    "destaques": [
+      "Lápide do fantasma",
+      "Câmara da amada"
+    ],
+    "passos": [
+      "Desça ao porão, passe pela porta do salão de jogos com a pedra de chave e siga até o jardim murado.",
+      "Na cadeia seguinte, preste homenagem na lápide para falar com a aparição."
+    ],
+    "aventuras": [
+      "champs-les-sims-jardim-secreto"
+    ]
+  }
+]

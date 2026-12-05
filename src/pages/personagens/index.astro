@@ -1,0 +1,76 @@
+---
+import Base from '../../layouts/Base.astro';
+import Selos from '../../components/Selos.astro';
+import Avatar from '../../components/Avatar.astro';
+import { getCollection } from 'astro:content';
+import { url, FAIXAS } from '../../lib/site';
+
+const pessoas = await getCollection('personagens');
+const familias = await getCollection('familias');
+const nomeFamilia = new Map(familias.map((f) => [f.id, f.data.nome]));
+const uniq = (xs: string[]) => [...new Set(xs)].sort();
+const cidades = uniq(pessoas.map((p) => p.data.cidade));
+const tracos = uniq(pessoas.flatMap((p) => p.data.tracos));
+const faixas = uniq(pessoas.map((p) => p.data.faixaEtaria ?? '').filter(Boolean));
+const estados = uniq(pessoas.map((p) => p.data.estadoDeVida.replace(/a$/, 'o')));
+---
+<Base titulo="Personagens" secao="personagens" descricao="Personagens de The Sims 3: fichas, famílias, árvores genealógicas e mistérios.">
+  <section class="heroi">
+    <span class="sobretitulo">Álbum de família</span>
+    <h1>Personagens</h1>
+    <p class="lead">Fichas com foto, família, idade, traços, desejo duradouro, signo e favoritos, além das árvores genealógicas e dos mistérios de cada família.</p>
+  </section>
+
+  <h2>Famílias</h2>
+  <div class="grade">
+    {familias.map((f) => (
+      <a class="cartao" href={url(`personagens/${f.id}`)}>
+        <span class="rotulo">{f.data.cidade}</span>
+        <h3>{f.data.nome}</h3>
+        <p>{f.data.resumo}</p>
+        <Selos expansao={f.data.expansao} />
+      </a>
+    ))}
+  </div>
+
+  <h2>Todos os personagens</h2>
+  <div class="filtros" id="filtros-personagens">
+    <label>Cidade<select data-filtro="cidade"><option value="">Todas</option>{cidades.map((c) => <option>{c}</option>)}</select></label>
+    <label>Traço<select data-filtro="tracos"><option value="">Todos</option>{tracos.map((c) => <option>{c}</option>)}</select></label>
+    <label>Idade<select data-filtro="faixa"><option value="">Todas</option>{faixas.map((c) => <option value={c}>{FAIXAS[c]}</option>)}</select></label>
+    <label>Estado de vida<select data-filtro="estado"><option value="">Todos</option>{estados.map((c) => <option>{c}</option>)}</select></label>
+  </div>
+  <div class="grade">
+    {pessoas.map((p) => (
+      <a class="cartao" href={url(`personagens/${p.data.familia === 'familia-goth' ? 'familia-goth' : p.data.familia}`) + `#${p.id}`}
+        data-exp={p.data.expansao.join(' ')}
+        data-cidade={p.data.cidade} data-tracos={p.data.tracos.join('|')} data-faixa={p.data.faixaEtaria ?? ''} data-estado={p.data.estadoDeVida.replace(/a$/, 'o')}
+        style="display:flex;gap:.9rem;align-items:center">
+        <Avatar nome={p.data.nome} imagem={p.data.imagem} classe="foto-ficha" />
+        <div>
+          <h3 style="margin:0">{p.data.nome}</h3>
+          <span class="muted" style="font-size:.9rem">{p.data.faixaEtaria ? FAIXAS[p.data.faixaEtaria] : ''} · {p.data.cidade}</span>
+          <div class="pilulas" style="margin-top:.4rem">{p.data.tracos.slice(0, 3).map((t) => <span class="pilula">{t}</span>)}</div>
+          <span class="muted" style="font-size:.85rem">{nomeFamilia.get(p.data.familia) ?? 'Família ' + p.data.familia.replace('familia-', '')}</span>
+        </div>
+      </a>
+    ))}
+  </div>
+
+  <script>
+    const selects = document.querySelectorAll<HTMLSelectElement>('#filtros-personagens select');
+    function filtrar() {
+      document.querySelectorAll<HTMLElement>('[data-cidade]').forEach((el) => {
+        let ok = true;
+        selects.forEach((s) => {
+          if (!s.value) return;
+          const campo = s.dataset.filtro!;
+          const valor = el.dataset[campo] ?? '';
+          if (campo === 'tracos' ? !valor.split('|').includes(s.value) : valor !== s.value) ok = false;
+        });
+        if (ok) el.removeAttribute('data-oculto-filtro'); else el.setAttribute('data-oculto-filtro', '');
+      });
+    }
+    selects.forEach((s) => s.addEventListener('change', filtrar));
+  </script>
+</Base>

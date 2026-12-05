@@ -1,0 +1,30 @@
+---
+/**
+ * Selos de uma informação: expansão necessária, tradução não oficial e
+ * estado de verificação. Os selos de expansão são marcados como "não tenho"
+ * pelo script do filtro (ver Base.astro).
+ */
+import { mapaExpansoes, NOMES_VERIFICACAO } from '../lib/site';
+
+interface Props {
+  expansao?: string[];
+  oficial?: boolean;
+  verificacao?: string;
+  divergencia?: string;
+}
+const { expansao = [], oficial = true, verificacao, divergencia } = Astro.props;
+const mapa = await mapaExpansoes();
+---
+<span class="selos">
+  {expansao.map((c) => (
+    <span class="selo selo-exp" data-selo-exp={c} title={`Precisa de: ${mapa.get(c)?.nome ?? c}`}>
+      {mapa.get(c)?.nome ?? c}
+    </span>
+  ))}
+  {!oficial && <span class="selo selo-nao-oficial" title="Não encontramos o nome oficial em PT-BR; este é uma tradução nossa.">tradução não oficial</span>}
+  {verificacao && verificacao !== 'confirmado' && (
+    <span class={`selo selo-${verificacao}`} title={divergencia ?? NOMES_VERIFICACAO[verificacao]}>
+      {NOMES_VERIFICACAO[verificacao]}
+    </span>
+  )}
+</span>

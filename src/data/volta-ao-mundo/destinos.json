@@ -1,0 +1,513 @@
+[
+  {
+    "id": "al-simhara",
+    "nome": "Al Simhara",
+    "oficial": true,
+    "pais": "Egito",
+    "tema": "egito",
+    "expansao": [
+      "VM"
+    ],
+    "completo": true,
+    "resumo": "Terra de pirâmides, múmias e crocodilos às margens de um rio. É o destino com as maiores tumbas do jogo e o melhor lugar para treinar Fotografia, já que as câmeras mais caras são vendidas aqui. A corporação MorcuCorp está por trás das principais aventuras.",
+    "custoViagem": {
+      "primeiro": 1600,
+      "adicional": 1000
+    },
+    "titulosVisto": [
+      {
+        "nivel": 0,
+        "titulo": "Forasteiro",
+        "oficial": false
+      },
+      {
+        "nivel": 1,
+        "titulo": "Viajante Autorizado",
+        "oficial": false
+      },
+      {
+        "nivel": 2,
+        "titulo": "Explorador Recomendado",
+        "oficial": false
+      },
+      {
+        "nivel": 3,
+        "titulo": "Aventureiro Credenciado",
+        "oficial": false
+      }
+    ],
+    "habilidadeLocal": "Fotografia (câmeras à venda na loja de artigos gerais). A habilidade secreta de encantar serpentes também é aprendida aqui, com o cesto de encantador de serpentes.",
+    "comercianteEspecial": [
+      {
+        "nome": "Carne Seca",
+        "nomeEn": "Pemmican",
+        "oficial": true,
+        "moedas": 10,
+        "visto": 1,
+        "efeito": "Comida de viagem que dá energia; melhor que a comida seca comum."
+      },
+      {
+        "nome": "Poção de Coragem Líquida",
+        "nomeEn": "Potion of Liquid Courage",
+        "oficial": true,
+        "moedas": 40,
+        "visto": 1,
+        "efeito": "Tira o medo, útil logo depois de encontrar uma múmia."
+      },
+      {
+        "nome": "Lanche de Múmia",
+        "nomeEn": "Mummy Snacks",
+        "oficial": true,
+        "moedas": 100,
+        "visto": 1,
+        "efeito": "Seu Sim oferece à múmia, que volta para o sarcófago em vez de lutar."
+      },
+      {
+        "nome": "Pedra de Chave Mestra",
+        "nomeEn": "Skeleton Keystone",
+        "oficial": true,
+        "moedas": 400,
+        "visto": 2,
+        "efeito": "Abre qualquer fechadura de formato (estrela, meia-lua, coração)."
+      },
+      {
+        "nome": "Lágrima de Hórus",
+        "nomeEn": "Tear of Horus",
+        "oficial": true,
+        "moedas": 1600,
+        "visto": 2,
+        "efeito": "Ativada no inventário, mostra no mapa os locais de escavação e relíquias. Ajuda a achar salas escondidas."
+      },
+      {
+        "nome": "Poeira de Fuga",
+        "nomeEn": "Escape Dust",
+        "oficial": true,
+        "moedas": 75,
+        "visto": 2,
+        "efeito": "Leva o Sim de volta para casa (acampamento ou casa de férias). Salva quem ficou preso numa tumba."
+      },
+      {
+        "nome": "Tabernáculo do Sultão",
+        "nomeEn": "The Sultan's Tabernacle",
+        "oficial": true,
+        "moedas": 2500,
+        "visto": 3,
+        "efeito": "Tenda luxuosa para dormir com conforto durante as viagens."
+      },
+      {
+        "nome": "Certificado de Parceria com o Egito",
+        "nomeEn": "Certificate of Partnership with Egypt",
+        "oficial": true,
+        "moedas": 1200,
+        "visto": 3,
+        "efeito": "+3 dias em toda viagem ao Egito. Soma com a recompensa duradoura Viajante Preparado."
+      }
+    ],
+    "dicas": [
+      "Antes da primeira tumba, compre no mercado uma barraca, comida seca e Chuveiros Enlatados: as tumbas grandes levam dias.",
+      "A Lágrima de Hórus (visto 2) se paga rápido se você gosta de escavar: ela marca no mapa os locais de escavação.",
+      "Se for a Shang Simla antes, pegue o Machado de Pangu. Ele quebra as pedras gigantes que bloqueiam salas extras em várias tumbas egípcias.",
+      "Fazer a cadeia principal (Negócios no Exterior) até o fim deixa você no visto 3 ou bem perto disso."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Al Simhara",
+        "url": "https://sims.fandom.com/wiki/Al_Simhara"
+      },
+      {
+        "titulo": "The Sims Wiki: Visa",
+        "url": "https://sims.fandom.com/wiki/Visa"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa de aventura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_de_aventura"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Os títulos de visto são traduções nossas; não encontrei os nomes oficiais em PT-BR. Os nomes dos itens do comerciante especial são os oficiais (wiki em português). O preço da passagem muda com a duração da viagem (de §1.000 a §2.000 por Sim, segundo um guia da comunidade); os valores acima são os da viagem mais curta citada pela wiki.",
+    "recompensasUteis": [
+      {
+        "id": "prepared-traveler",
+        "porque": "+3 dias em cada viagem."
+      },
+      {
+        "id": "jetsetter",
+        "porque": "Passagens 25% mais baratas."
+      },
+      {
+        "id": "learned-relic-hunter",
+        "porque": "Relíquias de tumbas e escavações valem mais."
+      },
+      {
+        "id": "dirt-defiant",
+        "porque": "A higiene quase não cai: menos Chuveiros Enlatados nas tumbas."
+      },
+      {
+        "id": "hardly-hungry",
+        "porque": "A fome cai bem devagar: leva menos comida seca."
+      },
+      {
+        "id": "moodlet-manager",
+        "porque": "Cura a maldição da múmia e tira os efeitos de Chamuscado e Encharcado."
+      },
+      {
+        "id": "collection-helper",
+        "porque": "Mostra no mapa insetos, gemas, metais e peixes."
+      }
+    ]
+  },
+  {
+    "id": "shang-simla",
+    "nome": "Shang Simla",
+    "oficial": true,
+    "pais": "China",
+    "tema": "china",
+    "expansao": [
+      "VM"
+    ],
+    "completo": true,
+    "resumo": "Vilarejo de monges entre montanhas enevoadas, cortado pela Grande Muralha. É a casa das Artes Marciais (o Dojô Fênix ensina e vende os bonecos de treino) e de um torneio ranqueado exclusivo. Aqui se conquista o Machado de Pangu, que abre salas em tumbas dos três destinos. É o destino mais barato.",
+    "custoViagem": {
+      "primeiro": 1300,
+      "adicional": 1000
+    },
+    "titulosVisto": [
+      {
+        "nivel": 0,
+        "titulo": "Forasteiro",
+        "oficial": false
+      },
+      {
+        "nivel": 1,
+        "titulo": "Viajante Autorizado",
+        "oficial": false
+      },
+      {
+        "nivel": 2,
+        "titulo": "Explorador Recomendado",
+        "oficial": false
+      },
+      {
+        "nivel": 3,
+        "titulo": "Aventureiro Credenciado",
+        "oficial": false
+      }
+    ],
+    "habilidadeLocal": "Artes Marciais (Dojô Fênix de Artes Marciais e bonecos de treino da loja). No nível 5 libera Meditar e o Zeneporte; no nível 10 o Sim vence múmias com facilidade. O torneio ranqueado é feito ligando para os rivais pelo celular, só em Shang Simla.",
+    "comercianteEspecial": [
+      {
+        "nome": "Carne Seca",
+        "nomeEn": "Pemmican",
+        "oficial": true,
+        "moedas": 10,
+        "visto": 1,
+        "efeito": "Comida de viagem que dá energia; melhor que a comida seca comum."
+      },
+      {
+        "nome": "Poção de Coragem Líquida",
+        "nomeEn": "Potion of Liquid Courage",
+        "oficial": true,
+        "moedas": 40,
+        "visto": 1,
+        "efeito": "Tira o medo, útil logo depois de encontrar uma múmia."
+      },
+      {
+        "nome": "Areias do Entendimento",
+        "nomeEn": "Sands of Understanding",
+        "oficial": true,
+        "moedas": 100,
+        "visto": 1,
+        "efeito": "Revela os segredos de uma tumba (portas e passagens escondidas) quando você empaca."
+      },
+      {
+        "nome": "Poeira de Fuga",
+        "nomeEn": "Escape Dust",
+        "oficial": true,
+        "moedas": 75,
+        "visto": 2,
+        "efeito": "Leva o Sim de volta para casa (acampamento ou casa de férias). Salva quem ficou preso numa tumba."
+      },
+      {
+        "nome": "Pedra de Chave Mestra",
+        "nomeEn": "Skeleton Keystone",
+        "oficial": true,
+        "moedas": 400,
+        "visto": 2,
+        "efeito": "Abre qualquer fechadura de formato (estrela, meia-lua, coração)."
+      },
+      {
+        "nome": "Moeda do Ladrão",
+        "nomeEn": "Master Thief's Coin",
+        "oficial": true,
+        "moedas": 750,
+        "visto": 2,
+        "efeito": "Com ela no inventário, o Sim encontra bem mais moedas ancestrais."
+      },
+      {
+        "nome": "Tabernáculo do Sultão",
+        "nomeEn": "The Sultan's Tabernacle",
+        "oficial": true,
+        "moedas": 2500,
+        "visto": 3,
+        "efeito": "Tenda luxuosa para dormir com conforto durante as viagens."
+      },
+      {
+        "nome": "Certificado de Parceria com a China",
+        "nomeEn": "Certificate of Partnership with China",
+        "oficial": true,
+        "moedas": 1350,
+        "visto": 3,
+        "efeito": "+3 dias em toda viagem à China. Soma com a recompensa duradoura Viajante Preparado."
+      }
+    ],
+    "dicas": [
+      "A primeira aventura do quadro quase sempre é \"Procurando Aventura?\" e leva aos Salões do Exército Perdido: é curta e rende 45 pontos de visto. Com o traço Aventureiro, só ela já leva ao visto 1.",
+      "Treine Artes Marciais cedo: várias aventuras pedem níveis da habilidade, e um Sim forte vence as múmias de Dong Huo e da tumba do Primeiro Imperador.",
+      "A cadeia do Machado de Pangu (começa em \"Pedra Maldita!\") vale a viagem: o machado fica com você e quebra as pedras gigantes de tumbas no Egito e na França.",
+      "Para as entregas, procure lápis-lazúli e platina pelo mapa; o Ajudante de Coleção (recompensa duradoura) mostra onde estão.",
+      "O quadro só mostra um número limitado de aventuras: termine as abertas para liberar espaço para as cadeias novas."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Shang Simla",
+        "url": "https://sims.fandom.com/wiki/Shang_Simla"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Shang Simla",
+        "url": "https://sims.fandom.com/pt-br/wiki/Shang_Simla"
+      },
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "The Sims Wiki: Special merchant",
+        "url": "https://sims.fandom.com/wiki/Special_merchant"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa de aventura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_de_aventura"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Martial Arts",
+        "url": "https://www.carls-sims-3-guide.com/skills/worldadventures/martialarts/"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Certificado de Parceria com a China: as wikis em inglês e em português dizem 1.350 moedas; o guia do Carl diz 1.200. Mantivemos 1.350.",
+    "notas": "Os títulos de visto são traduções nossas (os mesmos do Egito). Nomes de lugares e dos itens do comerciante são os oficiais da wiki em português. A wiki em português escreve \"Certificado de Parceira com a China\" (provável erro de digitação); usamos \"Parceria\", como nos outros destinos.",
+    "recompensasUteis": [
+      {
+        "id": "prepared-traveler",
+        "porque": "+3 dias em cada viagem."
+      },
+      {
+        "id": "jetsetter",
+        "porque": "Passagens mais baratas."
+      },
+      {
+        "id": "collection-helper",
+        "porque": "Mostra no mapa lápis-lazúli, platina, mercúrio e insetos pedidos nas aventuras."
+      },
+      {
+        "id": "learned-relic-hunter",
+        "porque": "Relíquias de tumbas e escavações valem mais."
+      },
+      {
+        "id": "moodlet-manager",
+        "porque": "Cura a maldição da múmia e tira efeitos ruins de armadilhas."
+      },
+      {
+        "id": "hardly-hungry",
+        "porque": "A fome cai devagar nas tumbas longas."
+      }
+    ]
+  },
+  {
+    "id": "champs-les-sims",
+    "nome": "Champs Les Sims",
+    "oficial": true,
+    "pais": "França",
+    "tema": "franca",
+    "expansao": [
+      "VM"
+    ],
+    "completo": true,
+    "resumo": "Vilarejo do interior francês com vinhedos, um château cheio de armadilhas e um museu assombrado. É a terra do Néctar: a Produtora de Néctar ensina a habilidade, e as uvas raras vêm daqui. A grande cadeia final atravessa o Egito em busca das três joias de Jean Necteaux. É o destino mais caro.",
+    "custoViagem": {
+      "primeiro": 1900,
+      "adicional": 1000
+    },
+    "titulosVisto": [
+      {
+        "nivel": 0,
+        "titulo": "Forasteiro",
+        "oficial": false
+      },
+      {
+        "nivel": 1,
+        "titulo": "Viajante Autorizado",
+        "oficial": false
+      },
+      {
+        "nivel": 2,
+        "titulo": "Explorador Recomendado",
+        "oficial": false
+      },
+      {
+        "nivel": 3,
+        "titulo": "Aventureiro Credenciado",
+        "oficial": false
+      }
+    ],
+    "habilidadeLocal": "Fabricação de Néctar (máquina de néctar da Produtora de Néctar; livros de habilidade na livraria). As uvas mais raras só se compram com o comerciante especial, em moedas ancestrais. Fotografia também rende aventuras repetíveis aqui.",
+    "comercianteEspecial": [
+      {
+        "nome": "Carne Seca",
+        "nomeEn": "Pemmican",
+        "oficial": true,
+        "moedas": 10,
+        "visto": 1,
+        "efeito": "Comida de viagem que dá energia; melhor que a comida seca comum."
+      },
+      {
+        "nome": "Poção de Coragem Líquida",
+        "nomeEn": "Potion of Liquid Courage",
+        "oficial": true,
+        "moedas": 40,
+        "visto": 1,
+        "efeito": "Tira o medo, útil logo depois de encontrar uma múmia."
+      },
+      {
+        "nome": "Uvas Avornalino",
+        "nomeEn": "Avornalino Grapes",
+        "oficial": true,
+        "moedas": 20,
+        "visto": 1,
+        "efeito": "Uvas claras para néctar doce e cítrico."
+      },
+      {
+        "nome": "Poeira de Fuga",
+        "nomeEn": "Escape Dust",
+        "oficial": true,
+        "moedas": 75,
+        "visto": 2,
+        "efeito": "Leva o Sim de volta para casa (acampamento ou casa de férias). Salva quem ficou preso numa tumba."
+      },
+      {
+        "nome": "Pedra de Chave Mestra",
+        "nomeEn": "Skeleton Keystone",
+        "oficial": true,
+        "moedas": 400,
+        "visto": 2,
+        "efeito": "Abre qualquer fechadura de formato (estrela, meia-lua, coração)."
+      },
+      {
+        "nome": "Uvas Meloire",
+        "nomeEn": "Meloire Grapes",
+        "oficial": true,
+        "moedas": 25,
+        "visto": 2,
+        "efeito": "Segundo o jogo, as primeiras uvas usadas para fazer néctar."
+      },
+      {
+        "nome": "Tabernáculo do Sultão",
+        "nomeEn": "The Sultan's Tabernacle",
+        "oficial": true,
+        "moedas": 2500,
+        "visto": 3,
+        "efeito": "Tenda luxuosa para dormir com conforto durante as viagens."
+      },
+      {
+        "nome": "Uvas Gralladina Fran",
+        "nomeEn": "Gralladina Fran Grapes",
+        "oficial": true,
+        "moedas": 40,
+        "visto": 3,
+        "efeito": "Uva doce que combina com qualquer néctar."
+      },
+      {
+        "nome": "Uvas Cranerlet Nuala",
+        "nomeEn": "Cranerlet Nuala Grapes",
+        "oficial": true,
+        "moedas": 50,
+        "visto": 3,
+        "efeito": "As uvas mais procuradas para néctar."
+      },
+      {
+        "nome": "Certificado de Parceria com a França",
+        "nomeEn": "Certificate of Partnership with France",
+        "oficial": true,
+        "moedas": 1000,
+        "visto": 3,
+        "efeito": "+3 dias em toda viagem à França. Soma com a recompensa duradoura Viajante Preparado."
+      }
+    ],
+    "dicas": [
+      "A primeira aventura do quadro quase sempre é \"Um Assunto Trivial\": ela dá 5 comidas secas e leva à Mamoa Esquecida, uma tumba curta que rende 45 pontos de visto e 80 moedas.",
+      "Compre uvas comuns no mercado e treine Fabricação de Néctar logo: muitas entregas repetíveis pedem néctar de qualidade, e a cadeia final pede um Néctar Excelente.",
+      "A grande cadeia do Néctar (História, Quero-Tudo-Que-É-Seu e Necteaux) só libera a última parte no visto 3, e ela exige uma viagem ao Egito. Pegue 5 Besouros Cerambyx antes de ir.",
+      "Leve o Machado de Pangu (de Shang Simla): o Jardim de Tuatha e outras salas têm pedras gigantes.",
+      "\"Um Mundo Pequeno\" (visto 2) manda você fazer amizade no Egito e na China e paga 80 pontos de visto e §3.000 ao todo."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Champs Les Sims",
+        "url": "https://sims.fandom.com/wiki/Champs_Les_Sims"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Champs_Les_Sims"
+      },
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      },
+      {
+        "titulo": "The Sims Wiki: Special merchant",
+        "url": "https://sims.fandom.com/wiki/Special_merchant"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Recompensa de aventura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Recompensa_de_aventura"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Moedas ancestrais da cadeia Necteaux: a wiki em inglês fala em pontos de visto e 25 moedas por etapa; a wiki em português fala em 45, 60 ou 130 moedas por etapa e quase não cita visto. Mostramos os valores da wiki em inglês, que lista cada etapa em tabela.",
+    "notas": "Os títulos de visto são traduções nossas (os mesmos do Egito). A passagem do primeiro Sim (§1.900 por 3 dias) está nas duas wikis; o valor por Sim a mais (§1.000) é o dos outros destinos e não foi confirmado para a França. No jogo em português, o Almirante Landgraab virou \"Quero-Tudo-Que-É-Seu\".",
+    "recompensasUteis": [
+      {
+        "id": "prepared-traveler",
+        "porque": "+3 dias em cada viagem."
+      },
+      {
+        "id": "jetsetter",
+        "porque": "Passagens mais baratas: a França é o destino mais caro."
+      },
+      {
+        "id": "collection-helper",
+        "porque": "Mostra no mapa os Besouros Cerambyx, o ouro e as ametistas pedidos nas aventuras."
+      },
+      {
+        "id": "learned-relic-hunter",
+        "porque": "Relíquias valem mais (a cadeia final pede relíquias de §200 e §500)."
+      },
+      {
+        "id": "hardly-hungry",
+        "porque": "A fome cai devagar nas tumbas longas do château e da adega."
+      }
+    ]
+  }
+]

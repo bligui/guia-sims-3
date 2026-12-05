@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import Carimbo from '../../components/Carimbo.astro';
+import Selos from '../../components/Selos.astro';
+import Fontes from '../../components/Fontes.astro';
+import { getCollection } from 'astro:content';
+import { url } from '../../lib/site';
+import visto from '../../data/volta-ao-mundo/visto.json';
+
+const destinos = await getCollection('destinos');
+const icones = { egito: 'piramide', china: 'pagode', franca: 'torre' } as const;
+---
+<Base titulo="Volta ao Mundo" secao="volta-ao-mundo" descricao="Guia de Volta ao Mundo: aventuras, tumbas, vistos e colecionáveis de Al Simhara, Shang Simla e Champs Les Sims.">
+  <section class="heroi">
+    <span class="sobretitulo">Expansão · 2009</span>
+    <h1>Volta ao Mundo</h1>
+    <p class="lead">Três destinos, dezenas de tumbas e um passaporte para encher de carimbos. Escolha um país para ver as aventuras na ordem em que aparecem, com requisitos, recompensas e o passo a passo das tumbas.</p>
+    <Selos expansao={['VM']} />
+  </section>
+
+  <div class="grade">
+    {destinos.map((d) => (
+      <a class={`cartao tema-${d.data.tema} ${d.data.completo ? '' : 'em-breve'}`} href={url(`volta-ao-mundo/${d.id}`)}>
+        <div style="display:flex;justify-content:center;margin-bottom:.6rem">
+          <Carimbo texto={d.data.nome} subtitulo={d.data.pais} grupo={d.data.completo ? `aventuras-${d.id}` : undefined} icone={icones[d.data.tema]} />
+        </div>
+        <span class="rotulo">{d.data.pais}</span>
+        <h3>{d.data.nome}</h3>
+        <p>{d.data.resumo}</p>
+      </a>
+    ))}
+  </div>
+
+  <h2 id="visto">Como funciona o visto</h2>
+  <p>Cada aventura concluída dá pontos de visto naquele país. Quanto maior o nível, mais tempo você pode ficar e mais itens o comerciante especial vende.</p>
+  <div class="tabela-rolagem">
+    <table>
+      <thead><tr><th>Nível</th><th>Pontos</th><th>Dias de estadia</th></tr></thead>
+      <tbody>
+        {visto.niveis.map((v) => (<tr><td class="num">{v.nivel}</td><td class="num">{v.pontos || "—"}</td><td class="num">{v.dias}</td></tr>))}
+      </tbody>
+    </table>
+  </div>
+  <h3>Como ficar mais tempo</h3>
+  <div class="grade">
+    {visto.comoFicarMais.map((c) => (<div class="cartao"><h3 style="margin-top:0">{c.titulo}</h3><p>{c.texto}</p>{c.link && <a href={url(c.link)}>Ver recompensa →</a>}</div>))}
+  </div>
+  <h3>Regras da viagem</h3>
+  <ul>{visto.regras.map((e) => <li>{e}</li>)}</ul>
+
+  <h2>Habilidades da viagem</h2>
+  <div class="grade">
+    <div class="cartao tema-egito"><span class="rotulo">Egito</span><h3>Fotografia</h3><p>As melhores câmeras estão à venda em Al Simhara. Fotos de temas específicos valem dinheiro e aventuras.</p></div>
+    <div class="cartao tema-china"><span class="rotulo">China</span><h3>Artes Marciais</h3><p>Treinada em Shang Simla. Libera o Zeneporte e os torneios ranqueados. Detalhes na página de Shang Simla.</p></div>
+    <div class="cartao tema-franca"><span class="rotulo">França</span><h3>Fabricação de Néctar</h3><p>A Produtora de Néctar de Champs Les Sims ensina a fazer néctar; as uvas raras vêm do comerciante especial.</p></div>
+  </div>
+
+  <Fontes titulo="Volta ao Mundo" fontes={visto.fontes} divergencia={visto.divergencia} />
+</Base>

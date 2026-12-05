@@ -1,0 +1,226 @@
+---
+import '../styles/global.css';
+import { getCollection } from 'astro:content';
+import { url, NOME_SITE, REPO } from '../lib/site';
+
+interface Props {
+  titulo: string;
+  descricao?: string;
+  /** Classe extra no <body>: "grimorio", "tema-egito", etc. */
+  classe?: string;
+  secao?: 'inicio' | 'volta-ao-mundo' | 'sobrenatural' | 'profissoes' | 'personagens' | 'glossario' | 'sobre';
+}
+const { titulo, descricao = 'Guia não oficial de The Sims 3 em português: profissões, sobrenaturais, personagens, recompensas e expansões.', classe = '', secao } = Astro.props;
+const tituloCompleto = titulo === NOME_SITE ? titulo : `${titulo} · ${NOME_SITE}`;
+
+const expansoes = await getCollection('expansoes');
+const grupos = [
+  { nome: 'Jogo base e expansões', itens: expansoes.filter((e) => e.data.tipo === 'base' || e.data.tipo === 'expansao') },
+  { nome: 'Coleções (stuff packs)', itens: expansoes.filter((e) => e.data.tipo === 'colecao') },
+  { nome: 'Outros', itens: expansoes.filter((e) => e.data.tipo === 'loja') },
+];
+const padrao = expansoes.filter((e) => e.data.minha).map((e) => e.id);
+
+const nav = [
+  { id: 'profissoes', nome: 'Profissões' },
+  { id: 'sobrenatural', nome: 'Sobrenatural' },
+  { id: 'personagens', nome: 'Personagens' },
+  { id: 'recompensas-duradouras', nome: 'Recompensas' },
+  { id: 'volta-ao-mundo', nome: 'Volta ao Mundo' },
+  { id: 'glossario', nome: 'Glossário' },
+] as const;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descricao} />
+    <meta name="theme-color" content="#F9F8FE" />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <script is:inline>
+      (function () {
+        try {
+          var t = localStorage.getItem('gs3:tema');
+          if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
+          document.documentElement.dataset.tema = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class={classe} data-expansoes-padrao={padrao.join(' ')}>
+    <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+      <div class="wrap">
+        <a class="marca" href={url()}>
+          <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="5" y="3" width="22" height="26" rx="3" fill="#707318" />
+            <rect x="8" y="6" width="16" height="20" rx="2" fill="none" stroke="#FFD4C9" stroke-width="1.2" stroke-dasharray="2 2" />
+            <path d="M16 10 l4 6 l-4 6 l-4 -6 Z" fill="#FB8BA3" />
+            <circle cx="16" cy="16" r="1.6" fill="#F9F8FE" />
+          </svg>
+          {NOME_SITE}
+        </a>
+        <nav class="nav" id="nav" aria-label="Seções">
+          {nav.map((n) => <a href={url(n.id)} aria-current={secao === n.id ? 'page' : undefined}>{n.nome}</a>)}
+        </nav>
+        <div class="acoes">
+          <button class="botao-icone" type="button" id="abrir-filtro" title="Minhas expansões" aria-label="Escolher minhas expansões">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>
+          </button>
+          <button class="botao-icone" type="button" id="alternar-tema" title="Modo claro/escuro" aria-label="Alternar modo claro e escuro">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+          <button class="botao-icone menu-celular" type="button" id="abrir-menu" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <dialog id="dialogo-expansoes" aria-labelledby="titulo-expansoes">
+      <form method="dialog">
+        <div class="dialogo-corpo">
+          <h2 id="titulo-expansoes" style="margin-top:0">Minhas expansões</h2>
+          <p class="muted">Marque o que você tem. O site destaca o que precisa de conteúdo que você não tem. A escolha fica salva só neste navegador.</p>
+          {grupos.filter((g) => g.itens.length).map((g) => (
+            <fieldset>
+              <legend>{g.nome}</legend>
+              <div class="lista-exp">
+                {g.itens.map((e) => (
+                  <label class="check"><input type="checkbox" name="exp" value={e.id} disabled={e.id === 'base'} /> {e.data.nome}</label>
+                ))}
+              </div>
+            </fieldset>
+          ))}
+          <label class="check"><input type="checkbox" id="esconder-exp" /> Esconder o que eu não posso jogar</label>
+        </div>
+        <div class="dialogo-rodape">
+          <button class="botao secundario" type="button" id="restaurar-exp">Voltar ao padrão</button>
+          <button class="botao" value="ok">Salvar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <main id="conteudo">
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+
+    <footer class="rodape">
+      <div class="wrap">
+        <div class="rodape-links">
+          <a href={url('sobre')}>Sobre e fontes</a>
+          <a href={url('glossario')}>Glossário EN → PT-BR</a>
+          <a href={`https://github.com/${REPO}/issues/new`} target="_blank" rel="noopener">Reportar erro</a>
+        </div>
+        <p><strong>Site de fã, sem fins lucrativos.</strong> Não é afiliado, patrocinado nem aprovado pela Electronic Arts ou pela Maxis. The Sims é marca registrada da Electronic Arts Inc.</p>
+        <p>Imagens do jogo © Electronic Arts Inc./Maxis, usadas só para identificação. Parte das informações vem do <a href="https://sims.fandom.com/" target="_blank" rel="noopener">The Sims Wiki</a> (licença <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.pt-br" target="_blank" rel="noopener">CC BY-SA</a>), conferida com outras fontes e reescrita com nossas palavras.</p>
+      </div>
+    </footer>
+
+    <script>
+      const CHAVE_EXP = 'gs3:expansoes';
+      const CHAVE_ESCONDER = 'gs3:esconder';
+      const CHAVE_CHECK = 'gs3:checklist';
+      const ler = <T,>(k: string, padrao: T): T => {
+        try { const v = localStorage.getItem(k); return v ? (JSON.parse(v) as T) : padrao; } catch { return padrao; }
+      };
+      const gravar = (k: string, v: unknown) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+      /* ---- tema ---- */
+      document.getElementById('alternar-tema')?.addEventListener('click', () => {
+        const novo = document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro';
+        document.documentElement.dataset.tema = novo;
+        try { localStorage.setItem('gs3:tema', novo); } catch {}
+      });
+
+      /* ---- menu no celular ---- */
+      const botaoMenu = document.getElementById('abrir-menu');
+      botaoMenu?.addEventListener('click', () => {
+        const nav = document.getElementById('nav')!;
+        const aberto = nav.classList.toggle('aberto');
+        botaoMenu.setAttribute('aria-expanded', String(aberto));
+      });
+
+      /* ---- filtro de expansões ---- */
+      const padrao = (document.body.dataset.expansoesPadrao ?? '').split(' ').filter(Boolean);
+      const minhas = () => new Set<string>(['base', ...ler<string[]>(CHAVE_EXP, padrao)]);
+
+      function aplicarFiltro() {
+        const tenho = minhas();
+        const esconder = ler<boolean>(CHAVE_ESCONDER, false);
+        document.querySelectorAll<HTMLElement>('[data-selo-exp]').forEach((el) => {
+          el.classList.toggle('nao-tenho', !tenho.has(el.dataset.seloExp!));
+        });
+        // Um item é jogável se você tem pelo menos uma das expansões listadas.
+        document.querySelectorAll<HTMLElement>('[data-exp]').forEach((el) => {
+          const codigos = el.dataset.exp!.split(' ').filter(Boolean);
+          const jogavel = codigos.length === 0 || codigos.some((c) => tenho.has(c));
+          if (esconder && !jogavel) el.setAttribute('data-oculto-exp', '');
+          else el.removeAttribute('data-oculto-exp');
+        });
+      }
+
+      const dialogo = document.getElementById('dialogo-expansoes') as HTMLDialogElement | null;
+      const caixas = () => Array.from(document.querySelectorAll<HTMLInputElement>('input[name="exp"]'));
+      function preencherDialogo(lista: string[]) {
+        const s = new Set(['base', ...lista]);
+        caixas().forEach((c) => (c.checked = s.has(c.value)));
+      }
+      document.getElementById('abrir-filtro')?.addEventListener('click', () => {
+        preencherDialogo([...minhas()]);
+        (document.getElementById('esconder-exp') as HTMLInputElement).checked = ler(CHAVE_ESCONDER, false);
+        dialogo?.showModal();
+      });
+      document.getElementById('restaurar-exp')?.addEventListener('click', () => preencherDialogo(padrao));
+      dialogo?.addEventListener('close', () => {
+        if (dialogo.returnValue !== 'ok') return;
+        gravar(CHAVE_EXP, caixas().filter((c) => c.checked).map((c) => c.value));
+        gravar(CHAVE_ESCONDER, (document.getElementById('esconder-exp') as HTMLInputElement).checked);
+        aplicarFiltro();
+      });
+
+      /* ---- checklists, barras de progresso e carimbos ---- */
+      function atualizarProgresso() {
+        const grupos = new Set<string>();
+        document.querySelectorAll<HTMLInputElement>('input[data-check]').forEach((c) => c.dataset.grupo && grupos.add(c.dataset.grupo));
+        grupos.forEach((g) => {
+          const todas = document.querySelectorAll<HTMLInputElement>(`input[data-check][data-grupo="${g}"]`);
+          const feitas = Array.from(todas).filter((c) => c.checked).length;
+          const pct = todas.length ? Math.round((feitas / todas.length) * 100) : 0;
+          document.querySelectorAll<HTMLElement>(`[data-progresso="${g}"]`).forEach((p) => {
+            const barra = p.querySelector<HTMLElement>('.barra > span');
+            if (barra) barra.style.width = pct + '%';
+            const txt = p.querySelector<HTMLElement>('[data-progresso-texto]');
+            if (txt) txt.textContent = `${feitas}/${todas.length}`;
+          });
+          document.querySelectorAll<HTMLElement>(`[data-carimbo="${g}"]`).forEach((c) => {
+            const arco = c.querySelector<SVGCircleElement>('.preenchimento');
+            const circ = Number(arco?.dataset.circ ?? 0);
+            if (arco) arco.style.strokeDashoffset = String(circ * (1 - pct / 100));
+          });
+          document.querySelectorAll<HTMLElement>(`[data-carimbo-rotulo="${g}"]`).forEach((r) => (r.textContent = `${pct}% concluído`));
+        });
+      }
+      const marcadas = ler<Record<string, boolean>>(CHAVE_CHECK, {});
+      document.querySelectorAll<HTMLInputElement>('input[data-check]').forEach((c) => {
+        c.checked = !!marcadas[c.dataset.check!];
+        c.closest('[data-item-check]')?.classList.toggle('feito', c.checked);
+        c.addEventListener('change', () => {
+          const atual = ler<Record<string, boolean>>(CHAVE_CHECK, {});
+          if (c.checked) atual[c.dataset.check!] = true;
+          else delete atual[c.dataset.check!];
+          gravar(CHAVE_CHECK, atual);
+          c.closest('[data-item-check]')?.classList.toggle('feito', c.checked);
+          atualizarProgresso();
+        });
+      });
+
+      aplicarFiltro();
+      atualizarProgresso();
+    </script>
+  </body>
+</html>

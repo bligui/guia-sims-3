@@ -1,0 +1,22 @@
+{
+  "name": "guia-sims-3",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Guia de fã (não oficial) de The Sims 3 em português do Brasil.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "imagens": "node scripts/otimizar-imagens.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.2.5",
+    "@fontsource/ibm-plex-mono": "5.2.5",
+    "@fontsource/work-sans": "5.2.5",
+    "astro": "5.18.2"
+  },
+  "devDependencies": {
+    "sharp": "0.34.3"
+  }
+}

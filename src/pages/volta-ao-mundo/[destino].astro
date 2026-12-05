@@ -1,0 +1,225 @@
+---
+import Base from '../../layouts/Base.astro';
+import Carimbo from '../../components/Carimbo.astro';
+import Selos from '../../components/Selos.astro';
+import Fontes from '../../components/Fontes.astro';
+import Recompensa from '../../components/Recompensa.astro';
+import RecompensasUteis from '../../components/RecompensasUteis.astro';
+import { getCollection } from 'astro:content';
+import { url, formatarSimoleons } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const destinos = await getCollection('destinos');
+  return destinos.map((d) => ({ params: { destino: d.id }, props: { d } }));
+}
+const { d } = Astro.props;
+const dados = d.data;
+const aventuras = (await getCollection('aventuras', (a) => a.data.destino === d.id)).sort((a, b) => a.data.ordem - b.data.ordem);
+const tumbas = (await getCollection('tumbas', (t) => t.data.destino === d.id)).sort((a, b) => a.data.ordem - b.data.ordem);
+const colecionaveis = await getCollection('colecionaveis', (c) => c.data.destino === d.id);
+const icones = { egito: 'piramide', china: 'pagode', franca: 'torre' } as const;
+const grupo = `aventuras-${d.id}`;
+const tipos: Record<string, string> = {
+  principal: 'Cadeia principal',
+  cadeia: 'Cadeia',
+  unica: 'Aventura única',
+  repetivel: 'Repetível',
+  cortada: 'Cortada do jogo',
+};
+const dificuldades = { facil: 'Fácil', media: 'Média', dificil: 'Difícil' };
+const nomeAventura = new Map(aventuras.map((a) => [a.id, a.data.nome]));
+const tiposCol: Record<string, string> = { inseto: 'Inseto', gema: 'Gema', metal: 'Metal', peixe: 'Peixe', planta: 'Planta', reliquia: 'Relíquia', semente: 'Semente', 'pedra-espacial': 'Pedra espacial', concha: 'Concha', outro: 'Outro' };
+---
+<Base titulo={dados.nome} classe={`tema-${dados.tema}`} secao="volta-ao-mundo" descricao={`Guia de ${dados.nome} (${dados.pais}) em The Sims 3 Volta ao Mundo.`}>
+  <section class="heroi" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap">
+    <Carimbo texto={dados.nome} subtitulo={dados.pais} grupo={dados.completo ? grupo : undefined} tamanho={150} icone={icones[dados.tema]} />
+    <div style="flex:1;min-width:16rem">
+      <div class="migalhas"><a href={url('volta-ao-mundo')}>Volta ao Mundo</a> / {dados.pais}</div>
+      <h1>{dados.nome}</h1>
+      <p class="lead">{dados.resumo}</p>
+      <Selos expansao={dados.expansao} oficial={dados.oficial} verificacao={dados.verificacao} />
+    </div>
+  </section>
+
+  {!dados.completo ? (
+    <div class="nota dourada"><strong>Em breve.</strong> O guia completo deste destino chega na etapa 2.</div>
+  ) : (
+    <>
+      <ul class="sumario">
+        <li><a href="#viagem">A viagem</a></li>
+        <li><a href="#aventuras">Aventuras</a></li>
+        <li><a href="#tumbas">Tumbas</a></li>
+        <li><a href="#colecionaveis">Colecionáveis</a></li>
+        <li><a href="#comerciante">Comerciante especial</a></li>
+        <li><a href="#recompensas-uteis">Recompensas úteis</a></li>
+        <li><a href="#dicas">Dicas</a></li>
+      </ul>
+
+      <h2 id="viagem">A viagem</h2>
+      <div class="colunas">
+        <div class="pagina-diario">
+          <dl class="dados">
+            {dados.custoViagem && (<>
+              <dt>Passagem</dt><dd>A partir de {formatarSimoleons(dados.custoViagem.primeiro)} para o primeiro Sim e {formatarSimoleons(dados.custoViagem.adicional)} por Sim a mais; fica mais cara em viagens longas e 25% mais barata com Viajante de Elite</dd>
+            </>)}
+            {dados.habilidadeLocal && (<><dt>Habilidade</dt><dd>{dados.habilidadeLocal}</dd></>)}
+            <dt>Estadia</dt><dd>De 3 a 12 dias conforme o visto, mais 3 com Viajante Preparado e mais 3 com o Certificado de Parceria (<a href={url('volta-ao-mundo') + '#visto'}>como funciona</a>)</dd>
+          </dl>
+        </div>
+        {dados.titulosVisto && (
+          <div class="cartao">
+            <span class="rotulo">Títulos do visto</span>
+            <ol style="margin:0;padding-left:1.2rem">
+              {dados.titulosVisto.map((t) => <li value={t.nivel}>{t.titulo} {!t.oficial && <span class="selo selo-nao-oficial">tradução não oficial</span>}</li>)}
+            </ol>
+          </div>
+        )}
+      </div>
+
+      <h2 id="aventuras">Aventuras</h2>
+      <p>Na ordem em que costumam aparecer. Marque cada etapa concluída: o carimbo do topo se preenche junto.</p>
+      <div class="progresso" data-progresso={grupo}>
+        <span>Progresso</span><div class="barra"><span></span></div><span data-progresso-texto>0/0</span>
+      </div>
+
+      {aventuras.map((a) => (
+        <details class="cartao aventura" open={a.data.tipo === 'principal'} id={a.id} data-exp={a.data.expansao.join(' ')}>
+          <summary>
+            <div class="aventura-cabeca">
+              <span class="aventura-ordem">{a.data.ordem}</span>
+              <div>
+                <span class="rotulo">{tipos[a.data.tipo]}{a.data.etapas.length ? ` · ${a.data.etapas.length} etapas` : ''}</span>
+                <h3>{a.data.nome}</h3>
+                <Selos expansao={a.data.expansao} oficial={a.data.oficial} verificacao={a.data.verificacao} divergencia={a.data.divergencia} />
+              </div>
+              <svg class="seta" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </div>
+          </summary>
+          <div style="margin-top:.9rem">
+            {a.data.nomeEn && <p class="muted mono" style="font-size:.85rem">EN: {a.data.nomeEn}</p>}
+            <p>{a.data.resumo}</p>
+            {a.data.requisitos.length > 0 && <p><strong>Requisitos:</strong> {a.data.requisitos.join(' · ')}</p>}
+            {a.data.etapas.length > 0 && (
+              <ol class="etapas">
+                {a.data.etapas.map((e, i) => (
+                  <li>
+                    <div class="etapa-titulo">
+                      {a.data.tipo !== 'cortada' && (
+                        <label class="check" data-item-check>
+                          <input type="checkbox" data-check={`${a.id}/${i}`} data-grupo={grupo} aria-label={`Concluí: ${e.nome}`} />
+                          <span>{e.nome}</span>
+                        </label>
+                      )}
+                      {!e.oficial && <span class="selo selo-nao-oficial">tradução não oficial</span>}
+                      {e.nomeEn && <span class="muted mono" style="font-size:.78rem;font-weight:400">{e.nomeEn}</span>}
+                    </div>
+                    <p style="margin:.3rem 0">{e.objetivo}</p>
+                    {(e.quem || e.local) && (
+                      <div class="meta">
+                        {e.quem && <span>Com: <strong>{e.quem}</strong></span>}
+                        {e.local && <span>Onde: {e.local}</span>}
+                      </div>
+                    )}
+                    {e.requisitos.length > 0 && <div class="meta">Requisito: {e.requisitos.join(' · ')}</div>}
+                    <Recompensa r={e.recompensa} />
+                    {e.dica && <p class="nota verde" style="margin:.6rem 0 0"><strong>Dica:</strong> {e.dica}</p>}
+                    {e.divergencia && <p class="nota" style="margin:.6rem 0 0"><strong>Fontes divergem:</strong> {e.divergencia}</p>}
+                  </li>
+                ))}
+              </ol>
+            )}
+            <Fontes titulo={`${dados.nome}: ${a.data.nome}`} fontes={a.data.fontes} divergencia={a.data.divergencia} notas={a.data.notas} />
+          </div>
+        </details>
+      ))}
+
+      <h2 id="tumbas">Tumbas</h2>
+      <details class="cartao" style="margin-bottom:1rem">
+        <summary style="cursor:pointer"><strong>Antes de entrar: como as tumbas funcionam</strong></summary>
+        <ul style="margin-top:.8rem">
+          <li><strong>Armadilhas:</strong> fogo, eletricidade, dardos (fazem o Sim dormir) e vapor (encharca). Desarmar usa a habilidade Habilidoso.</li>
+          <li><strong>Estátuas:</strong> empurradas para cima de uma armadilha, desarmam-na. Múmias morrem se pisarem numa armadilha de fogo.</li>
+          <li><strong>Placas no chão:</strong> as de pegada ficam ligadas depois de pisadas; as de engrenagem precisam de peso constante (uma estátua em cima).</li>
+          <li><strong>Pedras de chave:</strong> meia-lua, coração e estrela abrem fechaduras do mesmo formato. A Pedra de Chave Esqueleto abre todas.</li>
+          <li><strong>Portas escondidas:</strong> ocupam 2×2 na parede; a habilidade Atlético ajuda a empurrar. Montes de entulho também treinam Atlético.</li>
+          <li><strong>Múmias:</strong> têm de 5 a 10 em Atlético e Artes Marciais. Petiscos para Múmia evitam a briga.</li>
+          <li><strong>Pedras gigantes:</strong> só saem com o Machado de Pangu, de Shang Simla.</li>
+        </ul>
+      </details>
+      <div class="grade">
+        {tumbas.map((t) => (
+          <article class="cartao" id={t.id} data-exp={t.data.expansao.join(' ')}>
+            <span class="rotulo">{dificuldades[t.data.dificuldade]}{t.data.escondida ? ' · escondida' : ''}</span>
+            <h3>
+              <label class="check" data-item-check><input type="checkbox" data-check={`tumba/${t.id}`} data-grupo={`tumbas-${d.id}`} aria-label={`Explorei ${t.data.nome}`} /> <span>{t.data.nome}</span></label>
+            </h3>
+            <Selos expansao={t.data.expansao} oficial={t.data.oficial} verificacao={t.data.verificacao} />
+            {t.data.endereco && <p class="meta" style="margin-top:.5rem">{t.data.endereco}</p>}
+            <p style="margin-top:.5rem"><strong>Acesso:</strong> {t.data.acesso}</p>
+            {t.data.itensNecessarios.length > 0 && <p><strong>Leve:</strong> {t.data.itensNecessarios.join(', ')}</p>}
+            <details>
+              <summary style="cursor:pointer;color:var(--link)">Passo a passo</summary>
+              <ol style="padding-left:1.2rem">{t.data.passos.map((p) => <li>{p}</li>)}</ol>
+              {t.data.destaques.length > 0 && <p><strong>Destaques:</strong> {t.data.destaques.join(' · ')}</p>}
+              {t.data.aventuras.length > 0 && (
+                <p><strong>Aventuras ligadas:</strong> {t.data.aventuras.map((id, i) => <>{i > 0 && ', '}<a href={`#${id}`}>{nomeAventura.get(id) ?? id}</a></>)}</p>
+              )}
+              <Fontes titulo={`Tumba: ${t.data.nome}`} fontes={t.data.fontes} notas={t.data.notas} />
+            </details>
+          </article>
+        ))}
+      </div>
+      <div class="progresso" data-progresso={`tumbas-${d.id}`} style="margin-top:1rem">
+        <span>Tumbas exploradas</span><div class="barra"><span></span></div><span data-progresso-texto>0/0</span>
+      </div>
+
+      <h2 id="colecionaveis">Colecionáveis de {dados.nome}</h2>
+      <div class="tabela-rolagem">
+        <table>
+          <thead><tr><th></th><th>Item</th><th>Tipo</th><th>Raridade</th><th>Valor</th><th>Onde achar</th></tr></thead>
+          <tbody>
+            {colecionaveis.map((c) => (
+              <tr data-exp={c.data.expansao.join(' ')}>
+                <td><label class="check"><input type="checkbox" data-check={`col/${c.id}`} data-grupo={`col-${d.id}`} aria-label={`Tenho ${c.data.nome}`} /></label></td>
+                <td><strong>{c.data.nome}</strong>{!c.data.oficial && <> <span class="selo selo-nao-oficial">não oficial</span></>}{c.data.nomeEn && <div class="muted mono" style="font-size:.75rem">{c.data.nomeEn}</div>}</td>
+                <td>{tiposCol[c.data.tipo]}</td>
+                <td>{c.data.raridade ?? '—'}</td>
+                <td class="num">{c.data.valor ?? '—'}</td>
+                <td>{c.data.onde}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="progresso" data-progresso={`col-${d.id}`} style="margin-top:.8rem">
+        <span>Coletados</span><div class="barra"><span></span></div><span data-progresso-texto>0/0</span>
+      </div>
+
+      {dados.comercianteEspecial && (
+        <>
+          <h2 id="comerciante">Comerciante especial</h2>
+          <p>Vende em troca de moedas ancestrais. Os itens aparecem conforme o nível do seu visto.</p>
+          <div class="tabela-rolagem">
+            <table>
+              <thead><tr><th>Item</th><th>Moedas</th><th>Visto</th><th>Para que serve</th></tr></thead>
+              <tbody>
+                {dados.comercianteEspecial.map((i) => (
+                  <tr>
+                    <td><strong>{i.nome}</strong>{!i.oficial && <> <span class="selo selo-nao-oficial">não oficial</span></>}{i.nomeEn && <div class="muted mono" style="font-size:.75rem">{i.nomeEn}</div>}</td>
+                    <td class="num">{i.moedas}</td><td class="num">{i.visto}</td><td>{i.efeito}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
+
+      <RecompensasUteis itens={dados.recompensasUteis} />
+      <h2 id="dicas">Dicas</h2>
+      <ul>{dados.dicas.map((t) => <li>{t}</li>)}</ul>
+    </>
+  )}
+
+  <Fontes titulo={dados.nome} fontes={dados.fontes} notas={dados.notas} />
+</Base>

@@ -1,0 +1,3213 @@
+[
+  {
+    "id": "al-simhara-negocios-no-exterior",
+    "destino": "al-simhara",
+    "ordem": 1,
+    "nome": "Negócios no Exterior: as três relíquias",
+    "nomeEn": "Business Abroad (Three ancient relics)",
+    "oficial": true,
+    "tipo": "principal",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum: costuma ser a primeira aventura oferecida no quadro"
+    ],
+    "resumo": "A cadeia principal do Egito. Começa como um serviço para a MorcuCorp e vira uma corrida contra ela, ao lado da Resistência, para salvar as três relíquias sagradas. Abre a Pirâmide das Areias Ardentes, a biblioteca escondida, o QG da MorcuCorp e a Tumba do Oceano Deserto.",
+    "etapas": [
+      {
+        "nome": "Negócios no Exterior",
+        "nomeEn": "Business Abroad",
+        "oficial": true,
+        "objetivo": "Reportar-se ao Sim indicado.",
+        "quem": "Sanaa Madbouli",
+        "recompensa": {
+          "visto": 10,
+          "itens": [
+            "5 comidas secas"
+          ]
+        }
+      },
+      {
+        "nome": "Um Teste Inicial",
+        "nomeEn": "An Introductory Test",
+        "oficial": true,
+        "objetivo": "Entrar na Tumba da Descoberta, pegar os papéis no baú da última sala e devolvê-los.",
+        "quem": "Sanaa Madbouli",
+        "local": "Tumba da Descoberta (atrás do acampamento)",
+        "recompensa": {
+          "visto": 10,
+          "itens": [
+            "Comida seca"
+          ]
+        },
+        "divergencia": "A wiki em inglês fala em 2 comidas secas; a wiki em português, em 1 comida seca de qualidade alta."
+      },
+      {
+        "nome": "Agente da MorcuCorp",
+        "nomeEn": "Agent of MorcuCorp",
+        "oficial": true,
+        "objetivo": "Reportar-se ao \"assecla\" da MorcuCorp.",
+        "quem": "Rainia Badawi",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Joias das Areias",
+        "nomeEn": "Gems of the Sands",
+        "oficial": true,
+        "objetivo": "Entregar 4 turquesas.",
+        "quem": "Rainia Badawi",
+        "dica": "O mapa marca turquesas perto da Grande Pirâmide, do outro lado do rio.",
+        "recompensa": {
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Informações Locais",
+        "nomeEn": "Local Intel",
+        "oficial": true,
+        "objetivo": "Usar \"Discutir sobre MorcuCorp\" com 3 Sims diferentes e voltar.",
+        "quem": "Rainia Badawi",
+        "requisitos": [
+          "Relacionamento de pelo menos 10 com cada Sim"
+        ],
+        "recompensa": {
+          "visto": 10,
+          "moedas": 10
+        }
+      },
+      {
+        "nome": "Em Direção ao Fogo",
+        "nomeEn": "Into The Fire",
+        "oficial": true,
+        "objetivo": "Usar a chave recebida para entrar na parte trancada da Pirâmide das Areias Ardentes, colher 5 Frutas Flambadas e entregá-las.",
+        "quem": "Rainia Badawi",
+        "local": "Pirâmide das Areias Ardentes",
+        "recompensa": {
+          "visto": 20,
+          "simoleons": 900
+        },
+        "dica": "Leve Chuveiros Enlatados: a tumba é quente e cheia de armadilhas de fogo.",
+        "divergencia": "O valor em simoleons (§900) é da wiki em português; a wiki em inglês só diz \"variável\"."
+      },
+      {
+        "nome": "Cavando Mais Fundo",
+        "nomeEn": "Digging Deeper",
+        "oficial": true,
+        "objetivo": "Usar \"Perguntar sobre Livro Antigo\" com o Sim indicado.",
+        "quem": "Raffi Barakat",
+        "requisitos": [
+          "Relacionamento de pelo menos 25"
+        ],
+        "recompensa": {}
+      },
+      {
+        "nome": "A Biblioteca Antiga",
+        "nomeEn": "The Ancient Library",
+        "oficial": true,
+        "objetivo": "Achar a biblioteca escondida embaixo de uma casa da cidade, pegar o livro no baú e entregá-lo.",
+        "local": "Casa da Centáurea (família Madbouli)",
+        "requisitos": [
+          "Ser convidado a entrar na casa"
+        ],
+        "dica": "A entrada é um buraco no chão do pátio central. Faça amizade com os Madbouli antes, ou eles podem se ofender se você armar a barraca lá embaixo.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Corrida para Lugar Nenhum",
+        "nomeEn": "Race to Nowhere",
+        "oficial": true,
+        "objetivo": "Usar \"Perguntar sobre a Relíquia do Sol\" com o comerciante.",
+        "quem": "Sopdu Hawas",
+        "requisitos": [
+          "Relacionamento de pelo menos 30"
+        ],
+        "recompensa": {}
+      },
+      {
+        "nome": "Corrida pelo Cobre",
+        "nomeEn": "Race To Copper",
+        "oficial": true,
+        "objetivo": "Entregar 5 peças de cobre ao comerciante em troca da relíquia.",
+        "quem": "Sopdu Hawas",
+        "recompensa": {}
+      },
+      {
+        "nome": "Do Lado do Bem",
+        "nomeEn": "On the Side of Good",
+        "oficial": true,
+        "objetivo": "Levar a Relíquia do Sol de volta.",
+        "quem": "Rainia Badawi",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 80
+        }
+      },
+      {
+        "nome": "Preparando o Suborno",
+        "nomeEn": "Preparing the Bribe",
+        "oficial": true,
+        "objetivo": "Achar 2 peças de Mumitômio nas areias ao redor da cidade.",
+        "quem": "Rainia Badawi",
+        "dica": "O Mumitômio é raro e demora a reaparecer. Se o mapa não mostrar nada, espere algumas horas. Dá para comprar no comerciante de relíquias, mas é caro.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 25,
+          "simoleons": "variavel"
+        },
+        "divergencia": "A wiki em português cita §2.936 de recompensa; o valor provavelmente muda de jogo para jogo."
+      },
+      {
+        "nome": "Infiltração na Sede",
+        "nomeEn": "HQ Infiltration",
+        "oficial": true,
+        "objetivo": "Entrar no QG da MorcuCorp e deixar o pacote de Mumitômio no baú da sala dos computadores.",
+        "local": "Casa da Tamareira (família Amin)",
+        "dica": "A escada fica escondida na garagem de bicicletas, atrás da casa: inspecione o buraco na parede.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Invasão!",
+        "nomeEn": "Hacker!",
+        "oficial": true,
+        "objetivo": "Invadir (\"Invadir\") o computador do comandante, na sala que só tem um computador.",
+        "local": "Casa da Tamareira (família Amin)",
+        "dica": "A porta da sala do comandante fica na parede oposta aos baús.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "A Segunda Relíquia",
+        "nomeEn": "The Second Relic",
+        "oficial": false,
+        "objetivo": "Achar a Relíquia da Vida na Tumba do Oceano Deserto e entregá-la.",
+        "local": "Tumba do Oceano Deserto (Pirâmide do Céu)",
+        "dica": "A relíquia fica na última sala, junto das raras plantas de Fruta da Vida.",
+        "recompensa": {
+          "visto": 30,
+          "moedas": 25
+        },
+        "divergencia": "A wiki em inglês indica \"+15 pontos de visto (x2)\", que somamos aqui."
+      },
+      {
+        "nome": "Trocando Churrasco Grego por Informações",
+        "nomeEn": "Trading Shawarma for Information",
+        "oficial": true,
+        "objetivo": "Usar \"Discutir sobre a Relíquia\" com o Comerciante de Relíquias.",
+        "quem": "Farid Kamel",
+        "requisitos": [
+          "Relacionamento de pelo menos 25"
+        ],
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Cozinha do Oriente Médio",
+        "nomeEn": "Egyptian Cuisine",
+        "oficial": true,
+        "objetivo": "Entregar um prato de Churrasco Grego ao Comerciante de Relíquias.",
+        "quem": "Farid Kamel",
+        "dica": "Compre o prato na barraca de comida do próprio mercado.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 100
+        }
+      },
+      {
+        "nome": "A Terceira Relíquia",
+        "nomeEn": "The Third Relic",
+        "oficial": true,
+        "objetivo": "Achar a Relíquia da Eternidade na Grande Pirâmide e entregá-la.",
+        "quem": "Rainia Badawi",
+        "local": "A Grande Pirâmide (Covil das Almas Perdidas)",
+        "dica": "O objetivo dentro do jogo aponta por engano para a Pirâmide dos Ventos; o lugar certo é a Grande Pirâmide. Leve muita comida e chuveiros.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 500
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Al Simhara",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Al_Simhara"
+      },
+      {
+        "titulo": "GamesRadar: Al Simhara guide",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Os nomes dos Sims que dão as missões vêm do guia da GamesRadar e podem variar se a cidade tiver sido alterada."
+  },
+  {
+    "id": "al-simhara-intencoes-nefastas",
+    "destino": "al-simhara",
+    "ordem": 2,
+    "nome": "Intenções Nefastas: do lado da MorcuCorp",
+    "nomeEn": "Nefarious Intentions (Resistance quest line)",
+    "oficial": true,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Ter concluído \"A Biblioteca Antiga\"",
+      "Visto nível 2"
+    ],
+    "resumo": "O outro lado da história: aqui seu Sim trabalha para a MorcuCorp contra a Resistência. Dá para fazer as duas cadeias no mesmo jogo, mesmo sendo contraditório.",
+    "etapas": [
+      {
+        "nome": "Intenções Nefastas",
+        "nomeEn": "Nefarious Intentions",
+        "oficial": true,
+        "objetivo": "Reportar-se ao Sim indicado.",
+        "quem": "Farouk Rashid",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Preparando o Suborno",
+        "nomeEn": "Preparing the Bribe",
+        "oficial": true,
+        "objetivo": "Entregar entre 5 e 10 peças de cobre.",
+        "quem": "Farouk Rashid",
+        "recompensa": {
+          "moedas": 25,
+          "simoleons": "variavel"
+        },
+        "divergencia": "A quantidade de cobre varia: a wiki em inglês diz 5 a 10; a wiki em português cita 9; a GamesRadar cita 5."
+      },
+      {
+        "nome": "Entregando o Suborno",
+        "nomeEn": "Delivering the Bribe",
+        "oficial": true,
+        "objetivo": "Levar a caixa de suborno ao Comerciante Especial.",
+        "quem": "Uum Moussa",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Operação Secreta",
+        "nomeEn": "Black Bag Job",
+        "oficial": true,
+        "objetivo": "Entrar na base secreta da Resistência, invadir o computador e voltar.",
+        "local": "Casa do Linho (família Lufti), também chamada de Centro de Comando de James Vaughan",
+        "dica": "Use o vaso sanitário da casa: isso revela uma escada no quarto e o código 2341. Depois, pise nas placas na ordem 1-5-6 e, no andar seguinte, 2-4-7-8. As placas funcionam como um teclado de telefone.",
+        "recompensa": {
+          "moedas": 200
+        }
+      },
+      {
+        "nome": "Espalhando \"Informações\"",
+        "nomeEn": "Spreading \"Information\"",
+        "oficial": true,
+        "objetivo": "Convencer 5 Sims diferentes de que a Resistência é ruim e voltar.",
+        "quem": "Farouk Rashid",
+        "requisitos": [
+          "Relacionamento de pelo menos 15 com cada Sim"
+        ],
+        "recompensa": {
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "O Contrato (parte 1)",
+        "nomeEn": "The Contract (part 1)",
+        "oficial": true,
+        "objetivo": "Convencer o Comerciante de Relíquias a assinar com a MorcuCorp.",
+        "requisitos": [
+          "Relacionamento de pelo menos 40 com o comerciante"
+        ],
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "O Contrato (parte 2)",
+        "nomeEn": "The Contract (part 2)",
+        "oficial": true,
+        "objetivo": "Entregar turquesas ao Comerciante de Relíquias para ele fazer \"relíquias\" falsas.",
+        "recompensa": {
+          "simoleons": "variavel"
+        },
+        "divergencia": "A quantidade de turquesas varia entre 3 e 5 conforme a fonte."
+      },
+      {
+        "nome": "O Contrato (parte 3)",
+        "nomeEn": "The Contract (part 3)",
+        "oficial": true,
+        "objetivo": "Reportar-se ao chefe da MorcuCorp.",
+        "quem": "Farouk Rashid",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 200
+        },
+        "divergencia": "A wiki em português cita 245 moedas ancestrais; a wiki em inglês, 200."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Al Simhara",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Al_Simhara"
+      },
+      {
+        "titulo": "GamesRadar: Al Simhara guide (pág. 4)",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/4/"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "As fontes discordam nas quantidades de cobre e turquesa e nas moedas da última etapa. Mostramos a faixa citada pela wiki em inglês."
+  },
+  {
+    "id": "al-simhara-rainha-hatshepsut",
+    "destino": "al-simhara",
+    "ordem": 3,
+    "nome": "Em Busca do Amor: a aventura da Rainha Hatshepsut",
+    "nomeEn": "In Search of Love (Love affair)",
+    "oficial": true,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto nível 2"
+    ],
+    "resumo": "Uma história cômica de romance que é a única forma de entrar no Templo da Rainha Hatshepsut e no esconderijo dela embaixo de uma casa. As primeiras etapas dá para fazer quase sem sair do lugar.",
+    "etapas": [
+      {
+        "nome": "Em Busca do Amor",
+        "nomeEn": "In Search of Love",
+        "oficial": true,
+        "objetivo": "Usar \"Candidatar-se ao Emprego\" com o Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Umas Palavrinhas com um Amigo",
+        "nomeEn": "A Few Words with a Friend",
+        "oficial": true,
+        "objetivo": "Usar \"Perguntar sobre Hatshepsut\" com o amigo.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Impressionando com Joias",
+        "nomeEn": "Woo Them with Jewels",
+        "oficial": true,
+        "objetivo": "Entregar de 2 a 4 peças de alabastro.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Ensiná-lo a Cozinhar",
+        "nomeEn": "Teach Him to Cook",
+        "oficial": true,
+        "objetivo": "Ler o livro \"Pratos Românticos e Questionáveis\" e ensinar as receitas ao Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "A Chave para o Coração Dela",
+        "nomeEn": "The Key To Her Heart",
+        "oficial": true,
+        "objetivo": "Explorar o esconderijo da rainha embaixo de uma casa e trazer a pedra de chave dos Aposentos dos Servos.",
+        "local": "Casa de Ished (família Ameen)",
+        "dica": "O interruptor escondido fica do lado de fora, ao lado da casa.",
+        "recompensa": {
+          "visto": 20,
+          "simoleons": 1000
+        }
+      },
+      {
+        "nome": "Amor nos Aposentos dos Servos",
+        "nomeEn": "Love in the Servant's Quarters",
+        "oficial": true,
+        "objetivo": "Explorar os Aposentos dos Servos no Templo da Rainha Hatshepsut e entregar o tesouro.",
+        "local": "Templo da Rainha Hatshepsut",
+        "dica": "A entrada do templo fica do lado esquerdo, subindo uma escadinha. Nos dois últimos quartos do corredor há portas escondidas.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 25,
+          "simoleons": 500
+        }
+      },
+      {
+        "nome": "Promoção Pessoal",
+        "nomeEn": "Promoting Anwar",
+        "oficial": true,
+        "objetivo": "Usar \"Espalhar Boatos Bons\" sobre o Sim indicado com 5 Sims diferentes.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "O Amor Está Debaixo da Terra",
+        "nomeEn": "Love is Bazaar",
+        "oficial": true,
+        "objetivo": "Achar a câmara secreta embaixo do mercado e entregar a pista do baú.",
+        "local": "Mercado de Al Simhara (subsolo)",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Paquera On-line + [Sim] = <3",
+        "nomeEn": "Online Dating + (Target Sim) = <3",
+        "oficial": true,
+        "objetivo": "Tirar uma foto do Sim indicado e entregar a ele.",
+        "dica": "Use uma câmera de verdade (não a do celular) e passe a foto do inventário da câmera para o inventário do Sim antes de entregar.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Deixando o Amor para Lá",
+        "nomeEn": "Love Laid to Rest",
+        "oficial": true,
+        "objetivo": "Entrar nos aposentos pessoais da rainha no templo e trazer o diário dela.",
+        "local": "Templo da Rainha Hatshepsut",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 500
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Al Simhara",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Al_Simhara"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "A wiki em inglês dá pontos de visto em todas as etapas. A wiki em português lista só moedas ancestrais (45 nas primeiras etapas, 60, 85, 70, 70, 45 e 605 no fim). Mostramos os valores da wiki em inglês, que tem tabelas por etapa; confira no seu jogo."
+  },
+  {
+    "id": "al-simhara-maldicao-da-mumia",
+    "destino": "al-simhara",
+    "ordem": 4,
+    "nome": "Amaldiçoado!: a cura da maldição da múmia",
+    "nomeEn": "Mummy's curse: Cursed! / Seeking the Cure",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Estar com o efeito Maldição da Múmia"
+    ],
+    "resumo": "Aparece quando uma múmia amaldiçoa seu Sim. A maldição mata em cerca de duas semanas se não for curada, então trate como prioridade.",
+    "etapas": [
+      {
+        "nome": "Amaldiçoado!",
+        "nomeEn": "Cursed!",
+        "oficial": false,
+        "objetivo": "Entregar uma relíquia que valha pelo menos §150.",
+        "recompensa": {}
+      },
+      {
+        "nome": "Buscando a Cura",
+        "nomeEn": "Seeking the Cure",
+        "oficial": false,
+        "objetivo": "Implorar à Grande Esfinge, entrar no caminho que ela abrir, usar \"Buscar Purificação\" na Estátua da Paz da Alma e voltar.",
+        "local": "A Grande Esfinge",
+        "dica": "Se você já explorou a Esfinge antes, o ritual de purificação já fica liberado.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 200
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "The Sims Wiki: Tomb object (múmias)",
+        "url": "https://sims.fandom.com/wiki/Tomb_object"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Outras curas: o Gerenciador de Humor (recompensa duradoura de 60.000 pontos) cura a maldição com \"Curar\"; e, segundo o Carl's Guide, beijar a cobra do cesto com a habilidade de encantar serpentes bem alta também cura."
+  },
+  {
+    "id": "al-simhara-armadilhas-em-casa",
+    "destino": "al-simhara",
+    "ordem": 5,
+    "nome": "Armadilhas em Casa",
+    "nomeEn": "Trapped at Home",
+    "oficial": true,
+    "tipo": "unica",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum"
+    ],
+    "resumo": "Desarmar todas as armadilhas da tumba que apareceu no porão de uma família.",
+    "etapas": [
+      {
+        "nome": "Armadilhas em Casa",
+        "nomeEn": "Trapped at Home",
+        "oficial": true,
+        "objetivo": "Desarmar todas as armadilhas do porão e voltar.",
+        "local": "Casa da família Rashid (7 Marketview Place), tumba Nexo das Armadilhas Antigas",
+        "dica": "A escada fica no pátio, do lado de fora. Use \"Tentar Atravessar\" nos ladrilhos vermelhos: atravessar com sucesso também desarma a armadilha.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 80,
+          "simoleons": 2500
+        },
+        "divergencia": "A wiki em português cita 140 moedas ancestrais."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "GamesRadar: Al Simhara guide (pág. 4)",
+        "url": "https://www.gamesradar.com/sims-3-world-adventures-al-simhara-guide/4/"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt (comentários)",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "al-simhara-passeios-pelas-tumbas",
+    "destino": "al-simhara",
+    "ordem": 6,
+    "nome": "Passeios pelas Tumbas",
+    "nomeEn": "Tomb Tours",
+    "oficial": true,
+    "tipo": "unica",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum"
+    ],
+    "resumo": "A melhor relação \"pontos de visto por hora\" do Egito: basta visitar cinco pontos turísticos na ordem certa.",
+    "etapas": [
+      {
+        "nome": "Passeios pelas Tumbas",
+        "nomeEn": "Tomb Tours",
+        "oficial": true,
+        "objetivo": "Visitar, nesta ordem: Grande Pirâmide, Grande Esfinge, Ruínas de Karnak, Templo da Rainha Hatshepsut e Pirâmide dos Ventos. Depois, voltar ao Comerciante Especial.",
+        "dica": "Não precisa explorar nada: só chegar em cada lugar. Cada parada já dá +10 de visto.",
+        "recompensa": {
+          "visto": 70,
+          "moedas": 200,
+          "simoleons": 1250
+        },
+        "divergencia": "Os 70 pontos somam 10 por parada (5 × 10) e mais 20 no fim. O Carl's Guide cita §1.200 em vez de §1.250."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Al Simhara",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Al_Simhara"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Egypt",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/egypt/"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "al-simhara-tumbas-quando-nao-saquear",
+    "destino": "al-simhara",
+    "ordem": 7,
+    "nome": "Tumbas: Quando Não Saquear",
+    "nomeEn": "Tombs: When Not to Raid",
+    "oficial": false,
+    "tipo": "unica",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto nível 2"
+    ],
+    "resumo": "Missão para um folheto de segurança: seu Sim precisa sofrer três acidentes de tumba, nesta ordem.",
+    "etapas": [
+      {
+        "nome": "Tumbas: Quando Não Saquear",
+        "nomeEn": "Tombs: When Not to Raid",
+        "oficial": false,
+        "objetivo": "Ganhar os efeitos Chamuscado, Encharcado e Maldição da Múmia, nessa ordem, e voltar ao Comerciante Especial.",
+        "dica": "A maldição da múmia é perigosa: tenha um plano para curá-la logo depois (veja \"Amaldiçoado!\").",
+        "recompensa": {
+          "visto": 20,
+          "simoleons": 2500
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "al-simhara-a-era-do-cobre",
+    "destino": "al-simhara",
+    "ordem": 8,
+    "nome": "Metais para o Comerciante de Relíquias",
+    "nomeEn": "Metal collecting",
+    "oficial": false,
+    "tipo": "repetivel",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum para a primeira; visto 2 para as repetições"
+    ],
+    "resumo": "Pedidos do Comerciante de Relíquias por metais. Cada uma abre a seguinte, e as versões \"de novo\" se repetem.",
+    "etapas": [
+      {
+        "nome": "A Era do Cobre",
+        "nomeEn": "The Age of Copper",
+        "oficial": true,
+        "objetivo": "Entregar de 5 a 15 peças de cobre.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Um Pouco Mais de Cobre",
+        "nomeEn": "A Bit More Copper",
+        "oficial": false,
+        "objetivo": "Repetição: mais 5 a 15 peças de cobre.",
+        "requisitos": [
+          "Visto nível 2"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Corrida pelo Ouro",
+        "nomeEn": "A Longing for Gold",
+        "oficial": true,
+        "objetivo": "Entregar de 3 a 6 peças de ouro.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Montes de Ouro",
+        "nomeEn": "Heaps of Gold",
+        "oficial": false,
+        "objetivo": "Repetição: mais 3 a 6 peças de ouro.",
+        "requisitos": [
+          "Visto nível 2"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Encontrando Mumitômio",
+        "nomeEn": "Finding Mummitomium",
+        "oficial": false,
+        "objetivo": "Entregar 2 peças de Mumitômio.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Montanhas de Mumitômio",
+        "nomeEn": "Mounds of Mummitomium",
+        "oficial": false,
+        "objetivo": "Repetição: 2 ou 3 peças de Mumitômio.",
+        "requisitos": [
+          "Visto nível 2"
+        ],
+        "recompensa": {
+          "visto": 20,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Al Simhara",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Al_Simhara"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "al-simhara-repetiveis",
+    "destino": "al-simhara",
+    "ordem": 9,
+    "nome": "Outras aventuras repetíveis",
+    "nomeEn": "Generic opportunities",
+    "oficial": false,
+    "tipo": "repetivel",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Algumas pedem visto nível 2"
+    ],
+    "resumo": "Pedidos curtos que aparecem várias vezes no quadro. Bons para completar pontos de visto entre uma cadeia e outra.",
+    "etapas": [
+      {
+        "nome": "Onde Está Meu Tesouro Perdido?",
+        "nomeEn": "Oh Where is My Lost Treasure?",
+        "oficial": true,
+        "objetivo": "Achar numa tumba a relíquia perdida do Sim e devolvê-la.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 250
+        }
+      },
+      {
+        "nome": "O Achados e Perdidos da Sociedade",
+        "nomeEn": "The Society's Lost and...Found?",
+        "oficial": false,
+        "objetivo": "Recuperar a relíquia da Sociedade Histórica numa tumba.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 350
+        }
+      },
+      {
+        "nome": "Relíquia Desaparecida",
+        "nomeEn": "Missing Relic Believed to be Lost",
+        "oficial": false,
+        "objetivo": "Achar a relíquia perdida numa tumba e devolvê-la.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 400
+        }
+      },
+      {
+        "nome": "Assunto: Relíquia",
+        "nomeEn": "ISO: Relic",
+        "oficial": true,
+        "objetivo": "Achar a relíquia na tumba indicada e devolvê-la com discrição.",
+        "requisitos": [
+          "Visto nível 2"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 300
+        }
+      },
+      {
+        "nome": "Procura-se Relíquia Desesperadamente",
+        "nomeEn": "In Search of My Sought Treasure",
+        "oficial": true,
+        "objetivo": "Achar a estátua perdida num baú da tumba indicada.",
+        "requisitos": [
+          "Visto nível 2"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 500
+        }
+      },
+      {
+        "nome": "Cultivo de Romãs",
+        "nomeEn": "Pomegranate Farmer",
+        "oficial": true,
+        "objetivo": "Entregar romãs de qualidade Muito Boa ou melhor à vendedora de comida.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Prova da Mumificação",
+        "nomeEn": "Proof of Mummification",
+        "oficial": false,
+        "objetivo": "Entregar uma foto com o tema \"Uma Múmia!\".",
+        "requisitos": [
+          "Fotografia nível 2 ou mais"
+        ],
+        "recompensa": {
+          "visto": 20,
+          "moedas": 200,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Folheto Turístico das Tumbas de Al Simhara",
+        "nomeEn": "Al Simhara Tomb Tourist Brochure",
+        "oficial": true,
+        "objetivo": "Fotografar um objeto de tumba (armadilha de chão, estátua móvel, moedas, placa, entulho ou baú) e entregar ao Comerciante Especial.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Amigo dos Nativos",
+        "nomeEn": "A Friend to the Natives",
+        "oficial": true,
+        "objetivo": "Fazer amizade com um morador de Al Simhara.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 500
+        }
+      },
+      {
+        "nome": "Entomologia Egípcia",
+        "nomeEn": "Icky Egyptian Entomology",
+        "oficial": false,
+        "objetivo": "Entregar 4 Escaravelhos Egito ao vendedor de artigos gerais.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Al Simhara",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Al_Simhara"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "al-simhara-rubi-de-sakhara",
+    "destino": "al-simhara",
+    "ordem": 10,
+    "nome": "O Rubi de Sakhara (começa na França)",
+    "nomeEn": "Ruby of Sakhara",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 3 em Champs Les Sims e ter chegado à etapa \"Ao Egito!\"",
+      "5 Besouros Cerambyx pegos na França"
+    ],
+    "resumo": "Trecho egípcio da cadeia final da França (parte 3 da História do Néctar, visto 3 em Champs Les Sims). Os besouros vêm da França, o rubi sai daqui e é usado na adega da Produtora de Néctar.",
+    "etapas": [
+      {
+        "nome": "Ao Egito!",
+        "nomeEn": "To Egypt!",
+        "oficial": true,
+        "objetivo": "Pegar 5 Besouros Cerambyx na França e viajar ao Egito.",
+        "local": "Champs Les Sims",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Entomologia",
+        "nomeEn": "Entymology",
+        "oficial": true,
+        "objetivo": "Entregar os besouros à Sim indicada.",
+        "quem": "Uum Moussa",
+        "recompensa": {
+          "visto": 20
+        }
+      },
+      {
+        "nome": "O Mercado Negro",
+        "nomeEn": "The Black Market",
+        "oficial": true,
+        "objetivo": "Usar \"Pedir Ajuda\" com o Comerciante de Relíquias.",
+        "quem": "Farid Kamel",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "Malandragem de Comerciante",
+        "nomeEn": "The Sleazy Merchant",
+        "oficial": true,
+        "objetivo": "Entregar 2 relíquias de pelo menos §200.",
+        "quem": "Farid Kamel",
+        "dica": "Dá para achar nas pirâmides ou comprar no próprio comerciante.",
+        "divergencia": "A wiki em inglês fala em 2 a 4 relíquias; a em português, em 2.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Folga Demais",
+        "nomeEn": "A Little Too Sleazy",
+        "oficial": true,
+        "objetivo": "Entregar 1 relíquia de pelo menos §500. Em troca, o Rubi de Sakhara.",
+        "quem": "Farid Kamel",
+        "recompensa": {
+          "visto": 15,
+          "itens": [
+            "Rubi de Sakhara"
+          ]
+        }
+      },
+      {
+        "nome": "À França!",
+        "nomeEn": "To France!",
+        "oficial": true,
+        "objetivo": "Levar o rubi de volta a Champs Les Sims; ele é encaixado nos buracos da adega.",
+        "local": "Champs Les Sims",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 25,
+          "itens": [
+            "Garrafa de néctar antigo"
+          ]
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      },
+      {
+        "titulo": "GamesRadar: Champs Les Sims guide (pág. 4)",
+        "url": "https://gamesradar.com/sims-3-world-adventures-guide-champs-les-sims/4"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nomes oficiais das etapas tirados da wiki em português. A cadeia completa está na página de Champs Les Sims."
+  },
+  {
+    "id": "al-simhara-karnak-cortada",
+    "destino": "al-simhara",
+    "ordem": 11,
+    "nome": "Os Tesouros Secretos de Karnak (cortada do jogo)",
+    "nomeEn": "Special Relic (Karnak) quest line",
+    "oficial": false,
+    "tipo": "cortada",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [],
+    "resumo": "Os textos desta cadeia (Relic Seeker, Unlock the Hidden Halls of Karnak e outras) existem nos arquivos do jogo, mas a tumba embaixo das Ruínas de Karnak foi cortada antes do lançamento. Ela não aparece para os jogadores; listamos só como curiosidade.",
+    "etapas": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/Egypt",
+        "url": "https://sims.fandom.com/wiki/Opportunity/Egypt"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-exercito-perdido",
+    "destino": "shang-simla",
+    "ordem": 1,
+    "nome": "Salões do Exército Perdido",
+    "nomeEn": "Halls of the Lost Army",
+    "oficial": false,
+    "tipo": "principal",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum: quase sempre é a primeira aventura do quadro"
+    ],
+    "resumo": "A aventura de boas-vindas da China. Curta, ensina o básico das tumbas e rende quase meio nível de visto.",
+    "etapas": [
+      {
+        "nome": "Procurando Aventura?",
+        "nomeEn": "Seeking Adventure?",
+        "oficial": false,
+        "objetivo": "Conversar com o Sim indicado sobre a relíquia perdida e receber a pedra de chave.",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "Caçadores de Tesouros",
+        "nomeEn": "Treasure Hunter",
+        "oficial": true,
+        "objetivo": "Entrar nos Salões do Exército Perdido, buscar a relíquia e entregá-la.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 10,
+          "simoleons": 500
+        },
+        "local": "Salões do Exército Perdido"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-mini-imperador",
+    "destino": "shang-simla",
+    "ordem": 2,
+    "nome": "O Túmulo em Miniatura do Primeiro Imperador",
+    "nomeEn": "Constructing the First Emperor Mini",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 0"
+    ],
+    "resumo": "Uma série de entregas de colecionáveis para montar uma maquete do túmulo do Primeiro Imperador. Depois de terminada, vira uma entrega repetível.",
+    "etapas": [
+      {
+        "nome": "Construindo a Miniatura do Primeiro Imperador",
+        "nomeEn": "Constructing the First Emperor Mini",
+        "oficial": false,
+        "objetivo": "Entregar 2 lápis-lazúlis.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Um Desejo Mercurial em Miniatura",
+        "nomeEn": "A Mini Mercurial Desire",
+        "oficial": false,
+        "objetivo": "Entregar 2 mercúrios não fundidos.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "A Guarda de Honra do Mini Imperador",
+        "nomeEn": "The Mini Emperor's Honor Guard",
+        "oficial": false,
+        "objetivo": "Entregar 2 ou 3 reduvídeos vermelhos (insetos raros da China).",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Manutenção do Túmulo em Miniatura (repetível)",
+        "nomeEn": "Maintenance on the Miniature Tomb",
+        "oficial": false,
+        "objetivo": "Entregar 5 a 10 cobres fundidos ou 3 a 6 mercúrios.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-telescopio",
+    "destino": "shang-simla",
+    "ordem": 3,
+    "nome": "O Telescópio",
+    "nomeEn": "Telescopic Metal",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 0"
+    ],
+    "resumo": "Ajude a consertar um telescópio: metais, cerâmica antiga, peças quebradas e, no fim, convencer a vila a apagar as luzes para a observação.",
+    "etapas": [
+      {
+        "nome": "Metal Telescópico",
+        "nomeEn": "Telescopic Metal",
+        "oficial": false,
+        "objetivo": "Entregar 5 metais.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Cerâmica de Propriedades Peculiares",
+        "nomeEn": "Pottery of Peculiar Properties",
+        "oficial": false,
+        "objetivo": "Entregar 2 relíquias antigas.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Peças Quebradas",
+        "nomeEn": "Busted Parts",
+        "oficial": false,
+        "objetivo": "Levar as peças ao Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Busca pelo Conserto",
+        "nomeEn": "Repair Retrieval",
+        "oficial": false,
+        "objetivo": "Trazer as peças consertadas de volta.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": 500
+        }
+      },
+      {
+        "nome": "Apaguem as Luzes!",
+        "nomeEn": "Lights Out!",
+        "oficial": false,
+        "objetivo": "Convencer 3 Sims a apagar as luzes.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 80,
+          "simoleons": 800
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 10 com cada Sim"
+        ],
+        "dica": "A recompensa vem em duas partes: +15 de visto ao convencer e +20 ao relatar."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-qin-shan-hu",
+    "destino": "shang-simla",
+    "ordem": 4,
+    "nome": "Os Escritos de Qin Shan Hu",
+    "nomeEn": "The Writings of Qin Shan Hu",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 0",
+      "Artes Marciais (a cadeia pede que você suba de nível)"
+    ],
+    "resumo": "A cadeia das Artes Marciais: treinar, lutar, meditar no Jardim do Sábio e, por fim, buscar os escritos do mestre no Refúgio do Monge Ancestral, dentro do Templo do Paraíso.",
+    "etapas": [
+      {
+        "nome": "Sinais de Potencial",
+        "nomeEn": "Potent Signs of Potential",
+        "oficial": false,
+        "objetivo": "Conversar com o mestre indicado.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "A Jornada Começa",
+        "nomeEn": "The Journey Begins",
+        "oficial": false,
+        "objetivo": "Ganhar um nível de Artes Marciais.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Aprendendo com a Palma do Mestre",
+        "nomeEn": "Learning from the Master's Palm",
+        "oficial": false,
+        "objetivo": "Lutar 2 vezes (treino de luta)."
+      },
+      {
+        "nome": "O Relatório do Treino",
+        "nomeEn": "The Sparring Report",
+        "oficial": false,
+        "objetivo": "Relatar ao mestre.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10
+        }
+      },
+      {
+        "nome": "Meditação É a Chave",
+        "nomeEn": "Meditation is the Key",
+        "oficial": false,
+        "objetivo": "Meditar 2 horas no Jardim do Sábio.",
+        "recompensa": {
+          "visto": 15
+        },
+        "local": "Jardim do Sábio"
+      },
+      {
+        "nome": "Os Escritos de Qin Shan Hu",
+        "nomeEn": "The Writings of Qin Shan Hu",
+        "oficial": false,
+        "objetivo": "Buscar os escritos no Refúgio do Monge Ancestral.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 200
+        },
+        "local": "Templo do Paraíso (Refúgio do Monge Ancestral)"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-ventre-do-dragao-1",
+    "destino": "shang-simla",
+    "ordem": 5,
+    "nome": "Ventre do Dragão, parte 1: a visão",
+    "nomeEn": "You There! Stranger!",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 0"
+    ],
+    "resumo": "Um Sim teve uma visão e precisa de uma estátua. Primeira de três cadeias ligadas ao Ventre do Dragão.",
+    "etapas": [
+      {
+        "nome": "Ei, Você! Forasteiro!",
+        "nomeEn": "You There! Stranger!",
+        "oficial": false,
+        "objetivo": "Entrar no Ventre do Dragão.",
+        "local": "Ventre do Dragão"
+      },
+      {
+        "nome": "Explicando a Visão",
+        "nomeEn": "Explaining the Vision",
+        "oficial": false,
+        "objetivo": "Voltar e ouvir a história.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Construindo a Estátua da Visão",
+        "nomeEn": "Constructing the Vision Statue",
+        "oficial": false,
+        "objetivo": "Entregar 2 platinas.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "A Construção Continua",
+        "nomeEn": "Statue Construction Continues",
+        "oficial": false,
+        "objetivo": "Entregar 3 lápis-lazúlis.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Últimos Retoques",
+        "nomeEn": "Final Touches on the Statue",
+        "oficial": false,
+        "objetivo": "Entregar 1 relíquia contemporânea.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-ventre-do-dragao-2",
+    "destino": "shang-simla",
+    "ordem": 6,
+    "nome": "Ventre do Dragão, parte 2: a caminhada do peregrino",
+    "nomeEn": "The Pilgrim's Walk",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 2",
+      "Ter terminado a parte 1"
+    ],
+    "resumo": "Carregar a estátua pela vila em três paradas. Termina com uma surpresa e boa recompensa.",
+    "etapas": [
+      {
+        "nome": "A Caminhada do Peregrino, parte 1",
+        "nomeEn": "The Pilgrim's Walk, part 1",
+        "oficial": false,
+        "objetivo": "Levar a estátua ao Jardim do Sábio.",
+        "local": "Jardim do Sábio"
+      },
+      {
+        "nome": "A Caminhada do Peregrino, parte 2",
+        "nomeEn": "The Pilgrim's Walk, part 2",
+        "oficial": false,
+        "objetivo": "Levar a estátua ao Templo do Paraíso.",
+        "local": "Templo do Paraíso"
+      },
+      {
+        "nome": "A Caminhada do Peregrino, parte 3",
+        "nomeEn": "The Pilgrim's Walk, part 3",
+        "oficial": false,
+        "objetivo": "Levar a estátua ao Ventre do Dragão.",
+        "local": "Ventre do Dragão"
+      },
+      {
+        "nome": "Uma Caminhada Frustrada",
+        "nomeEn": "A Good Walk Foiled",
+        "oficial": false,
+        "objetivo": "Relatar o que aconteceu.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 80,
+          "simoleons": 1000
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-ventre-do-dragao-3",
+    "destino": "shang-simla",
+    "ordem": 7,
+    "nome": "Ventre do Dragão, parte 3: o diário de Sin Pah",
+    "nomeEn": "Knowledge of the Past",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 2",
+      "Ter terminado a parte 2",
+      "Artes Marciais alta (veja a divergência)"
+    ],
+    "resumo": "Uma cadeia que atravessa destinos: começa na China, passa por uma poção de memória e termina na França, com o Mercador de Néctar de Champs Les Sims. É o caminho para enfrentar a múmia de Dong Huo no fundo do Ventre do Dragão.",
+    "etapas": [
+      {
+        "nome": "Conhecimento do Passado",
+        "nomeEn": "Knowledge of the Past",
+        "oficial": false,
+        "objetivo": "Usar \"Perguntar sobre o Ventre do Dragão\" com o Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        },
+        "divergencia": "Um guia diz que esta etapa exige Artes Marciais 10, quebrar um bloco de pedra espacial e vencer uma luta ranqueada; outro fala em Artes Marciais 5. O autor do guia do Carl diz que bastou uma vitória ranqueada, e não o título de Grão-Mestre."
+      },
+      {
+        "nome": "A, hã, Poção… da Lembrança?",
+        "nomeEn": "The, uh, Potion… of Remembrance?",
+        "oficial": false,
+        "objetivo": "Entregar 2 platinas ao comerciante especial.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Não Me Esqueça",
+        "nomeEn": "Forget Me Not",
+        "oficial": false,
+        "objetivo": "Entregar a poção.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Oh, Sin Pah!",
+        "nomeEn": "Oh Sin Pah!",
+        "oficial": false,
+        "objetivo": "Usar \"Pedir o Diário\" com o Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 20"
+        ]
+      },
+      {
+        "nome": "O Diário de Sin Pah",
+        "nomeEn": "The Diary of Sin Pah",
+        "oficial": false,
+        "objetivo": "Viajar a Champs Les Sims e usar \"Discutir o Diário de Sin Pah\" com o Mercador de Néctar.",
+        "local": "Champs Les Sims (França)",
+        "recompensa": {
+          "moedas": 25
+        },
+        "divergencia": "A fonte só diz que a etapa paga moedas ancestrais, sem o número exato; 25 é o valor das etapas parecidas e não está confirmado."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Os guias discordam sobre o nível de Artes Marciais exigido na primeira etapa (5 ou 10, com luta ranqueada)."
+  },
+  {
+    "id": "shang-simla-recruta-punho-firme",
+    "destino": "shang-simla",
+    "ordem": 8,
+    "nome": "O Recruta do Punho Firme",
+    "nomeEn": "The Lost Way",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 2"
+    ],
+    "resumo": "Convença um jovem a voltar para o clã do Punho Firme. Só conversa, sem tumba.",
+    "etapas": [
+      {
+        "nome": "O Caminho Perdido",
+        "nomeEn": "The Lost Way",
+        "oficial": false,
+        "objetivo": "Conversar com o Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 20"
+        ]
+      },
+      {
+        "nome": "Interesse Perdido",
+        "nomeEn": "Lost Interest",
+        "oficial": false,
+        "objetivo": "Falar com o recruta.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Uma História Convincente",
+        "nomeEn": "A Convincing Story",
+        "oficial": false,
+        "objetivo": "Convencer o recruta.",
+        "recompensa": {
+          "visto": 15
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 30"
+        ]
+      },
+      {
+        "nome": "Uma Decisão Sábia",
+        "nomeEn": "A Wise Decision",
+        "oficial": false,
+        "objetivo": "Relatar.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 25,
+          "simoleons": 500
+        },
+        "dica": "Também dá +20 de relacionamento."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-tesouro-dong-huo",
+    "destino": "shang-simla",
+    "ordem": 9,
+    "nome": "O Tesouro de Dong Huo",
+    "nomeEn": "A Curious Note",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 2"
+    ],
+    "resumo": "Um bilhete ilegível leva às cavernas embaixo do mercado e ao esconderijo de ouro do senhor da guerra Dong Huo.",
+    "etapas": [
+      {
+        "nome": "Um Bilhete Curioso",
+        "nomeEn": "A Curious Note",
+        "oficial": false,
+        "objetivo": "Ler o bilhete e falar com o Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "A Letra Ilegível",
+        "nomeEn": "The Concern of Illegible Handwriting",
+        "oficial": false,
+        "objetivo": "Pedir ajuda para decifrar o bilhete.",
+        "recompensa": {
+          "visto": 15
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 30"
+        ]
+      },
+      {
+        "nome": "No Fundo da Cidade Proibida",
+        "nomeEn": "Deep Within the Forbidden City",
+        "oficial": false,
+        "objetivo": "Explorar as Cavernas do Mercado e trazer o que achar.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10
+        },
+        "local": "Cavernas do Mercado (atrás da loja do mercado)"
+      },
+      {
+        "nome": "Negociando os Detalhes",
+        "nomeEn": "Haggling The Final Details",
+        "oficial": false,
+        "objetivo": "Convencer o comerciante.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Roubando o Ouro do Senhor da Guerra",
+        "nomeEn": "Stealing the Warlord's Gold",
+        "oficial": false,
+        "objetivo": "Entrar no Tesouro de Dong Huo e pegar o item do baú brilhante.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 80
+        },
+        "local": "Tesouro de Dong Huo (entre as árvores)"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-ordem-punho-firme",
+    "destino": "shang-simla",
+    "ordem": 10,
+    "nome": "A Ordem do Punho Firme",
+    "nomeEn": "In the Aid of Monks",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 2"
+    ],
+    "resumo": "Ajude os monges a recuperar seus pertences e a voltar para o Refúgio do Punho Firme.",
+    "etapas": [
+      {
+        "nome": "Em Auxílio aos Monges",
+        "nomeEn": "In the Aid of Monks",
+        "oficial": false,
+        "objetivo": "Falar com o monge.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Tralha de Monge",
+        "nomeEn": "Monk Junk",
+        "oficial": false,
+        "objetivo": "Buscar os pertences no Templo do Paraíso.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 80,
+          "simoleons": 800
+        },
+        "local": "Templo do Paraíso"
+      },
+      {
+        "nome": "Espera, Tem Mais!",
+        "nomeEn": "Wait, Wait, There's More!",
+        "oficial": false,
+        "objetivo": "Entregar 2 platinas e 2 lápis-lazúlis.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        },
+        "dica": "Paga duas vezes: uma por cada entrega."
+      },
+      {
+        "nome": "Assando a Pedra de Chave",
+        "nomeEn": "Baking the Keystone",
+        "oficial": false,
+        "objetivo": "Visitar o Dojô Fênix e o Jardim do Sábio.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10
+        }
+      },
+      {
+        "nome": "Usando a Chave",
+        "nomeEn": "Putting the Key to Use",
+        "oficial": false,
+        "objetivo": "Abrir o anexo do Refúgio do Punho Firme.",
+        "recompensa": {
+          "visto": 15
+        },
+        "local": "Refúgio do Punho Firme"
+      },
+      {
+        "nome": "Aqui? Esse Tempo Todo?",
+        "nomeEn": "Here? The Entire Time?",
+        "oficial": false,
+        "objetivo": "Convencer o Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 30"
+        ]
+      },
+      {
+        "nome": "De Volta para Casa",
+        "nomeEn": "Homeward Bound",
+        "oficial": false,
+        "objetivo": "Relatar.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 200
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-machado-de-pangu",
+    "destino": "shang-simla",
+    "ordem": 11,
+    "nome": "O Machado de Pangu",
+    "nomeEn": "Confounded Boulder!",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 2",
+      "Espaço livre no quadro (pode ser preciso terminar outras aventuras)"
+    ],
+    "resumo": "A cadeia mais útil da China: termina com o Machado de Pangu no seu inventário. Ele quebra pedras gigantes em tumbas dos três destinos e abre a caverna das Termas Quentes.",
+    "etapas": [
+      {
+        "nome": "Pedra Maldita!",
+        "nomeEn": "Confounded Boulder!",
+        "oficial": false,
+        "objetivo": "Falar com o Sim sobre a pedra que bloqueia a vila.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Assina Minha Petição?",
+        "nomeEn": "Sign My Petition?",
+        "oficial": false,
+        "objetivo": "Convencer 3 Sims a assinar.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 20 com cada Sim"
+        ],
+        "dica": "Carisma alto ajuda a convencer."
+      },
+      {
+        "nome": "Uma Entrevista Amigável",
+        "nomeEn": "A Friendly Interview",
+        "oficial": false,
+        "objetivo": "Convencer o Sim a contar onde está o machado.",
+        "recompensa": {
+          "visto": 20
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 30"
+        ]
+      },
+      {
+        "nome": "Valores da Vila",
+        "nomeEn": "Village Valuables",
+        "oficial": false,
+        "objetivo": "Entregar 3 lápis-lazúlis.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "O Machado de Pangu",
+        "nomeEn": "Pangu's Axe",
+        "oficial": false,
+        "objetivo": "Buscar o machado no Refúgio de Pangu, dentro do Templo do Paraíso. Ele fica com você.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 80,
+          "simoleons": 1000,
+          "itens": [
+            "Machado de Pangu"
+          ]
+        },
+        "local": "Templo do Paraíso (Refúgio de Pangu)"
+      },
+      {
+        "nome": "Pedra Esmagada!",
+        "nomeEn": "Boulder Smash!",
+        "oficial": false,
+        "objetivo": "Quebrar a pedra das Termas Quentes com o machado, explorar a caverna e trazer a relíquia.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 200,
+          "simoleons": 2000
+        },
+        "local": "Caverna das Termas Quentes",
+        "dica": "Leve barraca e comida seca. O fogo da caverna desliga empurrando a estátua para as placas e pisando nos interruptores."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-primeiro-imperador",
+    "destino": "shang-simla",
+    "ordem": 12,
+    "nome": "Os Aposentos Secretos do Primeiro Imperador",
+    "nomeEn": "Assisting an Elder",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 3"
+    ],
+    "resumo": "A grande cadeia final da China: favores para um ancião levam ao Exército de Terracota, o túmulo do Primeiro Imperador, onde estão o Sinete da tumba e a Lança do Dragão.",
+    "etapas": [
+      {
+        "nome": "Ajudando um Ancião",
+        "nomeEn": "Assisting an Elder",
+        "oficial": false,
+        "objetivo": "Entregar 3 relíquias antigas.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Outro Favor para um Ancião",
+        "nomeEn": "Another Favor for an Elder",
+        "oficial": false,
+        "objetivo": "Convencer o Sim indicado.",
+        "recompensa": {
+          "visto": 15
+        },
+        "requisitos": [
+          "Relacionamento de pelo menos 20"
+        ]
+      },
+      {
+        "nome": "Sem Multa por Atraso?",
+        "nomeEn": "No Late Fees?",
+        "oficial": false,
+        "objetivo": "Devolver o que o ancião pediu.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25,
+          "simoleons": 800
+        }
+      },
+      {
+        "nome": "Descendentes da Guarda",
+        "nomeEn": "Descendants of the Guard",
+        "oficial": false,
+        "objetivo": "Entrar no túmulo do Primeiro Imperador.",
+        "recompensa": {
+          "visto": 15
+        },
+        "local": "Exército de Terracota"
+      },
+      {
+        "nome": "A Bênção do Monge",
+        "nomeEn": "A Monk's Approval is Key",
+        "oficial": false,
+        "objetivo": "Usar \"Pedir Bênção\" com o monge.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 800
+        }
+      },
+      {
+        "nome": "Os Aposentos Secretos do Primeiro Imperador",
+        "nomeEn": "The First Emperor's Secret Rooms",
+        "oficial": true,
+        "objetivo": "Abrir as Câmaras Internas e trazer o tesouro.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 500,
+          "simoleons": 2000
+        },
+        "local": "Exército de Terracota (Câmaras Internas)"
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "shang-simla-repetiveis",
+    "destino": "shang-simla",
+    "ordem": 13,
+    "nome": "Entregas repetíveis",
+    "nomeEn": "Repeatable deliveries",
+    "oficial": false,
+    "tipo": "repetivel",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Aparecem várias vezes no quadro"
+    ],
+    "resumo": "Entregas simples que voltam ao quadro. Bom jeito de completar os pontos de visto que faltam.",
+    "etapas": [
+      {
+        "nome": "O Peixe do Erudito",
+        "nomeEn": "The Fish of the Scholar",
+        "oficial": false,
+        "objetivo": "Entregar 2 a 5 carpas (Doitsu, Kawarimono, Ochiba ou Tancho).",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        },
+        "requisitos": [
+          "Habilidade de Pesca"
+        ]
+      },
+      {
+        "nome": "Uma Garrafa de Néctar de Qualidade",
+        "nomeEn": "A Quality Bottle of Nectar",
+        "oficial": false,
+        "objetivo": "Entregar uma garrafa de néctar.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        },
+        "requisitos": [
+          "Visto 1"
+        ]
+      },
+      {
+        "nome": "O Leitor Voraz",
+        "nomeEn": "The Worldly and Voracious Reader",
+        "oficial": false,
+        "objetivo": "Entregar um livro escrito pelo seu Sim.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        },
+        "requisitos": [
+          "Escrita 2 ou mais"
+        ]
+      },
+      {
+        "nome": "Procura-se Jade",
+        "nomeEn": "A Demand for Jade",
+        "oficial": false,
+        "objetivo": "Entregar 3 jades.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 10,
+          "simoleons": "variavel"
+        },
+        "requisitos": [
+          "Visto 1"
+        ]
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/China",
+        "url": "https://sims.fandom.com/wiki/Opportunity/China"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: China",
+        "url": "https://www.carls-sims-3-guide.com/worldadventures/china/"
+      }
+    ],
+    "verificacao": "fonte-unica"
+  },
+  {
+    "id": "champs-les-sims-pilhagem-celta",
+    "destino": "champs-les-sims",
+    "ordem": 1,
+    "nome": "Pilhagem Celta",
+    "nomeEn": "Celtic Foray",
+    "oficial": true,
+    "tipo": "principal",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum: quase sempre é a primeira aventura do quadro"
+    ],
+    "resumo": "A aventura de boas-vindas da França: o dono da loja dá comida seca e pede um objeto perdido nas ruínas celtas.",
+    "etapas": [
+      {
+        "nome": "Um Assunto Trivial",
+        "nomeEn": "A Trivial Affair",
+        "oficial": true,
+        "objetivo": "Falar com o comerciante de artigos gerais.",
+        "recompensa": {
+          "visto": 10,
+          "itens": [
+            "5 comidas secas"
+          ]
+        }
+      },
+      {
+        "nome": "Pilhagem Celta",
+        "nomeEn": "Celtic Foray",
+        "oficial": true,
+        "objetivo": "Entrar na Mamoa Esquecida, achar o objeto num buraco no chão (uma bola de beisebol) e devolver.",
+        "local": "Mamoa Esquecida (atrás da Produtora de Néctar)",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 80
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "champs-les-sims-museu",
+    "destino": "champs-les-sims",
+    "ordem": 2,
+    "nome": "O Mistério do Museu",
+    "nomeEn": "Museum Mystery",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum"
+    ],
+    "resumo": "Os guardas do museu estão fugindo. Investigue as galerias, ache a passagem secreta e dê descanso ao antigo curador.",
+    "etapas": [
+      {
+        "nome": "Problemas no Museu",
+        "nomeEn": "Trouble at the Museum",
+        "oficial": true,
+        "objetivo": "Usar \"Oferecer Ajuda\" com o Comerciante de Relíquias.",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "Em Patrulha",
+        "nomeEn": "On Patrol",
+        "oficial": true,
+        "objetivo": "Andar pela galeria egípcia (e pelo segundo andar) e relatar.",
+        "local": "La Gallerie d'Art",
+        "recompensa": {
+          "visto": 10,
+          "simoleons": 200
+        }
+      },
+      {
+        "nome": "Alguma Coisa na Exposição Chinesa?",
+        "nomeEn": "Something in the Chinese Exhibit?",
+        "oficial": true,
+        "objetivo": "Inspecionar o buraco na parede da exposição chinesa: aparece uma porta secreta.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 300
+        }
+      },
+      {
+        "nome": "Barulho Estranho",
+        "nomeEn": "Strange Sounds",
+        "oficial": true,
+        "objetivo": "Explorar a tumba embaixo do museu até a última sala.",
+        "local": "Catacumbas do museu",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "A Última Exposição do Curador",
+        "nomeEn": "The Curator's Final Exhibit",
+        "oficial": true,
+        "objetivo": "Levar os restos do curador à arca da família no Cemitério da Encosta Leste (a sala do meio, entre as cinco).",
+        "local": "Cemitério da Encosta Leste",
+        "recompensa": {
+          "visto": 20
+        }
+      },
+      {
+        "nome": "Sucesso com a Assombração",
+        "nomeEn": "Success with the Haunting",
+        "oficial": true,
+        "objetivo": "Usar \"Explicar Tudo\" com o Comerciante de Relíquias.",
+        "recompensa": {
+          "visto": 35,
+          "simoleons": 2000
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "champs-les-sims-jardim-secreto",
+    "destino": "champs-les-sims",
+    "ordem": 3,
+    "nome": "O Jardim Secreto",
+    "nomeEn": "Secret Garden",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 1"
+    ],
+    "resumo": "Gaston Dutiel achou uma área murada perto da Casa do Alecrim. Embaixo dela há um jardim secreto, e nele um fantasma apaixonado.",
+    "etapas": [
+      {
+        "nome": "Inspecionando a Propriedade",
+        "nomeEn": "Surveying the Property",
+        "oficial": true,
+        "objetivo": "Usar \"Oferecer Ajuda\" com Gaston Dutiel.",
+        "quem": "Gaston Dutiel",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "O Aposento Misterioso",
+        "nomeEn": "The Mystery Room",
+        "oficial": true,
+        "objetivo": "Descer pelo porão da Casa do Alecrim, abrir a porta do salão de jogos e explorar o jardim secreto.",
+        "local": "Casa do Alecrim (porão)",
+        "dica": "Também dá +25 de relacionamento com Gaston.",
+        "recompensa": {
+          "visto": 20,
+          "simoleons": 500
+        }
+      },
+      {
+        "nome": "Jardim Assombrado",
+        "nomeEn": "More Like \"Haunted Garden\"",
+        "oficial": false,
+        "objetivo": "Achar a lápide no jardim secreto e prestar homenagem para falar com a aparição."
+      },
+      {
+        "nome": "Amor em Flor",
+        "nomeEn": "Love in Bloom",
+        "oficial": false,
+        "objetivo": "Entregar 3 a 6 romãs (fruta do Egito).",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Mais Alguma Coisa?",
+        "nomeEn": "Anything Else?",
+        "oficial": false,
+        "objetivo": "Voltar à lápide e falar com a aparição."
+      },
+      {
+        "nome": "Descanso Final",
+        "nomeEn": "Final Resting Place",
+        "oficial": false,
+        "objetivo": "Colocar os restos na arca da câmara da amada do fantasma.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Enfim em Paz",
+        "nomeEn": "Laid to Rest",
+        "oficial": false,
+        "objetivo": "Usar \"Explicar Tudo\" com Gaston.",
+        "dica": "Também dá +25 de relacionamento. Depois disso o jardim fica aberto a visitas.",
+        "recompensa": {
+          "visto": 20,
+          "moedas": 200
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "A wiki em português só registra as duas primeiras etapas; os nomes das outras são traduções nossas."
+  },
+  {
+    "id": "champs-les-sims-maquina-de-nectar",
+    "destino": "champs-les-sims",
+    "ordem": 4,
+    "nome": "A Nova Máquina de Néctar",
+    "nomeEn": "The New Nectar Machine",
+    "oficial": true,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum"
+    ],
+    "resumo": "O Mercador de Néctar quer montar uma máquina nova. Depois da cadeia, os pedidos de material viram repetíveis.",
+    "etapas": [
+      {
+        "nome": "A Nova Máquina de Néctar",
+        "nomeEn": "The New Nectar Machine",
+        "oficial": true,
+        "objetivo": "Entregar 2 titânios sem fundir ao Mercador de Néctar.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Mais uma Peça",
+        "nomeEn": "One more Component",
+        "oficial": false,
+        "objetivo": "Usar \"Pedir Chip Nectowhiz\" com o Sim indicado.",
+        "requisitos": [
+          "Relacionamento de pelo menos 20"
+        ],
+        "dica": "Os pontos de visto vêm em duas partes de 15.",
+        "recompensa": {
+          "visto": 30,
+          "simoleons": 800
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "champs-les-sims-banquete",
+    "destino": "champs-les-sims",
+    "ordem": 5,
+    "nome": "O Banquete",
+    "nomeEn": "The Feast",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Pesca (a primeira etapa pede rãs)"
+    ],
+    "resumo": "Um anfitrião desorganizado precisa de ingredientes de última hora, de rãs a crocodilos do Egito e ameixas da China.",
+    "etapas": [
+      {
+        "nome": "Rãs! E Rápido",
+        "nomeEn": "Frogs! And Make it Snappy",
+        "oficial": true,
+        "objetivo": "Entregar 3 rãs de qualidade Normal ou melhor.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Ops! Esqueci da Carne",
+        "nomeEn": "Oops! Forgot the Meat",
+        "oficial": true,
+        "objetivo": "Comprar e entregar 2 bifes de qualidade Boa.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 400
+        }
+      },
+      {
+        "nome": "Vegetais... Já",
+        "nomeEn": "Veggies…Now",
+        "oficial": true,
+        "objetivo": "Entregar 6 alfaces de qualidade Boa.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Iguaria Selvagem",
+        "nomeEn": "A Vicious Delicacy",
+        "oficial": true,
+        "objetivo": "Viajar ao Egito e trazer 2 crocodilos de qualidade Normal ou melhor.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Iguaria Roxa",
+        "nomeEn": "A Purple Delicacy",
+        "oficial": false,
+        "objetivo": "Viajar à China e trazer 3 ameixas de qualidade Boa ou melhor.",
+        "recompensa": {
+          "visto": 20
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "A wiki em português não registra a última etapa; o nome é tradução nossa."
+  },
+  {
+    "id": "champs-les-sims-nectar-melhor",
+    "destino": "champs-les-sims",
+    "ordem": 6,
+    "nome": "Em Busca do Sabor",
+    "nomeEn": "An Endeavor for Flavor",
+    "oficial": true,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum"
+    ],
+    "resumo": "Tutorial da Fabricação de Néctar: juntar uvas, pisar, usar a máquina e caprichar na qualidade.",
+    "etapas": [
+      {
+        "nome": "Em Busca do Sabor",
+        "nomeEn": "An Endeavor for Flavor",
+        "oficial": true,
+        "objetivo": "Entregar 10 uvas Cherimola Blan (crescem pela vila ou se compram).",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Fazendo Néctar",
+        "nomeEn": "Creating Nectar",
+        "oficial": false,
+        "objetivo": "Colocar as uvas na máquina de néctar, pisar, fazer o néctar e falar com o Sim.",
+        "dica": "O Sim precisa receber 3 garrafas feitas por você.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Um Pouco de Experimentação",
+        "nomeEn": "A Little Experimentation",
+        "oficial": false,
+        "objetivo": "Usar as frutas recebidas para fazer néctar Bom ou melhor.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Ainda Melhor!",
+        "nomeEn": "Even Better!",
+        "oficial": false,
+        "objetivo": "Fazer e entregar um néctar Muito Bom ou melhor.",
+        "recompensa": {
+          "visto": 35,
+          "simoleons": "variavel",
+          "itens": [
+            "3 garrafas de néctar"
+          ]
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "A wiki em português só registra a primeira etapa; os nomes das outras são traduções nossas."
+  },
+  {
+    "id": "champs-les-sims-mundo-pequeno",
+    "destino": "champs-les-sims",
+    "ordem": 7,
+    "nome": "Um Mundo Pequeno",
+    "nomeEn": "Small World",
+    "oficial": false,
+    "tipo": "cadeia",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 2"
+    ],
+    "resumo": "Um Sim viajante quer hospedagem de graça no Egito e na China. Rende amizades e uma das maiores recompensas em visto da França.",
+    "etapas": [
+      {
+        "nome": "Para o Egito (Sem Gastar)!",
+        "nomeEn": "To Egypt (On the Cheap)!",
+        "oficial": false,
+        "objetivo": "No Egito, usar \"Perguntar se Amigo Pode Ficar\" com um morador.",
+        "requisitos": [
+          "Relacionamento de pelo menos 40"
+        ],
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Para a China (Sem Gastar)!",
+        "nomeEn": "To China (On the Cheap)!",
+        "oficial": false,
+        "objetivo": "Fazer o mesmo com um morador de Shang Simla.",
+        "requisitos": [
+          "Relacionamento de pelo menos 40"
+        ],
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Para a França",
+        "nomeEn": "To France",
+        "oficial": false,
+        "objetivo": "Voltar à França e contar o sucesso.",
+        "dica": "Também dá +100 de relacionamento.",
+        "recompensa": {
+          "visto": 50,
+          "simoleons": 3000
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      }
+    ],
+    "verificacao": "fonte-unica",
+    "notas": "Não aparece na wiki em português; os nomes são traduções nossas."
+  },
+  {
+    "id": "champs-les-sims-historia-do-nectar",
+    "destino": "champs-les-sims",
+    "ordem": 8,
+    "nome": "A História do Néctar, parte 1: a origem",
+    "nomeEn": "Nectar History",
+    "oficial": true,
+    "tipo": "principal",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Nenhum"
+    ],
+    "resumo": "Um historiador quer provar que Jean Necteaux inventou o néctar. As notas do Almirante Quero-Tudo-Que-É-Seu estão na biblioteca do château, num código militar.",
+    "etapas": [
+      {
+        "nome": "A Busca Começa",
+        "nomeEn": "The Search Begins",
+        "oficial": true,
+        "objetivo": "Usar \"Entrevistar\" com o Sim indicado e voltar ao comerciante especial.",
+        "requisitos": [
+          "Relacionamento positivo com o Sim entrevistado"
+        ],
+        "recompensa": {
+          "visto": 10,
+          "moedas": 10
+        }
+      },
+      {
+        "nome": "A Biblioteca Perdida de Quero-Tudo-Que-É-Seu",
+        "nomeEn": "The Lost Library of Landgraab",
+        "oficial": true,
+        "objetivo": "Entrar na biblioteca do Château Quero-Tudo-Que-É-Seu e pegar os Papéis sobre Néctar.",
+        "local": "Château Quero-Tudo-Que-É-Seu (biblioteca)",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Quebrando Códigos",
+        "nomeEn": "Code Breaker",
+        "oficial": true,
+        "objetivo": "Levar os papéis ao Comerciante de Relíquias para decifrar.",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "Código Quebrado",
+        "nomeEn": "Code Broken",
+        "oficial": true,
+        "objetivo": "Levar os papéis decifrados ao comerciante especial.",
+        "dica": "Também dá +25 de relacionamento.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 200
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "champs-les-sims-quero-tudo",
+    "destino": "champs-les-sims",
+    "ordem": 9,
+    "nome": "A História do Néctar, parte 2: o almirante",
+    "nomeEn": "Landgraab",
+    "oficial": true,
+    "tipo": "principal",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Ter terminado a parte 1"
+    ],
+    "resumo": "O desaparecimento de Anastasia Necteaux: o diário do caseiro, a chave guardada pela filha dele e os documentos no terceiro andar do château.",
+    "etapas": [
+      {
+        "nome": "Quero-Tudo-Que-É-Seu... E-Quero-Você-Também?",
+        "nomeEn": "Landgraab I…Kidnapper?",
+        "oficial": true,
+        "objetivo": "Usar \"Oferecer Ajuda\" com o comerciante especial.",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "O Diário do Caseiro",
+        "nomeEn": "The Groundskeeper's Journal",
+        "oficial": true,
+        "objetivo": "Pegar o diário no casebre do caseiro, nos fundos do château.",
+        "local": "Casebre do caseiro (Château Quero-Tudo-Que-É-Seu)",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Por Favor, a Chave",
+        "nomeEn": "The Key, Please",
+        "oficial": true,
+        "objetivo": "Usar \"Pedir Chave\" com a filha do caseiro.",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "Um Anel Novo (ouro)",
+        "nomeEn": "A New Ring (A)",
+        "oficial": true,
+        "objetivo": "Entregar 2 ouros.",
+        "dica": "O ouro é um metal do Egito.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Um Anel Novo (ametista)",
+        "nomeEn": "A New Ring (B)",
+        "oficial": true,
+        "objetivo": "Entregar 1 ametista sem lapidar.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Aqui Está a Chave",
+        "nomeEn": "Here's the Key",
+        "oficial": true,
+        "objetivo": "Entregar a chave ao comerciante especial.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Caça no Château",
+        "nomeEn": "Chateau Crawl",
+        "oficial": true,
+        "objetivo": "Achar os documentos no escritório do terceiro andar do château e entregá-los.",
+        "local": "Château Quero-Tudo-Que-É-Seu (3º andar)",
+        "dica": "Também dá +25 de relacionamento.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 200
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado"
+  },
+  {
+    "id": "champs-les-sims-necteaux",
+    "destino": "champs-les-sims",
+    "ordem": 10,
+    "nome": "A História do Néctar, parte 3: as joias de Necteaux",
+    "nomeEn": "Nectaux",
+    "oficial": false,
+    "tipo": "principal",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Visto 3",
+      "Ter terminado a parte 2",
+      "Viagem ao Egito no meio da cadeia"
+    ],
+    "resumo": "A cadeia final da França, e a maior da expansão: Rubi, Safira e Esmeralda abrem a tumba de Jean Necteaux, onde está a receita original do néctar.",
+    "etapas": [
+      {
+        "nome": "Precisa-se de Ajuda em Pesquisa sobre Néctar",
+        "nomeEn": "Nectar Research Assistance Needed",
+        "oficial": true,
+        "objetivo": "Usar \"Oferecer Ajuda\" com o Mercador de Néctar.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Nas Profundezas da Adega",
+        "nomeEn": "In the Back of the Cellar",
+        "oficial": true,
+        "objetivo": "Achar na adega da Produtora de Néctar uma garrafa com mais de 5.000 anos, guardada numa arca.",
+        "local": "Adega da Produtora de Néctar",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Uma Adega Cheia de Pistas",
+        "nomeEn": "A Cellar Full of Clues",
+        "oficial": true,
+        "objetivo": "Inspecionar a sala escondida que se abriu e os três buracos da parede.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Conversa Rápida",
+        "nomeEn": "A Quick Follow-Up",
+        "oficial": true,
+        "objetivo": "Usar \"Discutir sobre Enigma\" com o Sim indicado."
+      },
+      {
+        "nome": "Ao Egito!",
+        "nomeEn": "To Egypt!",
+        "oficial": true,
+        "objetivo": "Pegar 5 Besouros Cerambyx na França e viajar ao Egito para encontrar o amigo indicado.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Entomologia",
+        "nomeEn": "Entymology",
+        "oficial": true,
+        "objetivo": "Entregar os 5 besouros no Egito.",
+        "local": "Al Simhara",
+        "recompensa": {
+          "visto": 20
+        }
+      },
+      {
+        "nome": "O Mercado Negro",
+        "nomeEn": "The Black Market",
+        "oficial": true,
+        "objetivo": "Usar \"Pedir Ajuda\" com o Comerciante de Relíquias de Al Simhara.",
+        "local": "Al Simhara",
+        "recompensa": {
+          "visto": 10
+        }
+      },
+      {
+        "nome": "Malandragem de Comerciante",
+        "nomeEn": "The Sleazy Merchant",
+        "oficial": true,
+        "objetivo": "Entregar 2 relíquias de pelo menos §200.",
+        "local": "Al Simhara",
+        "divergencia": "A wiki em inglês fala em 2 a 4 relíquias; a em português, em 2.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "Folga Demais",
+        "nomeEn": "A Little Too Sleazy",
+        "oficial": true,
+        "objetivo": "Entregar (ou comprar dele mesmo) 1 relíquia de pelo menos §500. Em troca, o Rubi de Sakhara.",
+        "local": "Al Simhara",
+        "recompensa": {
+          "visto": 15,
+          "itens": [
+            "Rubi de Sakhara"
+          ]
+        }
+      },
+      {
+        "nome": "À França!",
+        "nomeEn": "To France!",
+        "oficial": true,
+        "objetivo": "Voltar à França e usar \"Relatar Sucesso\".",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 25,
+          "itens": [
+            "Garrafa de néctar antigo"
+          ]
+        }
+      },
+      {
+        "nome": "Teste do Rubi",
+        "nomeEn": "Ruby-Colored Test Drive",
+        "oficial": true,
+        "objetivo": "Inspecionar de novo os três buracos da adega: o rubi se encaixa."
+      },
+      {
+        "nome": "O Caminho para a Tumba de Isael",
+        "nomeEn": "The Way to Isael's Tomb",
+        "oficial": true,
+        "objetivo": "Explorar a sala e pegar a pedra de chave do pedestal."
+      },
+      {
+        "nome": "Se a Chave Servir...",
+        "nomeEn": "If the Key Fits…",
+        "oficial": true,
+        "objetivo": "Achar a porta secreta perto dos buracos e abrir a Tumba de Isael."
+      },
+      {
+        "nome": "Enfim, a Safira",
+        "nomeEn": "At last, the Sapphire",
+        "oficial": true,
+        "objetivo": "Explorar a Tumba de Isael, achar a Safira da Lua Crescente e entregá-la.",
+        "local": "Tumba de Isael",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 25,
+          "itens": [
+            "Garrafa de néctar antigo"
+          ]
+        }
+      },
+      {
+        "nome": "Sim, Mas Funciona?",
+        "nomeEn": "Yes, But Does it Work?",
+        "oficial": true,
+        "objetivo": "Encaixar a safira num dos buracos que sobraram."
+      },
+      {
+        "nome": "Você Viu Este Colar?",
+        "nomeEn": "Have You Seen this Necklace?",
+        "oficial": true,
+        "objetivo": "Perguntar sobre a esmeralda a Sims da Produtora de Néctar até achar quem saiba.",
+        "requisitos": [
+          "Relacionamento de pelo menos 10"
+        ],
+        "recompensa": {
+          "visto": 35
+        }
+      },
+      {
+        "nome": "Humm, Néctar",
+        "nomeEn": "Mmm, Nectar",
+        "oficial": true,
+        "objetivo": "Entregar um Néctar Excelente ao dono do colar para ganhar a Esmeralda dos Corações Invejosos.",
+        "recompensa": {
+          "visto": 15
+        }
+      },
+      {
+        "nome": "O Doce Sucesso",
+        "nomeEn": "Success is Sweet",
+        "oficial": true,
+        "objetivo": "Entregar a esmeralda ao Mercador de Néctar.",
+        "recompensa": {
+          "visto": 35,
+          "moedas": 25,
+          "itens": [
+            "Garrafa de néctar antigo"
+          ]
+        }
+      },
+      {
+        "nome": "Abrindo a Tumba de Necteaux",
+        "nomeEn": "Opening the Tomb of Necteaux",
+        "oficial": true,
+        "objetivo": "Encaixar a esmeralda no último buraco, explorar a Tumba de Necteaux e trazer a Receita Ancestral de Néctar.",
+        "local": "Tumba de Jean Necteaux",
+        "dica": "Também dá +100 de relacionamento.",
+        "recompensa": {
+          "visto": 50,
+          "moedas": 500,
+          "itens": [
+            "Néctar incrível (a garrafa original de Necteaux)"
+          ]
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      },
+      {
+        "titulo": "GamesRadar: Champs Les Sims guide (pág. 4)",
+        "url": "https://gamesradar.com/sims-3-world-adventures-guide-champs-les-sims/4"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Moedas: a wiki em inglês fala em 25 moedas nas etapas com joia e 500 no fim; a wiki em português fala em 45, 60 ou 130 moedas em quase todas as etapas. Mostramos os valores da wiki em inglês.",
+    "notas": "O nome da cadeia é nosso; os das etapas são os oficiais. As etapas no Egito também aparecem na página de Al Simhara."
+  },
+  {
+    "id": "champs-les-sims-repetiveis",
+    "destino": "champs-les-sims",
+    "ordem": 11,
+    "nome": "Aventuras repetíveis",
+    "nomeEn": "Generic opportunities",
+    "oficial": false,
+    "tipo": "repetivel",
+    "expansao": [
+      "VM"
+    ],
+    "requisitos": [
+      "Aparecem várias vezes no quadro"
+    ],
+    "resumo": "Entregas e favores que voltam ao quadro. Ótimas para completar o visto, principalmente com Néctar e Fotografia.",
+    "etapas": [
+      {
+        "nome": "Uma Foto Nova na França",
+        "nomeEn": "A New Photo in France",
+        "oficial": true,
+        "objetivo": "Tirar uma foto de algo na França e entregar.",
+        "requisitos": [
+          "Fotografia"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Foto Floral",
+        "nomeEn": "Floral Photo",
+        "oficial": false,
+        "objetivo": "Fotografar flores (natureza-morta) e entregar.",
+        "requisitos": [
+          "Fotografia"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Retrato!",
+        "nomeEn": "Headshot!",
+        "oficial": false,
+        "objetivo": "Fotografar o próprio Sim que pediu e entregar.",
+        "requisitos": [
+          "Fotografia"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Vontade de Néctar Antigo",
+        "nomeEn": "Hankering for Old Nectar",
+        "oficial": false,
+        "objetivo": "Entregar um néctar Ótimo ou melhor.",
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      },
+      {
+        "nome": "Néctar por qualidade",
+        "nomeEn": "Seeking a New Flavor / Prove me Wrong / Flavortastic / Nectar Me Crazy",
+        "oficial": false,
+        "objetivo": "Entregar néctar Bom (Néctar 1+), Muito Bom (3+), Ótimo (5+) ou Excelente (7+).",
+        "requisitos": [
+          "Fabricação de Néctar"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Precisa-se de Néctar / Precisa-se de Comida",
+        "nomeEn": "In Need of Nectar / In Need of Grub",
+        "oficial": true,
+        "objetivo": "Entregar um néctar Muito Bom e depois um prato Bom que combine com ele.",
+        "dica": "A segunda parte tem 50% de chance de dar certo; mesmo errando, você ganha os pontos de visto.",
+        "recompensa": {
+          "visto": 20,
+          "itens": [
+            "Garrafa de néctar"
+          ]
+        }
+      },
+      {
+        "nome": "Propaganda Boca a Boca",
+        "nomeEn": "Verbal Advertisement",
+        "oficial": true,
+        "objetivo": "Convencer 3 Sims a visitar a loja do Comerciante de Relíquias.",
+        "requisitos": [
+          "Relacionamento de pelo menos 10 com cada Sim"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 300
+        }
+      },
+      {
+        "nome": "Preciso de um Encontro",
+        "nomeEn": "I Need a Date",
+        "oficial": true,
+        "objetivo": "Convidar o Sim indicado para um encontro com quem pediu.",
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 500
+        }
+      },
+      {
+        "nome": "Néctar pelo Mundo",
+        "nomeEn": "Global Nectar Making",
+        "oficial": false,
+        "objetivo": "Entregar 3 a 5 romãs.",
+        "requisitos": [
+          "Visto 2"
+        ],
+        "recompensa": {
+          "visto": 20,
+          "simoleons": "variavel"
+        }
+      },
+      {
+        "nome": "Corrida Divertida",
+        "nomeEn": "Fun Run",
+        "oficial": false,
+        "objetivo": "Correr pela vila.",
+        "requisitos": [
+          "Atletismo"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": 500
+        }
+      },
+      {
+        "nome": "Culinária de Café",
+        "nomeEn": "Café Quality Cooking",
+        "oficial": false,
+        "objetivo": "Entregar 3 a 6 pratos individuais Ótimos ou melhores.",
+        "requisitos": [
+          "Culinária 4"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "simoleons": "variavel",
+          "itens": [
+            "3 sementes incomuns de qualidade Excelente"
+          ]
+        }
+      },
+      {
+        "nome": "Rãs de Estimação",
+        "nomeEn": "Frogs as Pets",
+        "oficial": false,
+        "objetivo": "Pescar e entregar uma rã.",
+        "requisitos": [
+          "Pesca"
+        ],
+        "recompensa": {
+          "visto": 15,
+          "moedas": 25
+        }
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Opportunity/France",
+        "url": "https://sims.fandom.com/wiki/Opportunity/France"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Aventura/Champs Les Sims",
+        "url": "https://sims.fandom.com/pt-br/wiki/Aventura/Champs_Les_Sims"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "A wiki em português divergiu no valor de \"Preciso de um Encontro\" (45 moedas, além de §500)."
+  }
+]
