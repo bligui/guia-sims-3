@@ -1,119 +1,3311 @@
 [
   {
-    "id": "gunther-goth",
-    "nome": "Gunther Goth",
+    "id": "nick-alto",
+    "nome": "Nick Alto",
+    "nomeEn": "Nick Alto",
     "oficial": true,
-    "expansao": ["base"],
-    "familia": "familia-goth",
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-alto",
     "cidade": "Sunset Valley",
     "jogavel": true,
     "faixaEtaria": "adulto",
     "genero": "m",
     "estadoDeVida": "Humano",
-    "biografia": "Patriarca da família mais antiga e rica de Sunset Valley. É o CEO da Carreira Comercial e cuida do dinheiro da família com mão de ferro. O casamento com Cornelia anda frio.",
-    "tracos": ["Bravio", "Carismático", "Mão Fechada", "Rabugento", "Viciado em Trabalho"],
-    "desejoDuradouro": "Sim Renascentista",
-    "signo": null,
-    "favoritos": { "comida": "Espaguete", "musica": "Personalizada", "cor": "Preto" },
-    "carreira": "Comercial: CEO (nível 8)",
-    "habilidades": ["Carisma", "Pintura", "Escrita"],
-    "pais": ["Victor Goth", "Gretle Goth"],
-    "conjuge": "cornelia-goth",
-    "irmaos": ["Frida Goth"],
-    "curiosidades": [
-      "Começa o jogo a 5 dias de virar idoso.",
-      "Nunca conheceu a cunhada, Agnes Crumplebottom.",
-      "É bom amigo do próprio filho, Mortimer, e amigo de Vita Alto e Boyd Wainwright.",
-      "Tem cabelo castanho e olhos verde-escuros, quase pretos."
+    "biografia": "Vice-presidente de empresa e chefe de uma família de dinheiro novo. Trabalha demais, gosta da família e sonha em comandar o crime da cidade.",
+    "tracos": [
+      "Viciado em Trabalho",
+      "Familiar",
+      "Hidrófobo",
+      "Ambicioso",
+      "Mal-Intencionado"
     ],
-    "fontes": [{ "titulo": "The Sims Wiki: Gunther Goth", "url": "https://sims.fandom.com/wiki/Gunther_Goth" }],
-    "verificacao": "fonte-unica",
-    "notas": "Signo não confirmado: a ficha do The Sims 3 não traz signo para ele."
+    "desejoDuradouro": "O Imperador do Mal",
+    "signo": null,
+    "favoritos": {
+      "comida": "Ratatouille",
+      "musica": "Clássica",
+      "cor": "Vermelho"
+    },
+    "carreira": "Comercial: Vice-Presidente (nível 7)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "vita-alto",
+    "irmaos": [
+      "Bert Alto"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Nick Alto",
+        "url": "https://sims.fandom.com/wiki/Nick_Alto"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Nick Alto",
+        "url": "https://sims.fandom.com/pt-br/wiki/Nick_Alto"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
   },
   {
-    "id": "cornelia-goth",
-    "nome": "Cornelia Goth",
+    "id": "vita-alto",
+    "nome": "Vita Alto",
+    "nomeEn": "Vita Alto",
     "oficial": true,
-    "expansao": ["base"],
-    "familia": "familia-goth",
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-alto",
     "cidade": "Sunset Valley",
     "jogavel": true,
     "faixaEtaria": "adulto",
     "genero": "f",
     "estadoDeVida": "Humana",
-    "biografia": "Nascida Crumplebottom, casou com Gunther e virou a perfeccionista dona da mansão. Sonha com o jardim perfeito e não tem paciência para flertes.",
-    "tracos": ["Carismático", "Rabugento", "Ordeiro", "Perfeccionista", "Não Galanteador"],
-    "desejoDuradouro": "O Jardim Perfeito",
-    "signo": null,
-    "favoritos": { "comida": "Salmão Grelhado", "musica": "Personalizada", "cor": "Violeta" },
-    "carreira": "Desempregada",
-    "habilidades": [],
-    "pais": ["Simon Crumplebottom", "Prudence Crumplebottom"],
-    "conjuge": "gunther-goth",
-    "irmaos": ["Agnes Crumplebottom"],
-    "curiosidades": [
-      "Tem exatamente os mesmos favoritos de Victor Goth, o sogro já falecido.",
-      "Aparece no vídeo de abertura do jogo.",
-      "Tem cabelo roxo e olhos azuis."
+    "biografia": "Política em ascensão, charmosa e sem escrúpulos. Usa o carisma para subir na carreira e quer chegar ao topo do poder.",
+    "tracos": [
+      "Maligno",
+      "Carismático",
+      "Esnobe",
+      "Bajulador",
+      "Ambicioso"
     ],
-    "fontes": [{ "titulo": "The Sims Wiki: Cornelia Goth", "url": "https://sims.fandom.com/wiki/Cornelia_Goth" }],
-    "verificacao": "fonte-unica",
-    "notas": "Signo não confirmado."
+    "desejoDuradouro": "Líder do Mundo Livre",
+    "signo": null,
+    "favoritos": {
+      "comida": "Salmão Grelhado",
+      "musica": "Personalizada",
+      "cor": "Vermelho"
+    },
+    "carreira": "Política: Representante Local (nível 6)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "nick-alto",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Vita Alto",
+        "url": "https://sims.fandom.com/wiki/Vita_Alto"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Vita Alto",
+        "url": "https://sims.fandom.com/pt-br/wiki/Vita_Alto"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
   },
   {
-    "id": "mortimer-goth",
-    "nome": "Mortimer Goth",
+    "id": "holly-alto",
+    "nome": "Holly Alto",
+    "nomeEn": "Holly Alto",
     "oficial": true,
-    "expansao": ["base"],
-    "familia": "familia-goth",
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-alto",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "A filha boazinha de pais nada bonzinhos. Vegetariana, artística e fácil de agradar, é o oposto do resto da casa.",
+    "tracos": [
+      "Bondoso",
+      "Vegetariano",
+      "Artístico",
+      "Facilmente Impressionável"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Bolo de Frutas",
+      "musica": "Pop",
+      "cor": "Verde Irlandês"
+    },
+    "carreira": "Ensino médio (nota B)",
+    "habilidades": [],
+    "pais": [
+      "nick-alto",
+      "vita-alto"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Holly Alto",
+        "url": "https://sims.fandom.com/wiki/Holly_Alto"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Holly Alto",
+        "url": "https://sims.fandom.com/pt-br/wiki/Holly_Alto"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "iqbal-alvi",
+    "nome": "Iqbal Alvi",
+    "nomeEn": "Iqbal Alvi",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-alvi",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Pai divorciado que cria dois filhos com pouquíssimo dinheiro. Distraído e preocupado, relaxa pescando ou no sofá.",
+    "tracos": [
+      "Avoado",
+      "Sem Senso de Humor",
+      "Neurótico",
+      "Náufrago do Sofá",
+      "Pescador"
+    ],
+    "desejoDuradouro": "Perfeito Aquário Particular",
+    "signo": null,
+    "favoritos": {
+      "comida": "Biscoitos",
+      "musica": "Latina",
+      "cor": "Azul"
+    },
+    "carreira": "Comercial: Processador de Relatórios (nível 3)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Iqbal Alvi",
+        "url": "https://sims.fandom.com/wiki/Iqbal_Alvi"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Iqbal Alvi",
+        "url": "https://sims.fandom.com/pt-br/wiki/Iqbal_Alvi"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "vj-alvi",
+    "nome": "VJ Alvi",
+    "nomeEn": "VJ Alvi",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-alvi",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "O adolescente rebelde da casa. Vive dando trabalho ao pai e tem traços que só pioram a situação.",
+    "tracos": [
+      "Esnobe",
+      "Infantil",
+      "Inconveniente",
+      "Maligno"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Sushi",
+      "musica": "Indie",
+      "cor": "Vermelho"
+    },
+    "carreira": "Ensino médio (nota C)",
+    "habilidades": [],
+    "pais": [
+      "iqbal-alvi"
+    ],
+    "irmaos": [
+      "miraj-alvi"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: VJ Alvi",
+        "url": "https://sims.fandom.com/wiki/VJ_Alvi"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): VJ Alvi",
+        "url": "https://sims.fandom.com/pt-br/wiki/VJ_Alvi"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "miraj-alvi",
+    "nome": "Miraj Alvi",
+    "nomeEn": "Miraj Alvi",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-alvi",
     "cidade": "Sunset Valley",
     "jogavel": true,
     "faixaEtaria": "crianca",
     "genero": "m",
     "estadoDeVida": "Humano",
-    "biografia": "Filho único de Gunther e Cornelia. Artístico e ambicioso, já herdou o mau humor da família. Seu melhor amigo é a vizinha Bella Bachelor.",
-    "tracos": ["Artístico", "Rabugento", "Ambicioso"],
+    "biografia": "O caçula arrumado e carinhoso, que só quer ver o pai e o irmão em paz.",
+    "tracos": [
+      "Bondoso",
+      "Ordeiro",
+      "Familiar"
+    ],
     "desejoDuradouro": null,
     "signo": null,
-    "favoritos": { "comida": "Rabanada", "musica": "Clássica", "cor": "Preto" },
+    "favoritos": {
+      "comida": "Panquecas",
+      "musica": "Infantil",
+      "cor": "Espuma"
+    },
+    "carreira": "Escola primária (nota C)",
+    "habilidades": [],
+    "pais": [
+      "iqbal-alvi"
+    ],
+    "irmaos": [
+      "vj-alvi"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Miraj Alvi",
+        "url": "https://sims.fandom.com/wiki/Miraj_Alvi"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Miraj Alvi",
+        "url": "https://sims.fandom.com/pt-br/wiki/Miraj_Alvi"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "beau-andrews",
+    "nome": "Beau Andrade",
+    "nomeEn": "Beau Andrews",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-andrews",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Desempregado, bagunceiro e fã de televisão. Sonhava ser atleta e hoje passa o dia no sofá, mas é louco pela esposa.",
+    "tracos": [
+      "Náufrago do Sofá",
+      "Não Suporta Arte",
+      "Inconveniente",
+      "Bom Senso de Humor",
+      "Relaxado"
+    ],
+    "desejoDuradouro": "Golpista do Baú",
+    "signo": null,
+    "favoritos": {
+      "comida": "Biscoitos",
+      "musica": "Pop",
+      "cor": "Amarelo"
+    },
+    "carreira": "Desempregado",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "victoria-andrews",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Beau Andrews",
+        "url": "https://sims.fandom.com/wiki/Beau_Andrews"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Beau Andrade",
+        "url": "https://sims.fandom.com/pt-br/wiki/Beau_Andrade"
+      }
+    ],
+    "verificacao": "divergente",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo.",
+    "divergencia": "Música favorita: Pop na wiki em inglês, Personalizada na wiki em português. Mostramos Pop até conferir no jogo."
+  },
+  {
+    "id": "victoria-andrews",
+    "nome": "Victoria Andrade",
+    "nomeEn": "Victoria Andrews",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-andrews",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Leitora apaixonada, artística e romântica. Escreve como freelancer e quer chegar a âncora do jornal.",
+    "tracos": [
+      "Bondoso",
+      "Romântico Incorrigível",
+      "Artístico",
+      "Ambicioso",
+      "Devorador de Livros"
+    ],
+    "desejoDuradouro": "Âncora do Jornal da Noite",
+    "signo": null,
+    "favoritos": {
+      "comida": "Salada de Outono",
+      "musica": "Clássica",
+      "cor": "Violeta"
+    },
+    "carreira": "Jornalismo: Redator Freelance (nível 3)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "beau-andrews",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Victoria Andrews",
+        "url": "https://sims.fandom.com/wiki/Victoria_Andrews"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Victoria Andrade",
+        "url": "https://sims.fandom.com/pt-br/wiki/Victoria_Andrade"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "jack-bunch",
+    "nome": "Jack Bunch",
+    "nomeEn": "Jack Bunch",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bunch",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Militar bem-humorado, pai de quatro. Gosta de jardinagem e da vida ao ar livre, mas sonha mesmo com o esporte.",
+    "tracos": [
+      "Bajulador",
+      "Perfeccionista",
+      "Ama o Ar Livre",
+      "Dom da Jardinagem",
+      "Bom Senso de Humor"
+    ],
+    "desejoDuradouro": "Tornar-se Estrela do Esporte",
+    "signo": null,
+    "favoritos": {
+      "comida": "Hambúrguer",
+      "musica": "Pop",
+      "cor": "Verde-Água"
+    },
+    "carreira": "Militar: Líder de Esquadrão (nível 8)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "judy-bunch",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Jack Bunch",
+        "url": "https://sims.fandom.com/wiki/Jack_Bunch"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Jack Bunch",
+        "url": "https://sims.fandom.com/pt-br/wiki/Jack_Bunch"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "judy-bunch",
+    "nome": "Judy Bunch",
+    "nomeEn": "Judy Bunch",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bunch",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Cientista e mãe de quatro, tentando manter a casa em ordem. Emotiva e de sono leve, numa casa que nunca fica quieta.",
+    "tracos": [
+      "Ordeiro",
+      "Sono Leve",
+      "Perfeccionista",
+      "Superemotivo",
+      "Familiar"
+    ],
+    "desejoDuradouro": "Cercado pela Família",
+    "signo": null,
+    "favoritos": {
+      "comida": "Waffles",
+      "musica": "Personalizada",
+      "cor": "Vermelho-Gaultéria"
+    },
+    "carreira": "Científica: Remanejadora de Aquassistemas (nível 6)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "jack-bunch",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Judy Bunch",
+        "url": "https://sims.fandom.com/wiki/Judy_Bunch"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Judy Bunch",
+        "url": "https://sims.fandom.com/pt-br/wiki/Judy_Bunch"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "ethan-bunch",
+    "nome": "Ethan Bunch",
+    "nomeEn": "Ethan Bunch",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bunch",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "O filho mais velho: estudioso, simpático e de bom coração.",
+    "tracos": [
+      "Devorador de Livros",
+      "Gênio",
+      "Carismático",
+      "Bondoso"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Espaguete",
+      "musica": "Pop",
+      "cor": "Azul"
+    },
+    "carreira": "Ensino médio (nota B)",
+    "habilidades": [],
+    "pais": [
+      "jack-bunch",
+      "judy-bunch"
+    ],
+    "irmaos": [
+      "lisa-bunch",
+      "arlo-bunch",
+      "darlene-bunch"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Ethan Bunch",
+        "url": "https://sims.fandom.com/wiki/Ethan_Bunch"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Ethan Bunch",
+        "url": "https://sims.fandom.com/pt-br/wiki/Ethan_Bunch"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "lisa-bunch",
+    "nome": "Lisa Bunch",
+    "nomeEn": "Lisa Bunch",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bunch",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Adolescente esnobe que pega o que não é dela e fala o que não deve.",
+    "tracos": [
+      "Cleptomaníaco",
+      "Inconveniente",
+      "Esnobe"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Manteiga de Amendoim com Geleia",
+      "musica": "Eletrônica",
+      "cor": "Roxo"
+    },
+    "carreira": "Ensino médio (nota C)",
+    "habilidades": [],
+    "pais": [
+      "jack-bunch",
+      "judy-bunch"
+    ],
+    "irmaos": [
+      "ethan-bunch",
+      "arlo-bunch",
+      "darlene-bunch"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Lisa Bunch",
+        "url": "https://sims.fandom.com/wiki/Lisa_Bunch"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Lisa Bunch",
+        "url": "https://sims.fandom.com/pt-br/wiki/Lisa_Bunch"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "arlo-bunch",
+    "nome": "Arlo Bunch",
+    "nomeEn": "Arlo Bunch",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bunch",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "crianca",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Menino agitado que prefere correr lá fora a ficar em casa.",
+    "tracos": [
+      "Empolgado",
+      "Esportivo",
+      "Ama o Ar Livre"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Biscoitos",
+      "musica": "Infantil",
+      "cor": "Branco"
+    },
+    "carreira": "Escola primária (nota C)",
+    "habilidades": [],
+    "pais": [
+      "jack-bunch",
+      "judy-bunch"
+    ],
+    "irmaos": [
+      "ethan-bunch",
+      "lisa-bunch",
+      "darlene-bunch"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Arlo Bunch",
+        "url": "https://sims.fandom.com/wiki/Arlo_Bunch"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Arlo Bunch",
+        "url": "https://sims.fandom.com/pt-br/wiki/Arlo_Bunch"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "darlene-bunch",
+    "nome": "Darlene Bunch",
+    "nomeEn": "Darlene Bunch",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bunch",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "crianca",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "A caçula destemida, que encara qualquer desafio, mesmo sem sorte nenhuma.",
+    "tracos": [
+      "Bravio",
+      "Audacioso",
+      "Azarado"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Manteiga de Amendoim com Geleia",
+      "musica": "Infantil",
+      "cor": "Roxo"
+    },
     "carreira": "Escola primária (nota B)",
     "habilidades": [],
-    "pais": ["gunther-goth", "cornelia-goth"],
+    "pais": [
+      "jack-bunch",
+      "judy-bunch"
+    ],
+    "irmaos": [
+      "ethan-bunch",
+      "lisa-bunch",
+      "arlo-bunch"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Darlene Bunch",
+        "url": "https://sims.fandom.com/wiki/Darlene_Bunch"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Darlene Bunch",
+        "url": "https://sims.fandom.com/pt-br/wiki/Darlene_Bunch"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "buster-clavell",
+    "nome": "Buster Clavell",
+    "nomeEn": "Buster Clavell",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-clavell",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "idoso",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Aposentado rabugento e mão fechada, cansado de sustentar o filho adulto.",
+    "tracos": [
+      "Solitário",
+      "Familiar",
+      "Mão Fechada",
+      "Dorminhoco",
+      "Rabugento"
+    ],
+    "desejoDuradouro": "Vivendo com Luxo",
+    "signo": null,
+    "favoritos": {
+      "comida": "Cachorros-Quentes",
+      "musica": "Clássica",
+      "cor": "Azul"
+    },
+    "carreira": "Aposentado",
+    "habilidades": [],
+    "pais": [
+      "Ransom Clavell",
+      "Jennie Clavell"
+    ],
+    "conjuge": "bessie-clavell",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Buster Clavell",
+        "url": "https://sims.fandom.com/wiki/Buster_Clavell"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Buster Clavell",
+        "url": "https://sims.fandom.com/pt-br/wiki/Buster_Clavell"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "bessie-clavell",
+    "nome": "Bessie Clavell",
+    "nomeEn": "Bessie Clavell",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-clavell",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "idoso",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Aposentada artística e caprichosa, dividida entre o marido e o filho.",
+    "tracos": [
+      "Sem Senso de Humor",
+      "Bondoso",
+      "Ordeiro",
+      "Artístico",
+      "Familiar"
+    ],
+    "desejoDuradouro": "Mestre das Artes",
+    "signo": null,
+    "favoritos": {
+      "comida": "Bolo de Frutas",
+      "musica": "Clássica",
+      "cor": "Amarelo"
+    },
+    "carreira": "Aposentada",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "buster-clavell",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Bessie Clavell",
+        "url": "https://sims.fandom.com/wiki/Bessie_Clavell"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Bessie Clavell",
+        "url": "https://sims.fandom.com/pt-br/wiki/Bessie_Clavell"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "xander-clavell",
+    "nome": "Xander Clavell",
+    "nomeEn": "Xander Clavell",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-clavell",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Festeiro que ainda mora com os pais e vive pedindo coisas. Foge de compromisso e começa no crime.",
+    "tracos": [
+      "Cabeça Quente",
+      "Problemas com Compromissos",
+      "Inconveniente",
+      "Festeiro",
+      "Pidão"
+    ],
+    "desejoDuradouro": "Arrasador de Corações",
+    "signo": null,
+    "favoritos": {
+      "comida": "Espaguete",
+      "musica": "Eletrônica",
+      "cor": "Vermelho-Gaultéria"
+    },
+    "carreira": "Criminosa: Isca (nível 1)",
+    "habilidades": [],
+    "pais": [
+      "buster-clavell",
+      "bessie-clavell"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Xander Clavell",
+        "url": "https://sims.fandom.com/wiki/Xander_Clavell"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Xander Clavell",
+        "url": "https://sims.fandom.com/pt-br/wiki/Xander_Clavell"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "connor-frio",
+    "nome": "Connor Frio",
+    "nomeEn": "Connor Frio",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-frio",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "O irmão tímido e reservado. Prefere livros a pessoas e quer viver de escrever.",
+    "tracos": [
+      "Avoado",
+      "Devorador de Livros",
+      "Não Galanteador",
+      "Solitário",
+      "Bondoso"
+    ],
+    "desejoDuradouro": "Autor Profissional",
+    "signo": null,
+    "favoritos": {
+      "comida": "Peixe e Fritas",
+      "musica": "Clássica",
+      "cor": "Cinza"
+    },
+    "carreira": "Jornalismo: Supervisor de Revisão de Textos (nível 2)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [
+      "jared-frio"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Connor Frio",
+        "url": "https://sims.fandom.com/wiki/Connor_Frio"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Connor Frio",
+        "url": "https://sims.fandom.com/pt-br/wiki/Connor_Frio"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "jared-frio",
+    "nome": "Jared Frio",
+    "nomeEn": "Jared Frio",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-frio",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "O irmão festeiro, bom de cozinha e frio com quem se aproxima. Quer ser chef cinco estrelas.",
+    "tracos": [
+      "Cozinheiro Nato",
+      "Dorminhoco",
+      "Mal-Intencionado",
+      "Inconveniente",
+      "Festeiro"
+    ],
+    "desejoDuradouro": "O Célebre Chef Cinco Estrelas",
+    "signo": null,
+    "favoritos": {
+      "comida": "Salmão Grelhado",
+      "musica": "Eletrônica",
+      "cor": "Verde"
+    },
+    "carreira": "Culinária: Auxiliar de Temperos (nível 2)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [
+      "connor-frio"
+    ],
+    "curiosidades": [
+      "Tem um romance com a vizinha Claire Ursine, que começa o jogo grávida.",
+      "Tem um romance com a vizinha Claire Ursine, que começa o jogo grávida."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Jared Frio",
+        "url": "https://sims.fandom.com/wiki/Jared_Frio"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Jared Frio",
+        "url": "https://sims.fandom.com/pt-br/wiki/Jared_Frio"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "gus-hart",
+    "nome": "Gus Hart",
+    "nomeEn": "Gus Hart",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-hart",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Pai simpático, infantil e meio maluco, que se encanta com tudo.",
+    "tracos": [
+      "Facilmente Impressionável",
+      "Familiar",
+      "Carismático",
+      "Infantil",
+      "Insano"
+    ],
+    "desejoDuradouro": "Superpopular",
+    "signo": null,
+    "favoritos": {
+      "comida": "Queijo Grelhado",
+      "musica": "Pop",
+      "cor": "Laranja"
+    },
+    "carreira": "Meio período na mercearia",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "dorie-hart",
     "irmaos": [],
     "curiosidades": [
-      "Os fãs entendem que é o mesmo Mortimer que, adulto, aparece casado com Bella no The Sims 2."
+      "Trabalha meio período na mercearia, emprego que o site ainda não cobre.",
+      "Trabalha meio período na mercearia, emprego que o site ainda não cobre."
     ],
-    "fontes": [{ "titulo": "The Sims Wiki: Mortimer Goth", "url": "https://sims.fandom.com/wiki/Mortimer_Goth" }],
-    "verificacao": "fonte-unica",
-    "notas": "Crianças não têm desejo duradouro no The Sims 3. Signo não confirmado."
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Gus Hart",
+        "url": "https://sims.fandom.com/wiki/Gus_Hart"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Gus Hart",
+        "url": "https://sims.fandom.com/pt-br/wiki/Gus_Hart"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "dorie-hart",
+    "nome": "Dorie Hart",
+    "nomeEn": "Dorie Hart",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-hart",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Mãe distraída, emotiva e tão excêntrica quanto o marido.",
+    "tracos": [
+      "Perdedor",
+      "Avoado",
+      "Infantil",
+      "Insano",
+      "Superemotivo"
+    ],
+    "desejoDuradouro": "Superpopular",
+    "signo": null,
+    "favoritos": {
+      "comida": "Manteiga de Amendoim com Geleia",
+      "musica": "Pop",
+      "cor": "Vermelho-Gaultéria"
+    },
+    "carreira": "Meio período na livraria",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "gus-hart",
+    "irmaos": [],
+    "curiosidades": [
+      "Trabalha meio período na livraria, emprego que o site ainda não cobre.",
+      "Trabalha meio período na livraria, emprego que o site ainda não cobre."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Dorie Hart",
+        "url": "https://sims.fandom.com/wiki/Dorie_Hart"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Dorie Hart",
+        "url": "https://sims.fandom.com/pt-br/wiki/Dorie_Hart"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "bebe-hart",
+    "nome": "Bebe Hart",
+    "nomeEn": "Bebe Hart",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-hart",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "A única pessoa sensata da família, com medo de acabar como os pais.",
+    "tracos": [
+      "Mão Fechada",
+      "Devorador de Livros",
+      "Tecnófobo",
+      "Bondoso"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Salada de Outono",
+      "musica": "Indie",
+      "cor": "Verde"
+    },
+    "carreira": "Ensino médio (nota B)",
+    "habilidades": [],
+    "pais": [
+      "gus-hart",
+      "dorie-hart"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Bebe Hart",
+        "url": "https://sims.fandom.com/wiki/Bebe_Hart"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Bebe Hart",
+        "url": "https://sims.fandom.com/pt-br/wiki/Bebe_Hart"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "jamie-jolina",
+    "nome": "Jamie Jolina",
+    "nomeEn": "Jamie Jolina",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-jolina",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Cirurgiã brilhante, festeira e galanteadora, decidida a provar que beleza e inteligência andam juntas.",
+    "tracos": [
+      "Galanteador",
+      "Virtuoso",
+      "Festeiro",
+      "Gênio",
+      "Devorador de Livros"
+    ],
+    "desejoDuradouro": "Cirurgião de Renome Mundial",
+    "signo": null,
+    "favoritos": {
+      "comida": "Cachorros-Quentes",
+      "musica": "Clássica",
+      "cor": "Rosa Forte"
+    },
+    "carreira": "Medicina: Cirurgiã de Trauma (nível 6)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Jamie Jolina",
+        "url": "https://sims.fandom.com/wiki/Jamie_Jolina"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Jamie Jolina",
+        "url": "https://sims.fandom.com/pt-br/wiki/Jamie_Jolina"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "marty-keaton",
+    "nome": "Marty Keaton",
+    "nomeEn": "Marty Keaton",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-keaton",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Atleta amador e amante da natureza, ansioso com a chegada do primeiro filho.",
+    "tracos": [
+      "Neurótico",
+      "Ama o Ar Livre",
+      "Bom de Beijo",
+      "Esportivo",
+      "Amigável"
+    ],
+    "desejoDuradouro": "Tornar-se Estrela do Esporte",
+    "signo": null,
+    "favoritos": {
+      "comida": "Peixe e Fritas",
+      "musica": "Indie",
+      "cor": "Amarelo"
+    },
+    "carreira": "Esportiva: Jogador Amador (nível 4)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "justine-keaton",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Marty Keaton",
+        "url": "https://sims.fandom.com/wiki/Marty_Keaton"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Marty Keaton",
+        "url": "https://sims.fandom.com/pt-br/wiki/Marty_Keaton"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "justine-keaton",
+    "nome": "Justine Keaton",
+    "nomeEn": "Justine Keaton",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-keaton",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Policial caprichosa e de pavio curto, esperando o primeiro bebê do casal.",
+    "tracos": [
+      "Solitário",
+      "Perfeccionista",
+      "Bondoso",
+      "Ordeiro",
+      "Cabeça Quente"
+    ],
+    "desejoDuradouro": "Especialista Forense: Reconhecedor de DNA",
+    "signo": null,
+    "favoritos": {
+      "comida": "Dim Sum",
+      "musica": "Clássica",
+      "cor": "Amarelo"
+    },
+    "carreira": "Policial: Oficial de Patrulha (nível 4)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "marty-keaton",
+    "irmaos": [],
+    "curiosidades": [
+      "Começa o jogo grávida do primeiro filho do casal.",
+      "Começa o jogo grávida do primeiro filho do casal."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Justine Keaton",
+        "url": "https://sims.fandom.com/wiki/Justine_Keaton"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Justine Keaton",
+        "url": "https://sims.fandom.com/pt-br/wiki/Justine_Keaton"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "erin-kennedy",
+    "nome": "Erin Kennedy",
+    "nomeEn": "Erin Kennedy",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-kennedy",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Militar de carreira recém-transferida para a cidade, corajosa mas com dificuldade de fazer amigos.",
+    "tracos": [
+      "Bravio",
+      "Não Suporta Arte",
+      "Tecnófobo",
+      "Não Galanteador",
+      "Esportivo"
+    ],
+    "desejoDuradouro": "Tornar-se Astronauta",
+    "signo": null,
+    "favoritos": {
+      "comida": "X-Filé",
+      "musica": "Latina",
+      "cor": "Azul"
+    },
+    "carreira": "Militar: Líder de Pelotão (nível 4)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Erin Kennedy",
+        "url": "https://sims.fandom.com/wiki/Erin_Kennedy"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Erin Kennedy",
+        "url": "https://sims.fandom.com/pt-br/wiki/Erin_Kennedy"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "gobias-koffi",
+    "nome": "Gobias Koffi",
+    "nomeEn": "Gobias Koffi",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-koffi",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Solteiro emotivo e bem-intencionado que ainda não encontrou o par certo.",
+    "tracos": [
+      "Não Suporta Nudez",
+      "Infantil",
+      "Perdedor",
+      "Superemotivo",
+      "Galanteador"
+    ],
+    "desejoDuradouro": "Pau-para-Toda-Obra",
+    "signo": null,
+    "favoritos": {
+      "comida": "Sorvete de Frutas",
+      "musica": "Pop",
+      "cor": "Rosa"
+    },
+    "carreira": "Científica: Analista de Fertilizantes (nível 4)",
+    "habilidades": [],
+    "pais": [
+      "Gaylord Koffi"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Gobias Koffi",
+        "url": "https://sims.fandom.com/wiki/Gobias_Koffi"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Gobias Koffi",
+        "url": "https://sims.fandom.com/pt-br/wiki/Gobias_Koffi"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "tamara-donner",
+    "nome": "Tamara Donner",
+    "nomeEn": "Tamara Donner",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-roomies",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Charmosa, ousada e esquentada. Gosta de viver bem, de preferência à custa dos outros.",
+    "tracos": [
+      "Galanteador",
+      "Cabeça Quente",
+      "Audacioso",
+      "Carismático",
+      "Pidão"
+    ],
+    "desejoDuradouro": "Vivendo com Luxo",
+    "signo": null,
+    "favoritos": {
+      "comida": "Dim Sum",
+      "musica": "Eletrônica",
+      "cor": "Vermelho-Gaultéria"
+    },
+    "carreira": "Política: Contadora de Votos (nível 2)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Tamara Donner",
+        "url": "https://sims.fandom.com/wiki/Tamara_Donner"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Tamara Donner",
+        "url": "https://sims.fandom.com/pt-br/wiki/Tamara_Donner"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "emma-hatch",
+    "nome": "Emma Hatch",
+    "nomeEn": "Emma Hatch",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-roomies",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Cozinheira de mão cheia e bem-humorada, que quer aprender todas as receitas.",
+    "tracos": [
+      "Bom Senso de Humor",
+      "Não Galanteador",
+      "Cozinheiro Nato",
+      "Artístico",
+      "Carismático"
+    ],
+    "desejoDuradouro": "Biblioteca Culinária Ambulante",
+    "signo": null,
+    "favoritos": {
+      "comida": "Espaguete",
+      "musica": "Indie",
+      "cor": "Preto"
+    },
+    "carreira": "Culinária: Provadora de Ingredientes (nível 4)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Emma Hatch",
+        "url": "https://sims.fandom.com/wiki/Emma_Hatch"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Emma Hatch",
+        "url": "https://sims.fandom.com/pt-br/wiki/Emma_Hatch"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "stiles-mcgraw",
+    "nome": "Stiles McGraw",
+    "nomeEn": "Stiles McGraw",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-roomies",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Reservado, organizado e econômico. Junta dinheiro em silêncio numa casa barulhenta.",
+    "tracos": [
+      "Solitário",
+      "Ama o Ar Livre",
+      "Ordeiro",
+      "Mão Fechada",
+      "Sono Leve"
+    ],
+    "desejoDuradouro": "Nadando em Dinheiro",
+    "signo": null,
+    "favoritos": {
+      "comida": "Macarrão com Queijo",
+      "musica": "Eletrônica",
+      "cor": "Branco"
+    },
+    "carreira": "Musical: Caçador de Talentos (nível 5)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Stiles McGraw",
+        "url": "https://sims.fandom.com/wiki/Stiles_McGraw"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Stiles McGraw",
+        "url": "https://sims.fandom.com/pt-br/wiki/Stiles_McGraw"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "cycl0n3-sw0rd",
+    "nome": "Cycl0n3 Sw0rd",
+    "nomeEn": "Cycl0n3 Sw0rd",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-roomies",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Gênio dos computadores que mal sai do sofá e sonha em dominar o xadrez.",
+    "tracos": [
+      "Avoado",
+      "Inconveniente",
+      "Gênio",
+      "Náufrago do Sofá",
+      "Mago da Informática"
+    ],
+    "desejoDuradouro": "Lenda do Xadrez",
+    "signo": null,
+    "favoritos": {
+      "comida": "Macarrão com Queijo",
+      "musica": "Eletrônica",
+      "cor": "Preto"
+    },
+    "carreira": "Jornalismo: Supervisor de Revisão de Textos (nível 2)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Cycl0n3 Sw0rd",
+        "url": "https://sims.fandom.com/wiki/Cycl0n3_Sw0rd"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Cycl0n3 Sw0rd",
+        "url": "https://sims.fandom.com/pt-br/wiki/Cycl0n3_Sw0rd"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "blair-wainwright",
+    "nome": "Blair Wainwright",
+    "nomeEn": "Blair Wainwright",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-roomies",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Filha dos Wainwright, recém-saída de casa. Inteligente e romântica, quer ser espiã.",
+    "tracos": [
+      "Solitário",
+      "Bondoso",
+      "Gênio",
+      "Romântico Incorrigível",
+      "Infantil"
+    ],
+    "desejoDuradouro": "Superespião Internacional",
+    "signo": null,
+    "favoritos": {
+      "comida": "Peixe e Fritas",
+      "musica": "Indie",
+      "cor": "Rosa"
+    },
+    "carreira": "Policial: Informante (nível 1)",
+    "habilidades": [],
+    "pais": [
+      "susan-wainwright",
+      "boyd-wainwright"
+    ],
+    "irmaos": [],
+    "curiosidades": [
+      "Mora com os Rodovalho, mas é filha de Susan e Boyd Wainwright.",
+      "Mora com os Rodovalho, mas é filha de Susan e Boyd Wainwright."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Blair Wainwright",
+        "url": "https://sims.fandom.com/wiki/Blair_Wainwright"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Blair Wainwright",
+        "url": "https://sims.fandom.com/pt-br/wiki/Blair_Wainwright"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "yumi-sekemoto",
+    "nome": "Yumi Sekemoto",
+    "nomeEn": "Yumi Sekemoto",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-sekemoto",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "idoso",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Avó exigente que se mudou para ajudar o filho a criar o neto.",
+    "tracos": [
+      "Neurótico",
+      "Familiar",
+      "Inconveniente",
+      "Perfeccionista",
+      "Ordeiro"
+    ],
+    "desejoDuradouro": "Cercado pela Família",
+    "signo": null,
+    "favoritos": {
+      "comida": "Salmão Grelhado",
+      "musica": "Clássica",
+      "cor": "Amarelo"
+    },
+    "carreira": "Desempregada",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Yumi Sekemoto",
+        "url": "https://sims.fandom.com/wiki/Yumi_Sekemoto"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Yumi Sekemoto",
+        "url": "https://sims.fandom.com/pt-br/wiki/Yumi_Sekemoto"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "leighton-sekemoto",
+    "nome": "Leighton Sekemoto",
+    "nomeEn": "Leighton Sekemoto",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-sekemoto",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Pai solteiro, dedicado e econômico, que treina esporte infantil.",
+    "tracos": [
+      "Bravio",
+      "Bondoso",
+      "Familiar",
+      "Mão Fechada",
+      "Ambicioso"
+    ],
+    "desejoDuradouro": "Cercado pela Família",
+    "signo": null,
+    "favoritos": {
+      "comida": "Panquecas",
+      "musica": "Indie",
+      "cor": "Roxo"
+    },
+    "carreira": "Esportiva: Treinador de Esportes Infantis (nível 3)",
+    "habilidades": [],
+    "pais": [
+      "yumi-sekemoto"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Leighton Sekemoto",
+        "url": "https://sims.fandom.com/wiki/Leighton_Sekemoto"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Leighton Sekemoto",
+        "url": "https://sims.fandom.com/pt-br/wiki/Leighton_Sekemoto"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "sam-sekemoto",
+    "nome": "Sam Sekemoto",
+    "nomeEn": "Sam Sekemoto",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-sekemoto",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "crianca-pequena",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "O pequeno da casa, agitado e com jeito de artista.",
+    "tracos": [
+      "Artístico",
+      "Empolgado"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Rabanada",
+      "musica": "Infantil",
+      "cor": "Verde"
+    },
+    "habilidades": [],
+    "pais": [
+      "leighton-sekemoto"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Sam Sekemoto",
+        "url": "https://sims.fandom.com/wiki/Sam_Sekemoto"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sam Sekemoto",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sam_Sekemoto"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "fiona-mcirish",
+    "nome": "Fiona McIrish",
+    "nomeEn": "Fiona McIrish",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-single-moms",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Repórter inteligente e jeitosa com consertos, que abriu a casa para a melhor amiga.",
+    "tracos": [
+      "Gênio",
+      "Hábil",
+      "Vegetariano",
+      "Carismático",
+      "Devorador de Livros"
+    ],
+    "desejoDuradouro": "O Remendão",
+    "signo": null,
+    "favoritos": {
+      "comida": "Salada de Outono",
+      "musica": "Pop",
+      "cor": "Verde Irlandês"
+    },
+    "carreira": "Jornalismo: Repórter Investigativa (nível 6)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Fiona McIrish",
+        "url": "https://sims.fandom.com/wiki/Fiona_McIrish"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Fiona McIrish",
+        "url": "https://sims.fandom.com/pt-br/wiki/Fiona_McIrish"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "river-mcirish",
+    "nome": "River McIrish",
+    "nomeEn": "River McIrish",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-single-moms",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Filha de Fiona: caprichosa, gentil e artística.",
+    "tracos": [
+      "Artístico",
+      "Ordeiro",
+      "Bondoso",
+      "Perfeccionista"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Waffles",
+      "musica": "Indie",
+      "cor": "Verde Irlandês"
+    },
+    "carreira": "Ensino médio (nota B)",
+    "habilidades": [],
+    "pais": [
+      "fiona-mcirish"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: River McIrish",
+        "url": "https://sims.fandom.com/wiki/River_McIrish"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): River McIrish",
+        "url": "https://sims.fandom.com/pt-br/wiki/River_McIrish"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "molly-french",
+    "nome": "Molly French",
+    "nomeEn": "Molly French",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-single-moms",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Confeiteira festeira e namoradeira. Pode ser a colega de casa ideal ou um problema.",
+    "tracos": [
+      "Galanteador",
+      "Relaxado",
+      "Audacioso",
+      "Festeiro",
+      "Romântico Incorrigível"
+    ],
+    "desejoDuradouro": "Arrasador de Corações",
+    "signo": null,
+    "favoritos": {
+      "comida": "Rabanada",
+      "musica": "Latina",
+      "cor": "Amarelo"
+    },
+    "carreira": "Culinária: Chef Doceira (nível 6)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Molly French",
+        "url": "https://sims.fandom.com/wiki/Molly_French"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Molly French",
+        "url": "https://sims.fandom.com/pt-br/wiki/Molly_French"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "sandi-french",
+    "nome": "Sandi French",
+    "nomeEn": "Sandi French",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-single-moms",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "crianca-pequena",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "A filha pequena de Molly, agitada e bagunceira como a mãe.",
+    "tracos": [
+      "Empolgado",
+      "Relaxado"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Rabanada",
+      "musica": "Pop",
+      "cor": "Vermelho"
+    },
+    "habilidades": [],
+    "pais": [
+      "molly-french"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Sandi French",
+        "url": "https://sims.fandom.com/wiki/Sandi_French"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sandi French",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sandi_French"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "christopher-steel",
+    "nome": "Christopher Steel",
+    "nomeEn": "Christopher Steel",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-steel",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Recém-chegado, sem emprego e sem amigos, mas acostumado a ter sorte em tudo.",
+    "tracos": [
+      "Bom de Beijo",
+      "Pescador",
+      "Cozinheiro Nato",
+      "Audacioso",
+      "Amigável"
+    ],
+    "desejoDuradouro": "Perfeito Aquário Particular",
+    "signo": null,
+    "favoritos": {
+      "comida": "Panquecas",
+      "musica": "Indie",
+      "cor": "Verde-Limão"
+    },
+    "carreira": "Desempregado",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Christopher Steel",
+        "url": "https://sims.fandom.com/wiki/Christopher_Steel"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Christopher Steel",
+        "url": "https://sims.fandom.com/pt-br/wiki/Christopher_Steel"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "claire-ursine",
+    "nome": "Claire Ursine",
+    "nomeEn": "Claire Ursine",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-ursine",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Pescadora solitária que mora à beira-mar, trabalha no crime e começa o jogo grávida.",
+    "tracos": [
+      "Solitário",
+      "Ama o Ar Livre",
+      "Cabeça Quente",
+      "Cleptomaníaco",
+      "Pescador"
+    ],
+    "desejoDuradouro": "Tornar-se Grande Ladrão",
+    "signo": null,
+    "favoritos": {
+      "comida": "Salmão Grelhado",
+      "musica": "Personalizada",
+      "cor": "Marrom-Avermelhado"
+    },
+    "carreira": "Criminosa: Piloto de Fuga (nível 4)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [
+      "Começa o jogo grávida. Pela wiki em inglês, o pai é Jared Frio, com quem ela tem um romance.",
+      "Começa o jogo grávida. Pela wiki em inglês, o pai é Jared Frio, com quem ela tem um romance."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Claire Ursine",
+        "url": "https://sims.fandom.com/wiki/Claire_Ursine"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Claire Ursine",
+        "url": "https://sims.fandom.com/pt-br/wiki/Claire_Ursine"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "susan-wainwright",
+    "nome": "Susan Wainwright",
+    "nomeEn": "Susan Wainwright",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-wainwright",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Cientista viciada em tecnologia, que divide com o marido a paixão por aparelhos.",
+    "tracos": [
+      "Mago da Informática",
+      "Gênio",
+      "Náufrago do Sofá",
+      "Esnobe",
+      "Viciado em Trabalho"
+    ],
+    "desejoDuradouro": "Lenda do Xadrez",
+    "signo": null,
+    "favoritos": {
+      "comida": "Dim Sum",
+      "musica": "Eletrônica",
+      "cor": "Vermelho"
+    },
+    "carreira": "Científica: Tratador de Plantas Carnívoras (nível 5)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "boyd-wainwright",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Susan Wainwright",
+        "url": "https://sims.fandom.com/wiki/Susan_Wainwright"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Susan Wainwright",
+        "url": "https://sims.fandom.com/pt-br/wiki/Susan_Wainwright"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "boyd-wainwright",
+    "nome": "Boyd Wainwright",
+    "nomeEn": "Boyd Wainwright",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-wainwright",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Cientista bagunceiro e ansioso, que sonha em criar robôs.",
+    "tracos": [
+      "Mago da Informática",
+      "Gênio",
+      "Náufrago do Sofá",
+      "Relaxado",
+      "Neurótico"
+    ],
+    "desejoDuradouro": "Tornar-se Criador de Criaturas Robóticas",
+    "signo": null,
+    "favoritos": {
+      "comida": "Peixe e Fritas",
+      "musica": "Eletrônica",
+      "cor": "Preto"
+    },
+    "carreira": "Científica: Analista de Fertilizantes (nível 4)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "susan-wainwright",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Boyd Wainwright",
+        "url": "https://sims.fandom.com/wiki/Boyd_Wainwright"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Boyd Wainwright",
+        "url": "https://sims.fandom.com/pt-br/wiki/Boyd_Wainwright"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "pauline-wan",
+    "nome": "Pauline Wan",
+    "nomeEn": "Pauline Wan",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-wan-goddard",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Noiva de Hank, apaixonada por festa, praia e música, mas com medo de compromisso.",
+    "tracos": [
+      "Galanteador",
+      "Ambicioso",
+      "Festeiro",
+      "Problemas com Compromissos",
+      "Ama o Ar Livre"
+    ],
+    "desejoDuradouro": "Arrasador de Corações",
+    "signo": null,
+    "favoritos": {
+      "comida": "Sushi",
+      "musica": "Eletrônica",
+      "cor": "Espuma"
+    },
+    "carreira": "Musical: Fã (nível 1)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Pauline Wan",
+        "url": "https://sims.fandom.com/wiki/Pauline_Wan"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Pauline Wan",
+        "url": "https://sims.fandom.com/pt-br/wiki/Pauline_Wan"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "hank-goddard",
+    "nome": "Hank Goddard",
+    "nomeEn": "Hank Goddard",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-wan-goddard",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Guarda de trânsito charmoso e noivo de Pauline, tão avesso a compromisso quanto ela.",
+    "tracos": [
+      "Problemas com Compromissos",
+      "Bajulador",
+      "Carismático",
+      "Ama o Ar Livre",
+      "Bom de Beijo"
+    ],
+    "desejoDuradouro": "Arrasador de Corações",
+    "signo": null,
+    "favoritos": {
+      "comida": "Peixe e Fritas",
+      "musica": "Pop",
+      "cor": "Espuma"
+    },
+    "carreira": "Policial: Guarda de Trânsito (nível 3)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [
+      "Tem o traço escondido \"Pode Prender Ladrão\": quando um ladrão aparece, ele pode detê-lo sem chamar a polícia.",
+      "Tem o traço escondido \"Pode Prender Ladrão\": quando um ladrão aparece, ele pode detê-lo sem chamar a polícia."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Hank Goddard",
+        "url": "https://sims.fandom.com/wiki/Hank_Goddard"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Hank Goddard",
+        "url": "https://sims.fandom.com/pt-br/wiki/Hank_Goddard"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "thornton-wolff",
+    "nome": "Thornton Wolff",
+    "nomeEn": "Thornton Wolff",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-wolff",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Recém-casado ambicioso e econômico, que não suporta crianças nem arte.",
+    "tracos": [
+      "Mão Fechada",
+      "Ambicioso",
+      "Não Suporta Crianças",
+      "Problemas com Compromissos",
+      "Perfeccionista"
+    ],
+    "desejoDuradouro": "CEO de uma Megacorporação",
+    "signo": null,
+    "favoritos": {
+      "comida": "Lagosta à Termidor",
+      "musica": "Eletrônica",
+      "cor": "Azul"
+    },
+    "carreira": "Comercial: Robô Corporativo (nível 4)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "morgana-wolff",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Thornton Wolff",
+        "url": "https://sims.fandom.com/wiki/Thornton_Wolff"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Thornton Wolff",
+        "url": "https://sims.fandom.com/pt-br/wiki/Thornton_Wolff"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "morgana-wolff",
+    "nome": "Morgana Wolff",
+    "nomeEn": "Morgana Wolff",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-wolff",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Recém-casada que ama arte e quer muitos filhos, e acaba de descobrir que o marido detesta as duas coisas.",
+    "tracos": [
+      "Artístico",
+      "Carismático",
+      "Bondoso",
+      "Viciado em Trabalho",
+      "Familiar"
+    ],
+    "desejoDuradouro": "Cercado pela Família",
+    "signo": null,
+    "favoritos": {
+      "comida": "Espaguete",
+      "musica": "Clássica",
+      "cor": "Vermelho-Gaultéria"
+    },
+    "carreira": "Medicina: Limpadora de Penico (nível 2)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "thornton-wolff",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Morgana Wolff",
+        "url": "https://sims.fandom.com/wiki/Morgana_Wolff"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Morgana Wolff",
+        "url": "https://sims.fandom.com/pt-br/wiki/Morgana_Wolff"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "madison-vanwatson",
+    "nome": "Madison VanWatson",
+    "nomeEn": "Madison VanWatson",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-working-friends",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Esnobe, desastrada e animada, melhor amiga de Monika.",
+    "tracos": [
+      "Ambicioso",
+      "Desajeitado",
+      "Esnobe",
+      "Empolgado",
+      "Infantil"
+    ],
+    "desejoDuradouro": "Vivendo com Luxo",
+    "signo": null,
+    "favoritos": {
+      "comida": "Sorvete de Frutas",
+      "musica": "Pop",
+      "cor": "Branco"
+    },
+    "carreira": "Desempregada",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Madison VanWatson",
+        "url": "https://sims.fandom.com/wiki/Madison_VanWatson"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Madison VanWatson",
+        "url": "https://sims.fandom.com/pt-br/wiki/Madison_VanWatson"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "monika-morris",
+    "nome": "Monika Morris",
+    "nomeEn": "Monika Morris",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-working-friends",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Esnobe e distraída, melhor amiga de Madison. Gosta de pescar.",
+    "tracos": [
+      "Avoado",
+      "Bom de Beijo",
+      "Bajulador",
+      "Esnobe",
+      "Pescador"
+    ],
+    "desejoDuradouro": "Perfeito Aquário Particular",
+    "signo": null,
+    "favoritos": {
+      "comida": "Dim Sum",
+      "musica": "Latina",
+      "cor": "Roxo"
+    },
+    "carreira": "Esportiva: Vendedora de Estádio (nível 2)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Monika Morris",
+        "url": "https://sims.fandom.com/wiki/Monika_Morris"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Monika Morris",
+        "url": "https://sims.fandom.com/pt-br/wiki/Monika_Morris"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "tori-kimura",
+    "nome": "Tori Kimura",
+    "nomeEn": "Tori Kimura",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-working-friends",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Workaholic séria que quer muito entrar para o grupo das melhores amigas.",
+    "tracos": [
+      "Viciado em Trabalho",
+      "Sem Senso de Humor",
+      "Cozinheiro Nato",
+      "Carismático",
+      "Esnobe"
+    ],
+    "desejoDuradouro": "Superpopular",
+    "signo": null,
+    "favoritos": {
+      "comida": "Dim Sum",
+      "musica": "Clássica",
+      "cor": "Verde-Limão"
+    },
+    "carreira": "Política: Contadora de Votos (nível 2)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Tori Kimura",
+        "url": "https://sims.fandom.com/wiki/Tori_Kimura"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Tori Kimura",
+        "url": "https://sims.fandom.com/pt-br/wiki/Tori_Kimura"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "ayesha-ansari",
+    "nome": "Ayesha Ansari",
+    "nomeEn": "Ayesha Ansari",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-working-friends",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "A moleca da casa: atlética, inteligente e sem paciência para frescura.",
+    "tracos": [
+      "Bravio",
+      "Gênio",
+      "Esportivo",
+      "Artístico",
+      "Mão Fechada"
+    ],
+    "desejoDuradouro": "Mente Sã em Corpo São",
+    "signo": null,
+    "favoritos": {
+      "comida": "Ratatouille",
+      "musica": "Indie",
+      "cor": "Cinza"
+    },
+    "carreira": "Criminosa: Isca (nível 1)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Ayesha Ansari",
+        "url": "https://sims.fandom.com/wiki/Ayesha_Ansari"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Ayesha Ansari",
+        "url": "https://sims.fandom.com/pt-br/wiki/Ayesha_Ansari"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "simis-bachelor",
+    "nome": "Simis Solteirus",
+    "nomeEn": "Simis Bachelor",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bachelor",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Pai rígido e econômico que gosta de tudo no lugar, mas é gentil com a família.",
+    "tracos": [
+      "Neurótico",
+      "Inconveniente",
+      "Hábil",
+      "Familiar",
+      "Mão Fechada"
+    ],
+    "desejoDuradouro": "Vivendo com Luxo",
+    "signo": null,
+    "favoritos": {
+      "comida": "Lagosta à Termidor",
+      "musica": "Clássica",
+      "cor": "Marrom-Avermelhado"
+    },
+    "carreira": "Jornalismo: Blogueiro Profissional (nível 4)",
+    "habilidades": [],
+    "pais": [
+      "Milton Solteirus",
+      "Enriqueta Solteirus"
+    ],
+    "conjuge": "jocasta-bachelor",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Simis Bachelor",
+        "url": "https://sims.fandom.com/wiki/Simis_Bachelor"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Simis Solteirus",
+        "url": "https://sims.fandom.com/pt-br/wiki/Simis_Solteirus"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "jocasta-bachelor",
+    "nome": "Jocasta Solteirus",
+    "nomeEn": "Jocasta Bachelor",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bachelor",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Mãe dedicada e medrosa, que passa o tempo livre no jardim.",
+    "tracos": [
+      "Superemotivo",
+      "Solitário",
+      "Dom da Jardinagem",
+      "Covarde",
+      "Pescador"
+    ],
+    "desejoDuradouro": "O Jardim Perfeito",
+    "signo": null,
+    "favoritos": {
+      "comida": "Espaguete",
+      "musica": "Latina",
+      "cor": "Rosa Forte"
+    },
+    "carreira": "Meio período na livraria",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "simis-bachelor",
+    "irmaos": [],
+    "curiosidades": [
+      "Trabalha meio período na livraria, emprego que o site ainda não cobre.",
+      "Trabalha meio período na livraria, emprego que o site ainda não cobre."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Jocasta Bachelor",
+        "url": "https://sims.fandom.com/wiki/Jocasta_Bachelor"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Jocasta Solteirus",
+        "url": "https://sims.fandom.com/pt-br/wiki/Jocasta_Solteirus"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "michael-bachelor",
+    "nome": "Miguel Solteirus",
+    "nomeEn": "Michael Bachelor",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-bachelor",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "O filho exemplar: esportista, simpático e cheio de amigos.",
+    "tracos": [
+      "Ama o Ar Livre",
+      "Bajulador",
+      "Esportivo",
+      "Amigável"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Cachorros-Quentes",
+      "musica": "Pop",
+      "cor": "Verde"
+    },
+    "carreira": "Ensino médio (nota B)",
+    "habilidades": [],
+    "pais": [
+      "simis-bachelor",
+      "jocasta-bachelor"
+    ],
+    "irmaos": [
+      "bella-bachelor"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Michael Bachelor",
+        "url": "https://sims.fandom.com/wiki/Michael_Bachelor"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Miguel Solteirus",
+        "url": "https://sims.fandom.com/pt-br/wiki/Miguel_Solteirus"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
   },
   {
     "id": "bella-bachelor",
-    "nome": "Bella Bachelor",
+    "nome": "Laura Solteirus",
+    "nomeEn": "Bella Bachelor",
     "oficial": true,
-    "expansao": ["base"],
+    "expansao": [
+      "base"
+    ],
     "familia": "familia-bachelor",
     "cidade": "Sunset Valley",
     "jogavel": true,
     "faixaEtaria": "crianca",
     "genero": "f",
     "estadoDeVida": "Humana",
-    "biografia": "A futura Bella Goth, ainda criança e morando com a família Bachelor. Sortuda, corajosa e bondosa, decora o quarto com caveiras.",
-    "tracos": ["Sortudo", "Bravio", "Bondoso"],
+    "biografia": "A futura Laura Caixão (Laura Caixão no original), ainda criança e morando com a família Solteirus. Sortuda, corajosa e bondosa, decora o quarto com caveiras.",
+    "tracos": [
+      "Sortudo",
+      "Bravio",
+      "Bondoso"
+    ],
     "desejoDuradouro": null,
     "signo": null,
-    "favoritos": { "comida": "Ratatouille", "musica": "Personalizada", "cor": "Vermelho" },
+    "favoritos": {
+      "comida": "Ratatouille",
+      "musica": "Personalizada",
+      "cor": "Vermelho"
+    },
     "carreira": "Escola primária",
     "habilidades": [],
-    "pais": ["Simis Bachelor", "Jocasta Bachelor"],
-    "irmaos": ["Michael Bachelor"],
+    "pais": [
+      "simis-bachelor",
+      "jocasta-bachelor"
+    ],
+    "irmaos": [
+      "michael-bachelor"
+    ],
     "curiosidades": [
       "Começa a 7 dias de virar adolescente.",
-      "É a melhor amiga de Mortimer Goth.",
-      "Veja os mistérios da família Goth para a história do desaparecimento dela."
+      "É a melhor amiga de Vladmir Caixão.",
+      "Veja os mistérios da família Caixão para a história do desaparecimento dela."
     ],
-    "fontes": [{ "titulo": "The Sims Wiki: Bella Goth", "url": "https://sims.fandom.com/wiki/Bella_Goth" }],
-    "verificacao": "fonte-unica",
-    "notas": "Signo não confirmado."
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Bella Bachelor",
+        "url": "https://sims.fandom.com/wiki/Bella_Bachelor"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Laura Solteirus",
+        "url": "https://sims.fandom.com/pt-br/wiki/Laura_Solteirus"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "agnes-crumplebottom",
+    "nome": "Agnes Rugabaixa",
+    "nomeEn": "Agnes Crumplebottom",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-crumplebottom",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Viúva amarga e rica, irmã de Cornélia. Perdeu o marido na lua de mel e o fantasma dele espanta os pretendentes.",
+    "tracos": [
+      "Romântico Incorrigível",
+      "Rabugento",
+      "Solitário",
+      "Mão Fechada",
+      "Devorador de Livros"
+    ],
+    "desejoDuradouro": "Autor Ilustre",
+    "signo": null,
+    "favoritos": {
+      "comida": "Lagosta à Termidor",
+      "musica": "Clássica",
+      "cor": "Marrom-Avermelhado"
+    },
+    "carreira": "Desempregada",
+    "habilidades": [],
+    "pais": [
+      "Simão Rugabaixa",
+      "Prudência Rugabaixa"
+    ],
+    "irmaos": [
+      "cornelia-goth"
+    ],
+    "curiosidades": [
+      "O marido, Erik Darling, morreu afogado na lua de mel. É por isso que ela manteve o sobrenome de solteira.",
+      "O marido, Erik Darling, morreu afogado na lua de mel. É por isso que ela manteve o sobrenome de solteira."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Agnes Crumplebottom",
+        "url": "https://sims.fandom.com/wiki/Agnes_Crumplebottom"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Agnes Rugabaixa",
+        "url": "https://sims.fandom.com/pt-br/wiki/Agnes_Rugabaixa"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "gunther-goth",
+    "nome": "Gusmão Caixão",
+    "nomeEn": "Gunther Goth",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-goth",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Patriarca da família mais antiga e rica de Sunset Valley. É o CEO da Carreira Comercial e cuida do dinheiro da família com mão de ferro. O casamento com Cornélia anda frio.",
+    "tracos": [
+      "Bravio",
+      "Carismático",
+      "Mão Fechada",
+      "Rabugento",
+      "Viciado em Trabalho"
+    ],
+    "desejoDuradouro": "Sim Renascentista",
+    "signo": null,
+    "favoritos": {
+      "comida": "Espaguete",
+      "musica": "Personalizada",
+      "cor": "Preto"
+    },
+    "carreira": "Comercial: CEO (Chief Executive Officer) (nível 8)",
+    "habilidades": [
+      "Carisma",
+      "Pintura",
+      "Escrita"
+    ],
+    "pais": [
+      "Victor Caixão",
+      "Greta Caixão"
+    ],
+    "conjuge": "cornelia-goth",
+    "irmaos": [
+      "Frida Caixão"
+    ],
+    "curiosidades": [
+      "Começa o jogo a 5 dias de virar idoso.",
+      "Nunca conheceu a cunhada, Agnes Rugabaixa.",
+      "É bom amigo do próprio filho, Vladmir, e amigo de Vita Alto e Boyd Wainwright.",
+      "Tem cabelo castanho e olhos verde-escuros, quase pretos."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Gunther Goth",
+        "url": "https://sims.fandom.com/wiki/Gunther_Goth"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Gusmão Caixão",
+        "url": "https://sims.fandom.com/pt-br/wiki/Gusm%C3%A3o_Caix%C3%A3o"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "cornelia-goth",
+    "nome": "Cornélia Caixão",
+    "nomeEn": "Cornelia Goth",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-goth",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Nascida Rugabaixa, casou com Gusmão e virou a perfeccionista dona da mansão. Sonha com o jardim perfeito e não tem paciência para flertes.",
+    "tracos": [
+      "Carismático",
+      "Rabugento",
+      "Ordeiro",
+      "Perfeccionista",
+      "Não Galanteador"
+    ],
+    "desejoDuradouro": "O Jardim Perfeito",
+    "signo": null,
+    "favoritos": {
+      "comida": "Salmão Grelhado",
+      "musica": "Personalizada",
+      "cor": "Violeta"
+    },
+    "carreira": "Desempregada",
+    "habilidades": [],
+    "pais": [
+      "Simão Rugabaixa",
+      "Prudência Rugabaixa"
+    ],
+    "conjuge": "gunther-goth",
+    "irmaos": [
+      "agnes-crumplebottom"
+    ],
+    "curiosidades": [
+      "Tem exatamente os mesmos favoritos de Victor Caixão, o sogro já falecido.",
+      "Aparece no vídeo de abertura do jogo.",
+      "Tem cabelo roxo e olhos azuis."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Cornelia Goth",
+        "url": "https://sims.fandom.com/wiki/Cornelia_Goth"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Cornélia Caixão",
+        "url": "https://sims.fandom.com/pt-br/wiki/Corn%C3%A9lia_Caix%C3%A3o"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "mortimer-goth",
+    "nome": "Vladmir Caixão",
+    "nomeEn": "Mortimer Goth",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-goth",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "crianca",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Filho único de Gusmão e Cornélia. Artístico e ambicioso, já herdou o mau humor da família. Seu melhor amigo é a vizinha Laura Solteirus.",
+    "tracos": [
+      "Artístico",
+      "Rabugento",
+      "Ambicioso"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Rabanada",
+      "musica": "Clássica",
+      "cor": "Preto"
+    },
+    "carreira": "Escola primária (nota B)",
+    "habilidades": [],
+    "pais": [
+      "gunther-goth",
+      "cornelia-goth"
+    ],
+    "irmaos": [],
+    "curiosidades": [
+      "Os fãs entendem que é o mesmo Vladmir que, adulto, aparece casado com Laura no The Sims 2."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Mortimer Goth",
+        "url": "https://sims.fandom.com/wiki/Mortimer_Goth"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Vladmir Caixão",
+        "url": "https://sims.fandom.com/pt-br/wiki/Vladmir_Caix%C3%A3o"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "geoffrey-landgraab",
+    "nome": "Godofredo Quero-Tudo-Que-É-Seu",
+    "nomeEn": "Geoffrey Landgraab",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-landgraab",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Médico pé no chão que entrou para a família mais rica da cidade ao casar com Nanci, e quem adotou o sobrenome foi ele.",
+    "tracos": [
+      "Familiar",
+      "Bom Senso de Humor",
+      "Carismático",
+      "Ama o Ar Livre",
+      "Romântico Incorrigível"
+    ],
+    "desejoDuradouro": "Autor Ilustre",
+    "signo": null,
+    "favoritos": {
+      "comida": "Ratatouille",
+      "musica": "Personalizada",
+      "cor": "Vermelho"
+    },
+    "carreira": "Medicina: Geneticista (nível 7)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "nancy-landgraab",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Geoffrey Landgraab",
+        "url": "https://sims.fandom.com/wiki/Geoffrey_Landgraab"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Godofredo Quero-Tudo-Que-É-Seu",
+        "url": "https://sims.fandom.com/pt-br/wiki/Godofredo_Quero-Tudo-Que-%C3%89-Seu"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "nancy-landgraab",
+    "nome": "Nanci Quero-Tudo-Que-É-Seu",
+    "nomeEn": "Nancy Landgraab",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-landgraab",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Herdeira da família que praticamente fundou a cidade. Vive para o trabalho e para as aparências.",
+    "tracos": [
+      "Viciado em Trabalho",
+      "Esnobe",
+      "Ambicioso",
+      "Carismático",
+      "Perfeccionista"
+    ],
+    "desejoDuradouro": "CEO de uma Megacorporação",
+    "signo": null,
+    "favoritos": {
+      "comida": "Grude à Carbonara",
+      "musica": "Personalizada",
+      "cor": "Violeta"
+    },
+    "carreira": "Comercial: Vice-Presidente (nível 7)",
+    "habilidades": [],
+    "pais": [
+      "Chester Quero-Tudo-Que-É-Seu",
+      "Queenie Quero-Tudo-Que-É-Seu"
+    ],
+    "conjuge": "geoffrey-landgraab",
+    "irmaos": [],
+    "curiosidades": [
+      "Quem mudou de sobrenome no casamento foi o marido, porque a família dela é a mais tradicional da cidade.",
+      "Quem mudou de sobrenome no casamento foi o marido, porque a família dela é a mais tradicional da cidade."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Nancy Landgraab",
+        "url": "https://sims.fandom.com/wiki/Nancy_Landgraab"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Nanci Quero-Tudo-Que-É-Seu",
+        "url": "https://sims.fandom.com/pt-br/wiki/Nanci_Quero-Tudo-Que-%C3%89-Seu"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "malcolm-landgraab",
+    "nome": "Malcolm Quero-Tudo-Que-É-Seu",
+    "nomeEn": "Malcolm Landgraab",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-landgraab",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "crianca",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Herdeiro da fortuna, criado pela mãe para os negócios, mas que só queria ser uma criança comum.",
+    "tracos": [
+      "Bondoso",
+      "Ambicioso",
+      "Devorador de Livros"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Bolo de Frutas",
+      "musica": "Clássica",
+      "cor": "Amarelo"
+    },
+    "carreira": "Escola primária (nota B)",
+    "habilidades": [],
+    "pais": [
+      "geoffrey-landgraab",
+      "nancy-landgraab"
+    ],
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Malcolm Landgraab",
+        "url": "https://sims.fandom.com/wiki/Malcolm_Landgraab"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Malcolm Quero-Tudo-Que-É-Seu",
+        "url": "https://sims.fandom.com/pt-br/wiki/Malcolm_Quero-Tudo-Que-%C3%89-Seu"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "dustin-langerak",
+    "nome": "Dustin Langerak",
+    "nomeEn": "Dustin Langerak",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-langerak",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Pai que fica em casa: simpático, jeitoso com consertos e muito bagunceiro.",
+    "tracos": [
+      "Relaxado",
+      "Familiar",
+      "Hábil",
+      "Desajeitado",
+      "Amigável"
+    ],
+    "desejoDuradouro": "Cercado pela Família",
+    "signo": null,
+    "favoritos": {
+      "comida": "Filé de Maminha",
+      "musica": "Indie",
+      "cor": "Azul"
+    },
+    "carreira": "Desempregado",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "iliana-langerak",
+    "irmaos": [],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Dustin Langerak",
+        "url": "https://sims.fandom.com/wiki/Dustin_Langerak"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Dustin Langerak",
+        "url": "https://sims.fandom.com/pt-br/wiki/Dustin_Langerak"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "iliana-langerak",
+    "nome": "Iliana Langerak",
+    "nomeEn": "Iliana Langerak",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-langerak",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Mãe que trabalha o dia inteiro e quer chegar ao topo da empresa.",
+    "tracos": [
+      "Viciado em Trabalho",
+      "Ordeiro",
+      "Perfeccionista",
+      "Audacioso",
+      "Bajulador"
+    ],
+    "desejoDuradouro": "CEO de uma Megacorporação",
+    "signo": null,
+    "favoritos": {
+      "comida": "Grude à Carbonara",
+      "musica": "Clássica",
+      "cor": "Turquesa"
+    },
+    "carreira": "Comercial: Chefe de Departamento (nível 5)",
+    "habilidades": [],
+    "pais": [],
+    "conjuge": "dustin-langerak",
+    "irmaos": [
+      "zelda-mae"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Iliana Langerak",
+        "url": "https://sims.fandom.com/wiki/Iliana_Langerak"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Iliana Langerak",
+        "url": "https://sims.fandom.com/pt-br/wiki/Iliana_Langerak"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
+  },
+  {
+    "id": "parker-langerak",
+    "nome": "Parker Langerak",
+    "nomeEn": "Parker Langerak",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-langerak",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "adolescente",
+    "genero": "m",
+    "estadoDeVida": "Humano",
+    "biografia": "Adolescente namorador e bagunceiro como o pai.",
+    "tracos": [
+      "Galanteador",
+      "Relaxado",
+      "Bom de Beijo",
+      "Bajulador"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Biscoitos",
+      "musica": "Eletrônica",
+      "cor": "Verde"
+    },
+    "carreira": "Ensino médio (nota C)",
+    "habilidades": [],
+    "pais": [
+      "dustin-langerak",
+      "iliana-langerak"
+    ],
+    "irmaos": [
+      "kaylynn-langerak"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Parker Langerak",
+        "url": "https://sims.fandom.com/wiki/Parker_Langerak"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Parker Langerak",
+        "url": "https://sims.fandom.com/pt-br/wiki/Parker_Langerak"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "kaylynn-langerak",
+    "nome": "Catarina Langerak",
+    "nomeEn": "Kaylynn Langerak",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-langerak",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "crianca",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "A menina que limpa a sujeira de todo mundo e, nas folgas, gosta de pintar.",
+    "tracos": [
+      "Ordeiro",
+      "Perfeccionista"
+    ],
+    "desejoDuradouro": null,
+    "signo": null,
+    "favoritos": {
+      "comida": "Queijo Grelhado",
+      "musica": "Infantil",
+      "cor": "Branco"
+    },
+    "carreira": "Escola primária (nota B)",
+    "habilidades": [],
+    "pais": [
+      "dustin-langerak",
+      "iliana-langerak"
+    ],
+    "irmaos": [
+      "parker-langerak"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Kaylynn Langerak",
+        "url": "https://sims.fandom.com/wiki/Kaylynn_Langerak"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Catarina Langerak",
+        "url": "https://sims.fandom.com/pt-br/wiki/Catarina_Langerak"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo. Crianças e adolescentes começam sem desejo duradouro."
+  },
+  {
+    "id": "zelda-mae",
+    "nome": "Zelda Mae",
+    "nomeEn": "Zelda Mae",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "familia": "familia-langerak",
+    "cidade": "Sunset Valley",
+    "jogavel": true,
+    "faixaEtaria": "jovem-adulto",
+    "genero": "f",
+    "estadoDeVida": "Humana",
+    "biografia": "Irmã festeira de Iliana, que chegou trazendo uma selva de plantas quase mortas.",
+    "tracos": [
+      "Galanteador",
+      "Festeiro",
+      "Infantil",
+      "Dom da Jardinagem",
+      "Facilmente Impressionável"
+    ],
+    "desejoDuradouro": "Estrela do Rock",
+    "signo": null,
+    "favoritos": {
+      "comida": "Manteiga de Amendoim com Geleia",
+      "musica": "Indie",
+      "cor": "Rosa"
+    },
+    "carreira": "Musical: Fã (nível 1)",
+    "habilidades": [],
+    "pais": [],
+    "irmaos": [
+      "iliana-langerak"
+    ],
+    "curiosidades": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Zelda Mae",
+        "url": "https://sims.fandom.com/wiki/Zelda_Mae"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Zelda Mae",
+        "url": "https://sims.fandom.com/pt-br/wiki/Zelda_Mae"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Signo não confirmado: a ficha do jogo não mostra signo."
   }
 ]

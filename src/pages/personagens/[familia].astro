@@ -26,6 +26,7 @@ const nomeDe = (id: string) => porId.get(id)?.data.nome ?? id;
     <div style="flex:1;min-width:16rem">
       <div class="migalhas"><a href={url('personagens')}>Personagens</a> / {d.nome}</div>
       <h1>{d.nome}</h1>
+      {d.nomeEn && !d.nomeEn.startsWith(d.nome.replace(/^Família /, '')) && <p class="muted" style="margin-top:-.4rem">No jogo em inglês: {d.nomeEn}</p>}
       <p class="lead">{d.resumo}</p>
       <Selos expansao={d.expansao} oficial={d.oficial} verificacao={d.verificacao} />
       <dl class="dados" style="margin-top:.8rem">
@@ -61,7 +62,7 @@ const nomeDe = (id: string) => porId.get(id)?.data.nome ?? id;
         <div class="ficha">
           <Avatar nome={x.nome} imagem={x.imagem} classe="foto-ficha" />
           <div>
-            <h3 style="margin-top:0">{x.nome}</h3>
+            <h3 style="margin-top:0">{x.nome}{x.nomeEn && x.nomeEn !== x.nome && <span class="muted" style="font-weight:400;font-size:.85em"> ({x.nomeEn} no original)</span>}</h3>
             <Selos expansao={x.expansao} verificacao={x.verificacao} />
             {x.biografia && <p style="margin-top:.6rem">{x.biografia}</p>}
             <dl class="dados">
@@ -82,7 +83,7 @@ const nomeDe = (id: string) => porId.get(id)?.data.nome ?? id;
               {x.irmaos.length > 0 && (<><dt>Irmãos</dt><dd>{x.irmaos.map(nomeDe).join(', ')}</dd></>)}
             </dl>
             {x.curiosidades.length > 0 && <ul style="font-size:.95rem">{x.curiosidades.map((c) => <li>{c}</li>)}</ul>}
-            <Fontes titulo={`Personagem: ${x.nome}`} fontes={x.fontes} notas={x.notas} />
+            <Fontes titulo={`Personagem: ${x.nome}`} fontes={x.fontes} notas={[x.divergencia && `Divergência: ${x.divergencia}`, x.notas].filter(Boolean).join(" ")} />
           </div>
         </div>
       </article>

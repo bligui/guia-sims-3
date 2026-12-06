@@ -79,12 +79,30 @@ Comercial, Criminosa, Culinária, Jornalismo, Policial, Medicina, Militar, Polí
 
 - Dias de trabalho: na wiki EN as células destacadas são as folgas. Conferidos com o Carl, batem em quase todos os níveis.
 - Requisitos de habilidade: o número é o topo da faixa que a wiki EN dá para cada cargo; na maioria dos casos é igual ao da wiki PT.
-- A carreira se chama Comercial no jogo em português (antes, no site, aparecia como Negócios). Gunther Goth é CEO, nível 8, e não nível 10.
+- A carreira se chama Comercial no jogo em português (antes, no site, aparecia como Negócios). Gunther Goth (Gusmão Caixão) é CEO, nível 8, e não nível 10.
 - Nomes oficiais das habilidades no The Sims 3 em português: Atlética, Mecânica e Pescaria. As fichas antigas que diziam "Habilidoso" e "Pesca" foram corrigidas; o traço de jardinagem é "Dom da Jardinagem".
+
+## Famílias de Sunset Valley
+
+- **Fontes:** as 25 casas e os 67 moradores vêm da página de cada Sim e da página de Sunset Valley na The Sims Wiki (inglês) e na Wiki The Sims (português). Comparamos as duas Sim por Sim: traços, desejo duradouro e os três favoritos.
+- **Divergência:** a única diferença foi a música favorita de Beau Andrews/Andrade: Pop na wiki em inglês, Personalizada na wiki em português. A ficha mostra Pop e está marcada como divergente.
+- **Carl's Sims 3 Guide** não tem páginas das famílias, então não serviu de terceira fonte.
+- **Nomes oficiais em PT-BR (mudança importante):** no jogo em português, alguns nomes são bem diferentes:
+  - os Goth são a família **Caixão**: Gusmão (Gunther), Cornélia (Cornelia) e Vladmir (Mortimer);
+  - os Landgraab são **Quero-Tudo-Que-É-Seu**: Godofredo (Geoffrey), Nanci (Nancy) e Malcolm;
+  - os Crumplebottom são **Rugabaixa** (Agnes);
+  - os Bachelor são **Solteirus**: Simis, Jocasta, Miguel (Michael) e Laura (Bella);
+  - os Andrews são **Andrade**; Kaylynn Langerak é **Catarina**;
+  - as casas Roomies, Single Moms e Working Friends se chamam Rodovalho, Mães Solteiras e Amigas que Trabalham.
+  A fonte principal é a Wiki The Sims em português, que traz os textos do jogo em PT-BR. O site Legião dos Heróis confirma os sobrenomes Caixão e Quero-Tudo-Que-É-Seu. Antes o site usava os nomes em inglês como se fossem oficiais; agora mostra o nome em PT-BR e, ao lado, o nome original. Os endereços das páginas (familia-goth etc.) continuam os mesmos.
+- **Grafia:** o jogo de 2009 escreve Vladmir; listas de nomes do The Sims 2 trazem Vladimir. Usamos a do The Sims 3.
+- **Traços e desejos** ficam na forma masculina de referência (Bondoso, Cercado pela Família), como nas listas do jogo, para os filtros funcionarem. No jogo, as Sims mulheres aparecem com a forma feminina (Bondosa, Cercada pela Família).
+- **Empregos de meio período** (Gus, Dorie e Jocasta) aparecem só como mercearia e livraria, porque ainda não conferimos os nomes dos cargos em PT-BR.
+- **Sem tradução encontrada:** os nomes em PT-BR dos fantasmas Goth de Moonlight Falls (Samuel, Olivia, Frida) e de Lolita Goth; ficam com o nome em inglês.
 
 ## Não confirmado
 
-- Signos dos Goth e de Bella: as fichas do The Sims 3 não trazem signo
+- Signos dos moradores de Sunset Valley: as fichas do The Sims 3 não trazem signo
   (`signo: null`).
 - Nomes oficiais em PT-BR de: títulos de visto, sinetes, vasos canópicos, oportunidades da carreira, poderes sobrenaturais.
   Todos aparecem como "tradução não oficial".

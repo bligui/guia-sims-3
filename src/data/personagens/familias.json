@@ -1,32 +1,1341 @@
 [
   {
-    "id": "familia-goth",
-    "nome": "Família Goth",
+    "id": "familia-alto",
+    "nome": "Família Alto",
+    "nomeEn": "Alto family",
     "oficial": true,
-    "expansao": ["base"],
+    "expansao": [
+      "base"
+    ],
     "completo": true,
     "cidade": "Sunset Valley",
-    "lote": "13 Skyborough Boulevard: mansão vitoriana ao lado do Cemitério Pleasant Rest, a primeira casa construída na cidade",
-    "fundos": 50000,
-    "resumo": "A família mais tradicional de Sunset Valley, com dinheiro antigo e muito mau humor: dos 6 Sims rabugentos da cidade, 4 têm parentesco com os Goth. No The Sims 3 eles aparecem cerca de 50 anos antes do The Sims 2, e Mortimer ainda é criança.",
-    "moradores": ["gunther-goth", "cornelia-goth", "mortimer-goth"],
+    "lote": "Villa Alto, 20 Summer Hill Court",
+    "fundos": 75000,
+    "resumo": "Dinheiro novo e negócios duvidosos: dizem que os Alto são donos, por baixo dos panos, de quase todo o comércio da cidade. A filha Holly saiu boazinha, para surpresa de todos.",
+    "moradores": [
+      "nick-alto",
+      "vita-alto",
+      "holly-alto"
+    ],
     "arvore": [
-      { "pais": ["Victor Goth", "Gretle Goth"], "filhos": ["gunther-goth", "Frida Goth"] },
-      { "pais": ["Simon Crumplebottom", "Prudence Crumplebottom"], "filhos": ["cornelia-goth", "Agnes Crumplebottom"] },
-      { "pais": ["gunther-goth", "cornelia-goth"], "filhos": ["mortimer-goth"] },
-      { "pais": ["Simis Bachelor", "Jocasta Bachelor"], "filhos": ["bella-bachelor", "Michael Bachelor"] }
+      {
+        "pais": [
+          "nick-alto",
+          "vita-alto"
+        ],
+        "filhos": [
+          "holly-alto"
+        ]
+      }
     ],
     "misterios": [
-      { "titulo": "Onde foi parar Bella?", "texto": "No The Sims 2, Bella Goth some, abduzida e levada a Strangetown. No The Sims 3 ela ainda é criança. Mensagens do futuro em No Futuro sugerem que ela virou imperatriz dos alienígenas, e o túmulo dela fica em Lunar Lakes, mundo vendido à parte na Loja.", "expansao": ["base", "NF", "LOJA"] },
-      { "titulo": "Os Goth fantasmas de Moonlight Falls", "texto": "Em Sobrenatural, uma casa em Moonlight Falls (249 Valley View Drive) abriga Samuel, Olivia e Frida Goth, todos fantasmas, mais a cartomante humana Helen Hall. Frida fugiu de um casamento com um Landgraab. Samuel morreu por causa de uma jujuba mágica; Olivia morreu eletrocutada, num acidente que causou o incêndio que também matou Frida.", "expansao": ["SN"] },
-      { "titulo": "Quem está enterrado na mansão?", "texto": "Lolita Goth tem um túmulo no terreno da mansão de Sunset Valley. Os jogos não explicam quem ela foi.", "expansao": ["base"] },
-      { "titulo": "Rivais de sempre", "texto": "A rivalidade entre Goth, Alto e Landgraab atravessa os mundos. Os Goth começam amigos de Vita Alto. Em Moonlight Falls existem a Biblioteca Gothique e o \"Livro de Feitiços de Lady Ravendancer Goth\".", "expansao": ["base", "SN"] }
+      {
+        "titulo": "Dinheiro novo contra dinheiro antigo",
+        "texto": "Os Alto (dinheiro novo) e os Quero-Tudo-Que-É-Seu (dinheiro antigo) têm as duas famílias mais ricas da cidade, com §75.000 cada, e a mesma rua, Summer Hill Court.",
+        "expansao": [
+          "base"
+        ]
+      }
     ],
     "fontes": [
-      { "titulo": "The Sims Wiki: Goth family", "url": "https://sims.fandom.com/wiki/Goth_family" },
-      { "titulo": "The Sims Wiki: Bella Goth", "url": "https://sims.fandom.com/wiki/Bella_Goth" }
+      {
+        "titulo": "The Sims Wiki: Alto family",
+        "url": "https://sims.fandom.com/wiki/Alto_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
     ],
     "verificacao": "confirmado",
-    "notas": "A linha do tempo entre os jogos é interpretação de fãs, sem confirmação oficial."
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-alvi",
+    "nome": "Família Alvi",
+    "nomeEn": "Alvi family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Esquina da Promessa, 43 Water Lily Lane",
+    "fundos": 600,
+    "resumo": "A família mais pobre da cidade, com §600. O pequeno Miraj tenta fazer o irmão adolescente parar de brigar com o pai.",
+    "moradores": [
+      "iqbal-alvi",
+      "vj-alvi",
+      "miraj-alvi"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "iqbal-alvi"
+        ],
+        "filhos": [
+          "vj-alvi",
+          "miraj-alvi"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Alvi family",
+        "url": "https://sims.fandom.com/wiki/Alvi_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-andrews",
+    "nome": "Família Andrade",
+    "nomeEn": "Andrews family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Missionária Firme, 378 Skyborough Boulevard",
+    "fundos": 1400,
+    "resumo": "Ele é um preguiçoso que vive na frente da TV; ela, uma artista que vive lendo. Mesmo assim, o casamento parece feliz.",
+    "moradores": [
+      "beau-andrews",
+      "victoria-andrews"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "beau-andrews",
+          "victoria-andrews"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Andrews family",
+        "url": "https://sims.fandom.com/wiki/Andrews_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-bunch",
+    "nome": "Família Bunch",
+    "nomeEn": "Bunch family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Pico do Espiar, 16 Maywood Lane",
+    "fundos": 3300,
+    "resumo": "Pai e mãe trabalham fora e tentam dar conta da casa e de quatro filhos. É a família mais difícil da cidade (dificuldade 5).",
+    "moradores": [
+      "jack-bunch",
+      "judy-bunch",
+      "ethan-bunch",
+      "lisa-bunch",
+      "arlo-bunch",
+      "darlene-bunch"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "jack-bunch",
+          "judy-bunch"
+        ],
+        "filhos": [
+          "ethan-bunch",
+          "lisa-bunch",
+          "arlo-bunch",
+          "darlene-bunch"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Bunch family",
+        "url": "https://sims.fandom.com/wiki/Bunch_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-clavell",
+    "nome": "Família Clavell",
+    "nomeEn": "Clavell family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Morada de Victor, 306 Skyborough Boulevard",
+    "fundos": 2800,
+    "resumo": "O filho adulto Xander não sai de casa nem para de festejar. Buster quer que ele vá embora, e Bessie fica no meio.",
+    "moradores": [
+      "buster-clavell",
+      "bessie-clavell",
+      "xander-clavell"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Ransom Clavell",
+          "Jennie Clavell"
+        ],
+        "filhos": [
+          "buster-clavell"
+        ]
+      },
+      {
+        "pais": [
+          "buster-clavell",
+          "bessie-clavell"
+        ],
+        "filhos": [
+          "xander-clavell"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Clavell family",
+        "url": "https://sims.fandom.com/wiki/Clavell_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-frio",
+    "nome": "Família Frio",
+    "nomeEn": "Frio family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Chalé Oceânico, 7 Sun Song Avenue",
+    "fundos": 1200,
+    "resumo": "Dois irmãos frios cada um do seu jeito: Connor por timidez, Jared por maldade.",
+    "moradores": [
+      "connor-frio",
+      "jared-frio"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Pais não revelados"
+        ],
+        "filhos": [
+          "connor-frio",
+          "jared-frio"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Frio family",
+        "url": "https://sims.fandom.com/wiki/Frio_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-hart",
+    "nome": "Família Hart",
+    "nomeEn": "Hart family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Prímula, 303 Skyborough Boulevard",
+    "fundos": 2400,
+    "resumo": "Os pais são um tanto insanos, e a filha Bebe, a única sensata, sente que a vizinhança espera que ela também enlouqueça.",
+    "moradores": [
+      "gus-hart",
+      "dorie-hart",
+      "bebe-hart"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "gus-hart",
+          "dorie-hart"
+        ],
+        "filhos": [
+          "bebe-hart"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Hart family",
+        "url": "https://sims.fandom.com/wiki/Hart_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-jolina",
+    "nome": "Família Jolina",
+    "nomeEn": "Jolina family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Planta B, 91 Landgraab Avenue",
+    "fundos": 1000,
+    "resumo": "Jamie mora sozinha e quer mostrar que beleza e inteligência podem andar juntas.",
+    "moradores": [
+      "jamie-jolina"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "jamie-jolina"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Jolina family",
+        "url": "https://sims.fandom.com/wiki/Jolina_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-keaton",
+    "nome": "Família Keaton",
+    "nomeEn": "Keaton family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Simplesmente Térrea, 86 Landgraab Avenue",
+    "fundos": 4500,
+    "resumo": "Casal esportivo e amante da natureza, à espera do primeiro filho.",
+    "moradores": [
+      "marty-keaton",
+      "justine-keaton"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "marty-keaton",
+          "justine-keaton"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Keaton family",
+        "url": "https://sims.fandom.com/wiki/Keaton_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-kennedy",
+    "nome": "Família Kennedy",
+    "nomeEn": "Kennedy family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Chalé Sem Ralé, 67 Water Lily Lane",
+    "fundos": 1300,
+    "resumo": "Erin é militar, acabou de ser transferida para a cidade e tem medo de não conseguir fazer amigos.",
+    "moradores": [
+      "erin-kennedy"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "erin-kennedy"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Kennedy family",
+        "url": "https://sims.fandom.com/wiki/Kennedy_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-koffi",
+    "nome": "Família Koffi",
+    "nomeEn": "Koffi family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Em La Playa, 433 Sunnyside Boulevard",
+    "fundos": 3500,
+    "resumo": "Gobias é solteiro, bem-intencionado e ainda não encontrou o amor. O texto do jogo sugere que talvez ele prefira os amigos homens.",
+    "moradores": [
+      "gobias-koffi"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Gaylord Koffi"
+        ],
+        "filhos": [
+          "gobias-koffi"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Koffi family",
+        "url": "https://sims.fandom.com/wiki/Koffi_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-roomies",
+    "nome": "Rodovalho",
+    "nomeEn": "Roomies household",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Lofts Cosmopolitas, 260 Sunnyside Boulevard",
+    "fundos": 3050,
+    "resumo": "Cinco jovens adultos bem diferentes dividindo uma casa pequena. Há um morador sem graça que não fala com ninguém e, não se sabe como, tem um quarto só para ele.",
+    "moradores": [
+      "tamara-donner",
+      "emma-hatch",
+      "stiles-mcgraw",
+      "cycl0n3-sw0rd",
+      "blair-wainwright"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "susan-wainwright",
+          "boyd-wainwright"
+        ],
+        "filhos": [
+          "blair-wainwright"
+        ]
+      },
+      {
+        "pais": [
+          "tamara-donner"
+        ],
+        "filhos": []
+      },
+      {
+        "pais": [
+          "emma-hatch"
+        ],
+        "filhos": []
+      },
+      {
+        "pais": [
+          "stiles-mcgraw"
+        ],
+        "filhos": []
+      },
+      {
+        "pais": [
+          "cycl0n3-sw0rd"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Roomies household",
+        "url": "https://sims.fandom.com/wiki/Roomies_household"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-sekemoto",
+    "nome": "Família Sekemoto",
+    "nomeEn": "Sekemoto family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "O Mais Mais, 24 Sim Lane",
+    "fundos": 2550,
+    "resumo": "Yumi acabou de se mudar para ajudar o filho Leighton a criar o pequeno Sam.",
+    "moradores": [
+      "yumi-sekemoto",
+      "leighton-sekemoto",
+      "sam-sekemoto"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "yumi-sekemoto"
+        ],
+        "filhos": [
+          "leighton-sekemoto"
+        ]
+      },
+      {
+        "pais": [
+          "leighton-sekemoto"
+        ],
+        "filhos": [
+          "sam-sekemoto"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Sekemoto family",
+        "url": "https://sims.fandom.com/wiki/Sekemoto_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-single-moms",
+    "nome": "Mães Solteiras",
+    "nomeEn": "Single Moms household",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Asilo do Mundo, 330 Oak Grove Road",
+    "fundos": 3700,
+    "resumo": "Fiona vivia só com a filha River até receber a melhor amiga, Molly, e a filha pequena dela.",
+    "moradores": [
+      "fiona-mcirish",
+      "river-mcirish",
+      "molly-french",
+      "sandi-french"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "fiona-mcirish"
+        ],
+        "filhos": [
+          "river-mcirish"
+        ]
+      },
+      {
+        "pais": [
+          "molly-french"
+        ],
+        "filhos": [
+          "sandi-french"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Single Moms household",
+        "url": "https://sims.fandom.com/wiki/Single_Moms_household"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-steel",
+    "nome": "Família Steel",
+    "nomeEn": "Steel family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Chalé com Jardim, 373 Skyborough Boulevard",
+    "fundos": 1000,
+    "resumo": "Christopher sempre teve sorte e já está entediado. Agora começa do zero numa cidade nova, sem emprego nem amigos.",
+    "moradores": [
+      "christopher-steel"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "christopher-steel"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Steel family",
+        "url": "https://sims.fandom.com/wiki/Steel_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-ursine",
+    "nome": "Família Ursine",
+    "nomeEn": "Ursine family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Vitoriana a Beira-Mar, 5 Sun Song Avenue",
+    "fundos": 1500,
+    "resumo": "Claire é uma pescadora reclusa que espera que ninguém repare na barriga crescendo.",
+    "moradores": [
+      "claire-ursine"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "claire-ursine"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [
+      {
+        "titulo": "Quem é o pai?",
+        "texto": "O texto da família só diz que Claire espera que ninguém note a barriga. A wiki em inglês aponta Jared Frio, que mora na casa ao lado e tem um romance com ela.",
+        "expansao": [
+          "base"
+        ]
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Ursine family",
+        "url": "https://sims.fandom.com/wiki/Ursine_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-wainwright",
+    "nome": "Família Wainwright",
+    "nomeEn": "Wainwright family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Minicasa, 53 Maywood Lane",
+    "fundos": 2900,
+    "resumo": "Casal fanático por tecnologia. A filha Blair saiu de casa, e eles já pensam no que fazer com o quarto dela.",
+    "moradores": [
+      "susan-wainwright",
+      "boyd-wainwright"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "susan-wainwright",
+          "boyd-wainwright"
+        ],
+        "filhos": [
+          "blair-wainwright"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Wainwright family",
+        "url": "https://sims.fandom.com/wiki/Wainwright_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-wan-goddard",
+    "nome": "Família Wan-Goddard",
+    "nomeEn": "Wan-Goddard family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Raio de Sol, 1 Sun Song Avenue",
+    "fundos": 2100,
+    "resumo": "Noivos que amam festa, praia e música. Resta saber se o estilo de vida aguenta.",
+    "moradores": [
+      "pauline-wan",
+      "hank-goddard"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "pauline-wan"
+        ],
+        "filhos": []
+      },
+      {
+        "pais": [
+          "hank-goddard"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Wan-Goddard family",
+        "url": "https://sims.fandom.com/wiki/Wan-Goddard_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-wolff",
+    "nome": "Família Wolff",
+    "nomeEn": "Wolff family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Casarão Solitude, 500 Sunnyside Boulevard",
+    "fundos": 25000,
+    "resumo": "Recém-casados com um problema: Morgana ama arte e quer filhos, e Thornton detesta as duas coisas.",
+    "moradores": [
+      "thornton-wolff",
+      "morgana-wolff"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "thornton-wolff",
+          "morgana-wolff"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Wolff family",
+        "url": "https://sims.fandom.com/wiki/Wolff_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-working-friends",
+    "nome": "Amigas que Trabalham",
+    "nomeEn": "Working Friends household",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Lofts Metropolitanos, 270 Sunnyside Boulevard",
+    "fundos": 2850,
+    "resumo": "Quatro amigas dividindo a casa: Madison e Monika são inseparáveis, Tori quer entrar no grupo e Ayesha não liga para nada disso.",
+    "moradores": [
+      "madison-vanwatson",
+      "monika-morris",
+      "tori-kimura",
+      "ayesha-ansari"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "madison-vanwatson"
+        ],
+        "filhos": []
+      },
+      {
+        "pais": [
+          "monika-morris"
+        ],
+        "filhos": []
+      },
+      {
+        "pais": [
+          "tori-kimura"
+        ],
+        "filhos": []
+      },
+      {
+        "pais": [
+          "ayesha-ansari"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Working Friends household",
+        "url": "https://sims.fandom.com/wiki/Working_Friends_household"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-bachelor",
+    "nome": "Família Solteirus",
+    "nomeEn": "Bachelor family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Verde Que Te Quero Verde, 12 Sim Lane",
+    "fundos": 3100,
+    "resumo": "Família unida e certinha, comandada por Simis. A filha Laura é a futura Laura Caixão (Bella Goth no original).",
+    "moradores": [
+      "simis-bachelor",
+      "jocasta-bachelor",
+      "michael-bachelor",
+      "bella-bachelor"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Milton Solteirus",
+          "Enriqueta Solteirus"
+        ],
+        "filhos": [
+          "simis-bachelor"
+        ]
+      },
+      {
+        "pais": [
+          "simis-bachelor",
+          "jocasta-bachelor"
+        ],
+        "filhos": [
+          "michael-bachelor",
+          "bella-bachelor"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Bachelor family",
+        "url": "https://sims.fandom.com/wiki/Bachelor_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-crumplebottom",
+    "nome": "Família Rugabaixa",
+    "nomeEn": "Crumplebottom family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Lua de Agosto, 230 Redwood Parkway",
+    "fundos": 20000,
+    "resumo": "Agnes ficou viúva na lua de mel. Entre a amargura dela e o fantasma do marido, poucos Sims têm coragem de tentar conquistá-la.",
+    "moradores": [
+      "agnes-crumplebottom"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Simão Rugabaixa",
+          "Prudência Rugabaixa"
+        ],
+        "filhos": [
+          "agnes-crumplebottom",
+          "cornelia-goth"
+        ]
+      },
+      {
+        "pais": [
+          "agnes-crumplebottom",
+          "Erik Darling"
+        ],
+        "filhos": []
+      }
+    ],
+    "misterios": [
+      {
+        "titulo": "O fantasma da lua de mel",
+        "texto": "Erik Darling morreu afogado na lua de mel com Agnes, e o fantasma dele assusta quem tenta cortejar a viúva. O túmulo dele fica no lote da família.",
+        "expansao": [
+          "base"
+        ]
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Crumplebottom family",
+        "url": "https://sims.fandom.com/wiki/Crumplebottom_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-goth",
+    "nome": "Família Caixão",
+    "nomeEn": "Goth family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Mansão Caixão, 13 Skyborough Boulevard: mansão vitoriana ao lado do Cemitério Pleasant Rest, a primeira casa construída na cidade",
+    "fundos": 50000,
+    "resumo": "A família mais tradicional de Sunset Valley, com dinheiro antigo e muito mau humor: dos 6 Sims rabugentos da cidade, 4 são parentes dos Caixão. No jogo em inglês eles se chamam Goth. No The Sims 3 aparecem cerca de 50 anos antes do The Sims 2, e Vladmir (Mortimer no original) ainda é criança.",
+    "moradores": [
+      "gunther-goth",
+      "cornelia-goth",
+      "mortimer-goth"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Victor Caixão",
+          "Greta Caixão"
+        ],
+        "filhos": [
+          "gunther-goth",
+          "Frida Caixão"
+        ]
+      },
+      {
+        "pais": [
+          "Simão Rugabaixa",
+          "Prudência Rugabaixa"
+        ],
+        "filhos": [
+          "cornelia-goth",
+          "agnes-crumplebottom"
+        ]
+      },
+      {
+        "pais": [
+          "gunther-goth",
+          "cornelia-goth"
+        ],
+        "filhos": [
+          "mortimer-goth"
+        ]
+      },
+      {
+        "pais": [
+          "simis-bachelor",
+          "jocasta-bachelor"
+        ],
+        "filhos": [
+          "bella-bachelor",
+          "michael-bachelor"
+        ]
+      }
+    ],
+    "misterios": [
+      {
+        "titulo": "Onde foi parar Laura?",
+        "texto": "No The Sims 2, Laura Caixão (Bella Goth no original) desaparece, abduzida e levada a Strangetown. No The Sims 3 ela ainda é criança e se chama Laura Solteirus. Mensagens do futuro em No Futuro sugerem que ela virou imperatriz dos alienígenas, e o túmulo dela fica em Lunar Lakes, mundo vendido à parte na Loja.",
+        "expansao": [
+          "base",
+          "NF",
+          "LOJA"
+        ]
+      },
+      {
+        "titulo": "Os Goth fantasmas de Moonlight Falls",
+        "texto": "Em Sobrenatural, uma casa em Moonlight Falls (249 Valley View Drive) abriga Samuel, Olivia e Frida Goth (nomes do jogo em inglês; não achamos a versão em PT-BR) (nomes do jogo em inglês; não achamos a versão em PT-BR), todos fantasmas, mais a cartomante humana Helen Hall. Frida fugiu de um casamento com um Landgraab. Samuel morreu por causa de uma jujuba mágica; Olivia morreu eletrocutada, num acidente que causou o incêndio que também matou Frida.",
+        "expansao": [
+          "SN"
+        ]
+      },
+      {
+        "titulo": "Quem está enterrado na mansão?",
+        "texto": "Lolita Goth tem um túmulo no terreno da mansão de Sunset Valley. Os jogos não explicam quem ela foi.",
+        "expansao": [
+          "base"
+        ]
+      },
+      {
+        "titulo": "Rivais de sempre",
+        "texto": "A rivalidade entre Caixão, Alto e Quero-Tudo-Que-É-Seu atravessa os mundos. Os Caixão começam amigos de Vita Alto. Em Moonlight Falls existem a Biblioteca Gothique e o \"Livro de Feitiços de Lady Ravendancer Goth\".",
+        "expansao": [
+          "base",
+          "SN"
+        ]
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Goth family",
+        "url": "https://sims.fandom.com/wiki/Goth_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "A linha do tempo entre os jogos é interpretação de fãs, sem confirmação oficial. Nomes em PT-BR conferidos na Wiki The Sims em português e no site Legião dos Heróis."
+  },
+  {
+    "id": "familia-landgraab",
+    "nome": "Família Quero-Tudo-Que-É-Seu",
+    "nomeEn": "Landgraab family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Mansão Quero-Tudo-Que-É-Seu, 10 Summer Hill Court",
+    "fundos": 75000,
+    "resumo": "O dinheiro antigo da cidade: a família de Nanci praticamente fundou Sunset Valley, e foi Godofredo quem adotou o sobrenome dela. O filho Malcolm vai puxar ao pai médico ou à mãe magnata?",
+    "moradores": [
+      "geoffrey-landgraab",
+      "nancy-landgraab",
+      "malcolm-landgraab"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Chester Quero-Tudo-Que-É-Seu",
+          "Queenie Quero-Tudo-Que-É-Seu"
+        ],
+        "filhos": [
+          "nancy-landgraab"
+        ]
+      },
+      {
+        "pais": [
+          "geoffrey-landgraab",
+          "nancy-landgraab"
+        ],
+        "filhos": [
+          "malcolm-landgraab"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Landgraab family",
+        "url": "https://sims.fandom.com/wiki/Landgraab_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
+  },
+  {
+    "id": "familia-langerak",
+    "nome": "Família Langerak",
+    "nomeEn": "Langerak family",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "completo": true,
+    "cidade": "Sunset Valley",
+    "lote": "Delícia dos Ladrilhos, 14 Sierra Tango Street",
+    "fundos": 3400,
+    "resumo": "A mãe trabalha o dia todo e a pequena Catarina limpa a bagunça do pai e do irmão. Agora chegou a tia Zelda, com um monte de plantas quase mortas.",
+    "moradores": [
+      "dustin-langerak",
+      "iliana-langerak",
+      "parker-langerak",
+      "kaylynn-langerak",
+      "zelda-mae"
+    ],
+    "arvore": [
+      {
+        "pais": [
+          "Pais não revelados"
+        ],
+        "filhos": [
+          "iliana-langerak",
+          "zelda-mae"
+        ]
+      },
+      {
+        "pais": [
+          "dustin-langerak",
+          "iliana-langerak"
+        ],
+        "filhos": [
+          "parker-langerak",
+          "kaylynn-langerak"
+        ]
+      }
+    ],
+    "misterios": [],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Langerak family",
+        "url": "https://sims.fandom.com/wiki/Langerak_family"
+      },
+      {
+        "titulo": "The Sims Wiki: Sunset Valley",
+        "url": "https://sims.fandom.com/wiki/Sunset_Valley"
+      },
+      {
+        "titulo": "Wiki The Sims (PT-BR): Sunset Valley",
+        "url": "https://sims.fandom.com/pt-br/wiki/Sunset_Valley"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "Nome da casa, fundos e moradores conferidos na lista de Sunset Valley das duas wikis (inglês e português)."
   }
 ]

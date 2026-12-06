@@ -42,13 +42,14 @@ const estados = uniq(pessoas.map((p) => p.data.estadoDeVida.replace(/a$/, 'o')))
   </div>
   <div class="grade">
     {pessoas.map((p) => (
-      <a class="cartao" href={url(`personagens/${p.data.familia === 'familia-goth' ? 'familia-goth' : p.data.familia}`) + `#${p.id}`}
+      <a class="cartao" href={url(`personagens/${p.data.familia}`) + `#${p.id}`}
         data-exp={p.data.expansao.join(' ')}
         data-cidade={p.data.cidade} data-tracos={p.data.tracos.join('|')} data-faixa={p.data.faixaEtaria ?? ''} data-estado={p.data.estadoDeVida.replace(/a$/, 'o')}
         style="display:flex;gap:.9rem;align-items:center">
         <Avatar nome={p.data.nome} imagem={p.data.imagem} classe="foto-ficha" />
         <div>
           <h3 style="margin:0">{p.data.nome}</h3>
+          {p.data.nomeEn && p.data.nomeEn !== p.data.nome && <span class="muted" style="font-size:.85rem;display:block">{p.data.nomeEn} no original</span>}
           <span class="muted" style="font-size:.9rem">{p.data.faixaEtaria ? FAIXAS[p.data.faixaEtaria] : ''} · {p.data.cidade}</span>
           <div class="pilulas" style="margin-top:.4rem">{p.data.tracos.slice(0, 3).map((t) => <span class="pilula">{t}</span>)}</div>
           <span class="muted" style="font-size:.85rem">{nomeFamilia.get(p.data.familia) ?? 'Família ' + p.data.familia.replace('familia-', '')}</span>
