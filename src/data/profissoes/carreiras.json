@@ -523,5 +523,3394 @@
         "porque": "Compra o diploma de Belas Artes com nota B sem ir à faculdade: começa no nível 3 com +75% de salário."
       }
     ]
+  },
+  {
+    "id": "comercial",
+    "nome": "Carreira Comercial",
+    "nomeEn": "Business",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Escritório",
+    "resumo": "A única carreira do jogo base que não pede habilidade nenhuma. O que conta é ir de bom humor, se dar bem com o chefe e os colegas e, a partir do nível 6, fazer reuniões. Horário comercial, de segunda a sexta, que vai encurtando perto do topo.",
+    "habilidades": [
+      "Nenhuma"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Mensageiro / Mensageira",
+        "nomeEn": "Coffee Courier",
+        "oficial": true,
+        "salarioHora": 27,
+        "bonus": null,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ],
+        "beneficio": "Pregar peças nos colegas de trabalho"
+      },
+      {
+        "nivel": 2,
+        "nome": "Arquivista",
+        "nomeEn": "Filing Clerk",
+        "oficial": true,
+        "salarioHora": 35,
+        "bonus": 324,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Processador de Relatórios / Processadora de Relatórios",
+        "nomeEn": "Report Processor",
+        "oficial": true,
+        "salarioHora": 46,
+        "bonus": 420,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Robô Corporativo",
+        "nomeEn": "Corporate Drone",
+        "oficial": true,
+        "salarioHora": 59,
+        "bonus": 552,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Chefe de Departamento",
+        "nomeEn": "Department Head",
+        "oficial": true,
+        "salarioHora": 76,
+        "bonus": 708,
+        "horario": "8h–15h",
+        "horarioBridgeport": "13h–19h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ]
+      },
+      {
+        "nivel": 6,
+        "nome": "Gerente de Divisão",
+        "nomeEn": "Division Manager",
+        "oficial": true,
+        "salarioHora": 99,
+        "bonus": 912,
+        "horario": "8h–15h",
+        "horarioBridgeport": "13h–19h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas",
+          "Fazer reuniões"
+        ],
+        "beneficio": "Reuniões: entre 8h e 18h, cada uma dura 1h30 e rende §750"
+      },
+      {
+        "nivel": 7,
+        "nome": "Vice-Presidente",
+        "nomeEn": "Vice President",
+        "oficial": true,
+        "salarioHora": 128,
+        "bonus": 1188,
+        "horario": "8h–15h",
+        "horarioBridgeport": "13h–19h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas",
+          "Fazer reuniões"
+        ]
+      },
+      {
+        "nivel": 8,
+        "nome": "CEO (Chief Executive Officer)",
+        "nomeEn": "CEO",
+        "oficial": true,
+        "salarioHora": 239,
+        "bonus": 1536,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas",
+          "Fazer reuniões"
+        ],
+        "beneficio": "Limusine: vira o veículo padrão"
+      },
+      {
+        "nivel": 9,
+        "nome": "Presidente do Conselho",
+        "nomeEn": "Chairman of the Board",
+        "oficial": true,
+        "salarioHora": 287,
+        "bonus": 2868,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com os colegas",
+          "Fazer reuniões"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Grande Executivo / Grande Executiva",
+        "nomeEn": "Power Broker",
+        "oficial": true,
+        "salarioHora": 316,
+        "bonus": 3444,
+        "horario": "8h–11h",
+        "horarioBridgeport": "13h–16h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui"
+        ],
+        "requisitos": [
+          "Bom humor",
+          "Relacionamento com os colegas",
+          "Fazer reuniões"
+        ],
+        "beneficio": "Reuniões pela cidade: pode fazer reuniões em vários estabelecimentos"
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Pregar peças nos colegas de trabalho",
+        "nivel": "1",
+        "efeito": "Pregar peças nos colegas de trabalho.",
+        "oficial": false
+      },
+      {
+        "titulo": "Reuniões",
+        "nivel": "6",
+        "efeito": "Entre 8h e 18h, cada uma dura 1h30 e rende §750.",
+        "oficial": false
+      },
+      {
+        "titulo": "Limusine",
+        "nivel": "8",
+        "efeito": "Vira o veículo padrão.",
+        "oficial": false
+      },
+      {
+        "titulo": "Reuniões pela cidade",
+        "nivel": "10",
+        "efeito": "Pode fazer reuniões em vários estabelecimentos.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "CEO de uma Megacorporação",
+        "nomeEn": "CEO of a Mega-Corporation",
+        "oficial": true,
+        "meta": "Chegar a CEO (nível 8). A wiki PT diz nível 10.",
+        "pontos": 27500
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Bajulador",
+        "porque": "Ganha relacionamento com o chefe e os colegas mais rápido, que é o que esta carreira cobra."
+      },
+      {
+        "traco": "Carismático",
+        "porque": "Conversas rendem mais, bom para chefe e colegas."
+      },
+      {
+        "traco": "Viciado em Trabalho",
+        "porque": "Fica feliz trabalhando e aguenta bem o ritmo."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      }
+    ],
+    "dicas": [
+      "Escolha o tom \"Puxar o Saco do Chefe\" no começo e \"Conversar no Bebedouro\" quando os colegas começarem a contar.",
+      "Pegadinha bem-sucedida com o chefe sobe o desempenho; se falhar, cai.",
+      "No topo o expediente é de só 3 horas, três dias por semana."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Business (career)",
+        "url": "https://sims.fandom.com/wiki/Business_(career)"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Comercial",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Comercial"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Business Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/business-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Salários do nível 2 ao 10: o guia do Carl dá valores cerca de §15/hora maiores (por exemplo §45 no nível 2 e §331 no topo); as duas wikis concordam entre si e o site segue as wikis. Desejo duradouro: a wiki EN diz \"virar CEO\" (nível 8); a wiki PT, nível 10.",
+    "notas": "No The Sims 3 em português a carreira se chama Comercial (a wiki PT confirma que substitui a antiga Negócios)."
+  },
+  {
+    "id": "crime",
+    "nome": "Carreira Criminosa",
+    "nomeEn": "Criminal",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Armazém Abandonado",
+    "resumo": "Carreira do crime organizado, que pede Atlética e boa relação com os cúmplices. Começa de dia e logo passa para a madrugada. No nível 7 escolhe-se entre o ramo Maligno (chefe, Lógica, aura vermelha no topo) e o ramo Ladrão (cúmplices, invasão de casas e objetos roubados).",
+    "habilidades": [
+      "Atlética",
+      "Lógica (só no ramo Maligno)"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Isca",
+        "nomeEn": "Decoy",
+        "oficial": true,
+        "salarioHora": 17,
+        "bonus": null,
+        "horario": "10h–16h",
+        "horarioBridgeport": "13h–18h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Batedor de Carteira / Batedora de Carteira",
+        "nomeEn": "Cutpurse",
+        "oficial": true,
+        "salarioHora": 24,
+        "bonus": 204,
+        "horario": "10h–16h",
+        "horarioBridgeport": "13h–18h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Brutamontes",
+        "nomeEn": "Thug",
+        "oficial": true,
+        "salarioHora": 32,
+        "bonus": 288,
+        "horario": "21h–3h",
+        "horarioBridgeport": "23h–4h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 6",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Piloto de Fuga",
+        "nomeEn": "Getaway Driver",
+        "oficial": true,
+        "salarioHora": 40,
+        "bonus": 384,
+        "horario": "21h–3h",
+        "horarioBridgeport": "23h–4h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 7",
+          "Bom humor",
+          "Relacionamento com os cúmplices"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Transportador / Transportadora",
+        "nomeEn": "Bagman/Bagwoman",
+        "oficial": true,
+        "salarioHora": 52,
+        "bonus": 480,
+        "horario": "21h–3h",
+        "horarioBridgeport": "23h–4h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 8",
+          "Bom humor",
+          "Relacionamento com os cúmplices"
+        ]
+      },
+      {
+        "nivel": 6,
+        "nome": "Vigarista",
+        "nomeEn": "Con Artist",
+        "oficial": true,
+        "salarioHora": 63,
+        "bonus": 624,
+        "horario": "21h–3h",
+        "horarioBridgeport": "23h–4h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 9",
+          "Bom humor",
+          "Relacionamento com os cúmplices"
+        ]
+      }
+    ],
+    "ramos": [
+      {
+        "id": "maligno",
+        "nome": "Maligno",
+        "oficial": true,
+        "aPartirDo": 7,
+        "resumo": "Trabalha para o chefe do crime e passa a precisar de Lógica. No topo, o Sim brilha em vermelho e assusta os bonzinhos.",
+        "diferencas": [
+          "Fator de desempenho: relacionamento com o chefe",
+          "Pede Lógica a partir do nível 8",
+          "Imperador do Mal ganha a aura vermelha"
+        ],
+        "niveis": [
+          {
+            "nivel": 7,
+            "nome": "Servo Maligno / Serva Maligna",
+            "nomeEn": "Henchman",
+            "oficial": true,
+            "salarioHora": 109,
+            "bonus": 756,
+            "horario": "21h–3h",
+            "horarioBridgeport": "0h–5h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qua",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 9",
+              "Bom humor",
+              "Relacionamento com o chefe"
+            ]
+          },
+          {
+            "nivel": 8,
+            "nome": "Parceiro Maligno / Parceira Maligna",
+            "nomeEn": "Evil Sidekick",
+            "oficial": true,
+            "salarioHora": 142,
+            "bonus": 1308,
+            "horario": "21h–3h",
+            "horarioBridgeport": "0h–5h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 10",
+              "Lógica 4",
+              "Bom humor",
+              "Relacionamento com o chefe"
+            ],
+            "beneficio": "Objetos do trabalho: pode trazer enfeites baratos para casa"
+          },
+          {
+            "nivel": 9,
+            "nome": "Supervilão / Supervilã",
+            "nomeEn": "Super Villain",
+            "oficial": true,
+            "salarioHora": 240,
+            "bonus": 1704,
+            "horario": "21h–2h",
+            "horarioBridgeport": "0h–5h",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 10",
+              "Lógica 6",
+              "Bom humor",
+              "Relacionamento com o chefe"
+            ]
+          },
+          {
+            "nivel": 10,
+            "nome": "Imperador do Mal / Imperadora do Mal",
+            "nomeEn": "Emperor of Evil",
+            "oficial": true,
+            "salarioHora": 420,
+            "bonus": 2880,
+            "horario": "21h–2h",
+            "horarioBridgeport": "0h–5h",
+            "dias": [
+              "seg",
+              "ter",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 10",
+              "Lógica 10",
+              "Bom humor"
+            ],
+            "beneficio": "Aura vermelha: Sims Bondosos, Amigáveis e Familiares (e policiais) sentem nojo, os Covardes, Perdedores e Neuróticos fogem, e os Malignos, Mal-Intencionados, Insanos e colegas de crime vibram. Também traz enfeites caros do trabalho"
+          }
+        ]
+      },
+      {
+        "id": "ladrao",
+        "nome": "Ladrão",
+        "oficial": true,
+        "aPartirDo": 7,
+        "resumo": "Continua dependendo dos cúmplices e só de Atlética. Ganha o traço oculto de arrombador e traz obras de arte e enfeites roubados.",
+        "diferencas": [
+          "Fator de desempenho: relacionamento com os cúmplices",
+          "Só Atlética, sem Lógica",
+          "Paga mais no topo (§525/hora)"
+        ],
+        "niveis": [
+          {
+            "nivel": 7,
+            "nome": "Arrombador de Cofres / Arrombadora de Cofres",
+            "nomeEn": "Safecracker",
+            "oficial": true,
+            "salarioHora": 96,
+            "bonus": 756,
+            "horario": "21h–2h",
+            "horarioBridgeport": "1h–6h",
+            "dias": [
+              "dom",
+              "seg",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Atlética 9",
+              "Bom humor",
+              "Relacionamento com os cúmplices"
+            ],
+            "beneficio": "Traço oculto de arrombador: invade casas e anda de forma furtiva"
+          },
+          {
+            "nivel": 8,
+            "nome": "Ladrão de Bancos / Ladra de Bancos",
+            "nomeEn": "Bank Robber",
+            "oficial": true,
+            "salarioHora": 122,
+            "bonus": 1152,
+            "horario": "21h–2h",
+            "horarioBridgeport": "1h–6h",
+            "dias": [
+              "dom",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Atlética 10",
+              "Bom humor",
+              "Relacionamento com os cúmplices"
+            ],
+            "beneficio": "Obra de arte: ganha uma obra de arte na promoção e pode trazer enfeites baratos do trabalho"
+          },
+          {
+            "nivel": 9,
+            "nome": "Arrombador Mestre / Arrombadora Mestre",
+            "nomeEn": "Cat Burglar",
+            "oficial": true,
+            "salarioHora": 225,
+            "bonus": 1464,
+            "horario": "21h–1h",
+            "horarioBridgeport": "0h–4h",
+            "dias": [
+              "dom",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Atlética 10",
+              "Bom humor",
+              "Relacionamento com os cúmplices"
+            ],
+            "beneficio": "Limusine: ganha outra obra de arte, passa a andar de limusine e traz enfeites de preço médio"
+          },
+          {
+            "nivel": 10,
+            "nome": "Grande Ladrão / Grande Ladra",
+            "nomeEn": "Master Thief",
+            "oficial": true,
+            "salarioHora": 525,
+            "bonus": 2700,
+            "horario": "21h–1h",
+            "horarioBridgeport": "0h–4h",
+            "dias": [
+              "dom",
+              "ter",
+              "sex",
+              "sab"
+            ],
+            "requisitos": [
+              "Atlética 10",
+              "Bom humor",
+              "Relacionamento com os cúmplices"
+            ],
+            "beneficio": "Estátua dourada: dá o humor \"Eu Sou o Maior\" quando o Sim olha para ela. Também traz enfeites caros"
+          }
+        ]
+      }
+    ],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Objetos do trabalho",
+        "nivel": "Maligno 8",
+        "efeito": "Pode trazer enfeites baratos para casa.",
+        "oficial": false
+      },
+      {
+        "titulo": "Aura vermelha",
+        "nivel": "Maligno 10",
+        "efeito": "Sims Bondosos, Amigáveis e Familiares (e policiais) sentem nojo, os Covardes, Perdedores e Neuróticos fogem, e os Malignos, Mal-Intencionados, Insanos e colegas de crime vibram. Também traz enfeites caros do trabalho.",
+        "oficial": false
+      },
+      {
+        "titulo": "Traço oculto de arrombador",
+        "nivel": "Ladrão 7",
+        "efeito": "Invade casas e anda de forma furtiva.",
+        "oficial": false
+      },
+      {
+        "titulo": "Obra de arte",
+        "nivel": "Ladrão 8",
+        "efeito": "Ganha uma obra de arte na promoção e pode trazer enfeites baratos do trabalho.",
+        "oficial": false
+      },
+      {
+        "titulo": "Limusine",
+        "nivel": "Ladrão 9",
+        "efeito": "Ganha outra obra de arte, passa a andar de limusine e traz enfeites de preço médio.",
+        "oficial": false
+      },
+      {
+        "titulo": "Estátua dourada",
+        "nivel": "Ladrão 10",
+        "efeito": "Dá o humor \"Eu Sou o Maior\" quando o Sim olha para ela. Também traz enfeites caros.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "O Imperador do Mal",
+        "nomeEn": "The Emperor of Evil",
+        "oficial": true,
+        "meta": "Chegar ao nível 10 do ramo Maligno.",
+        "pontos": 32500
+      },
+      {
+        "nome": "Tornar-se Grande Ladrão",
+        "nomeEn": "Become a Master Thief",
+        "oficial": true,
+        "meta": "Chegar ao nível 10 do ramo Ladrão.",
+        "pontos": 32500
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Esportivo",
+        "porque": "Treina Atlética mais rápido, a habilidade principal da carreira."
+      },
+      {
+        "traco": "Maligno",
+        "porque": "Combina com o ramo Maligno e com o clima do armazém."
+      },
+      {
+        "traco": "Cleptomaníaco",
+        "porque": "Combina com o ramo Ladrão."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Atlética e Lógica sobem mais rápido."
+      }
+    ],
+    "dicas": [
+      "Treine Atlética na esteira ou correndo antes de entrar: o nível 1 já espera Atlética 3.",
+      "No nível 6 decida o ramo: Maligno pede Lógica e o chefe; Ladrão pede só Atlética e os cúmplices.",
+      "Sims na carreira não são assaltados.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Criminal",
+        "url": "https://sims.fandom.com/wiki/Criminal"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Criminal",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Criminal"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Criminal Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/criminal-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Bônus dos níveis 8, 9 e 10 do ramo Maligno: §1.308, §1.704 e §2.880 (wiki EN) × §1.152, §1.464 e §2.700 (wiki PT). Salário no topo: o Carl dá §418 (Imperador do Mal) e §565 (Grande Ladrão); as duas wikis dão §420 e §525. A estátua do Grande Ladrão é uma raposa dourada na wiki EN e um lobo na wiki PT."
+  },
+  {
+    "id": "culinaria",
+    "nome": "Carreira Culinária",
+    "nomeEn": "Culinary",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Restaurante (Bistrô)",
+    "resumo": "Para quem gosta de cozinhar: pede Culinária e, a partir do nível 3, boa relação com o chefe e os colegas. Trabalha à tarde e à noite, inclusive no fim de semana. Os cargos altos dão desconto nos restaurantes e uma geladeira especial no topo.",
+    "habilidades": [
+      "Culinária"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Ajudante de Cozinha",
+        "nomeEn": "Kitchen Scullion",
+        "oficial": true,
+        "salarioHora": 25,
+        "bonus": null,
+        "horario": "15h–21h",
+        "horarioBridgeport": "15h–20h",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Auxiliar de Temperos",
+        "nomeEn": "Spice Runner",
+        "oficial": true,
+        "salarioHora": 32,
+        "bonus": 300,
+        "horario": "15h–21h",
+        "horarioBridgeport": "15h–20h",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Cortador de Vegetais / Cortadora de Vegetais",
+        "nomeEn": "Vegetable Slicer",
+        "oficial": true,
+        "salarioHora": 39,
+        "bonus": 384,
+        "horario": "15h–21h",
+        "horarioBridgeport": "15h–20h",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 6",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Provador de Ingredientes / Provadora de Ingredientes",
+        "nomeEn": "Ingredient Taster",
+        "oficial": true,
+        "salarioHora": 57,
+        "bonus": 468,
+        "horario": "15h–21h",
+        "horarioBridgeport": "15h–20h",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 7",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ],
+        "beneficio": "Comida grátis: de vez em quando traz comida do trabalho"
+      },
+      {
+        "nivel": 5,
+        "nome": "Cozinheiro / Cozinheira",
+        "nomeEn": "Line Cook",
+        "oficial": true,
+        "salarioHora": 84,
+        "bonus": 600,
+        "horario": "15h–20h30",
+        "horarioBridgeport": "15h–19h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 8",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ]
+      },
+      {
+        "nivel": 6,
+        "nome": "Chef Doceiro / Chef Doceira",
+        "nomeEn": "Pastry Chef",
+        "oficial": true,
+        "salarioHora": 108,
+        "bonus": 1281,
+        "horario": "15h–20h30",
+        "horarioBridgeport": "15h–19h30",
+        "dias": [
+          "dom",
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 9",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ],
+        "beneficio": "Processador de alimentos"
+      },
+      {
+        "nivel": 7,
+        "nome": "Subchef de Cozinha",
+        "nomeEn": "Sous Chef",
+        "oficial": true,
+        "salarioHora": 124,
+        "bonus": null,
+        "horario": "15h–20h30",
+        "horarioBridgeport": "15h–19h30",
+        "dias": [
+          "dom",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 9",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ],
+        "beneficio": "Desconto: no restaurante onde trabalha"
+      },
+      {
+        "nivel": 8,
+        "nome": "Chef Executivo",
+        "nomeEn": "Executive Chef",
+        "oficial": true,
+        "salarioHora": 150,
+        "bonus": null,
+        "horario": "15h–20h",
+        "horarioBridgeport": "15h–19h",
+        "dias": [
+          "dom",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 10",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ],
+        "beneficio": "Desconto em todos os restaurantes"
+      },
+      {
+        "nivel": 9,
+        "nome": "Chef de Cozinha",
+        "nomeEn": "Chef de Cuisine",
+        "oficial": true,
+        "salarioHora": 201,
+        "bonus": null,
+        "horario": "15h–20h",
+        "horarioBridgeport": "15h–19h",
+        "dias": [
+          "dom",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 10",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Relacionamento com os colegas"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Chef Cinco Estrelas",
+        "nomeEn": "Five-Star Chef",
+        "oficial": true,
+        "salarioHora": 350,
+        "bonus": null,
+        "horario": "15h–19h",
+        "horarioBridgeport": "15h–18h30",
+        "dias": [
+          "dom",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Culinária 10",
+          "Bom humor",
+          "Relacionamento com os colegas"
+        ],
+        "beneficio": "Geladeira especial: a MinusOne Kelvin"
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Comida grátis",
+        "nivel": "4",
+        "efeito": "De vez em quando traz comida do trabalho.",
+        "oficial": false
+      },
+      {
+        "titulo": "Processador de alimentos",
+        "nivel": "6",
+        "efeito": "Processador de alimentos.",
+        "oficial": false
+      },
+      {
+        "titulo": "Desconto",
+        "nivel": "7",
+        "efeito": "No restaurante onde trabalha.",
+        "oficial": false
+      },
+      {
+        "titulo": "Desconto em todos os restaurantes",
+        "nivel": "8",
+        "efeito": "Desconto em todos os restaurantes.",
+        "oficial": false
+      },
+      {
+        "titulo": "Geladeira especial",
+        "nivel": "10",
+        "efeito": "A MinusOne Kelvin.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "O Célebre Chef Cinco Estrelas",
+        "nomeEn": "Celebrated Five-Star Chef",
+        "oficial": true,
+        "meta": "Chegar ao nível 10.",
+        "pontos": 30000
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Viciado em Trabalho",
+        "porque": "Aguenta bem os fins de semana na cozinha."
+      },
+      {
+        "traco": "Bajulador",
+        "porque": "Ajuda com o chefe e os colegas, que contam a partir do nível 3."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Culinária sobe mais rápido."
+      }
+    ],
+    "dicas": [
+      "Cozinhar em casa todo dia treina Culinária de graça; aprenda receitas novas na livraria.",
+      "Os bônus dos níveis 7 a 10 não aparecem em nenhuma das fontes.",
+      "Nos níveis 9 e 10 só se trabalha três dias por semana (domingo, sexta e sábado).",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Culinary",
+        "url": "https://sims.fandom.com/wiki/Culinary"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Culinária",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Culin%C3%A1ria"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Culinary Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/culinary-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Salário do nível 4: §47 (wiki EN) × §57 (wiki PT e Carl); o site usa §57. Nível 9: §201 (wiki EN), §231 (wiki PT), §210 (Carl); o site mostra §201. Dias do nível 9: o Carl fala em segunda a quinta; a wiki EN, em domingo, sexta e sábado, como o nível 10."
+  },
+  {
+    "id": "jornalismo",
+    "nome": "Carreira Jornalismo",
+    "nomeEn": "Journalism",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Escritório",
+    "resumo": "Carreira de escrita: pede Escrita e, a partir do nível 5, Carisma. Desde o nível 3 o desempenho depende de entrevistar Sims e escrever matérias e resenhas. Horário de manhã, quatro ou cinco dias por semana.",
+    "habilidades": [
+      "Escrita",
+      "Carisma"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Entregador de Jornais / Entregadora de Jornais",
+        "nomeEn": "Paper Boy/Girl",
+        "oficial": true,
+        "salarioHora": 38,
+        "bonus": null,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Supervisor de Revisão de Textos / Supervisora de Revisão de Textos",
+        "nomeEn": "Automated Spell Checker Checker",
+        "oficial": true,
+        "salarioHora": 44,
+        "bonus": 456,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Redator Freelance",
+        "nomeEn": "Freelance Writer",
+        "oficial": true,
+        "salarioHora": 50,
+        "bonus": 528,
+        "horario": "8h–14h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 5",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ],
+        "beneficio": "Entrevistas: entrevistar Sims revela traços. Também escreve matérias no computador e resenhas no estádio"
+      },
+      {
+        "nivel": 4,
+        "nome": "Blogueiro Profissional / Blogueira Profissional",
+        "nomeEn": "Professional Blogger",
+        "oficial": true,
+        "salarioHora": 76,
+        "bonus": 600,
+        "horario": "8h–12h",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 6",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Analista de Fontes Anônimas",
+        "nomeEn": "Anonymous Source Handler",
+        "oficial": true,
+        "salarioHora": 97,
+        "bonus": 912,
+        "horario": "8h–13h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 7",
+          "Carisma 4",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ]
+      },
+      {
+        "nivel": 6,
+        "nome": "Repórter Investigativo / Repórter Investigativa",
+        "nomeEn": "Investigative Reporter",
+        "oficial": true,
+        "salarioHora": 126,
+        "bonus": 1164,
+        "horario": "8h–13h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 8",
+          "Carisma 6",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ]
+      },
+      {
+        "nivel": 7,
+        "nome": "Homem do Tempo / Mulher do Tempo",
+        "nomeEn": "Weather Man/Woman",
+        "oficial": true,
+        "salarioHora": 151,
+        "bonus": 1512,
+        "horario": "8h–13h",
+        "horarioBridgeport": "15h–19h30",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 9",
+          "Carisma 7",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ]
+      },
+      {
+        "nivel": 8,
+        "nome": "Repórter Principal",
+        "nomeEn": "Lead Reporter",
+        "oficial": true,
+        "salarioHora": 189,
+        "bonus": 1812,
+        "horario": "8h–13h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 9",
+          "Carisma 8",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ]
+      },
+      {
+        "nivel": 9,
+        "nome": "Editor-Chefe",
+        "nomeEn": "Editor In Chief",
+        "oficial": true,
+        "salarioHora": 236,
+        "bonus": 2268,
+        "horario": "8h–13h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 10",
+          "Carisma 9",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Âncora do Jornal da Noite",
+        "nomeEn": "Star News Anchor",
+        "oficial": true,
+        "salarioHora": 383,
+        "bonus": 2832,
+        "horario": "8h–12h",
+        "horarioBridgeport": "14h–18h",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Escrita 10",
+          "Carisma 10",
+          "Bom humor",
+          "Escrever matérias e resenhas"
+        ],
+        "beneficio": "Matéria Impressionante: nova opção de matéria"
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Entrevistas",
+        "nivel": "3",
+        "efeito": "Entrevistar Sims revela traços. Também escreve matérias no computador e resenhas no estádio.",
+        "oficial": false
+      },
+      {
+        "titulo": "Matéria Impressionante",
+        "nivel": "10",
+        "efeito": "Nova opção de matéria.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "Âncora do Jornal da Noite",
+        "nomeEn": "Star News Anchor",
+        "oficial": true,
+        "meta": "Chegar ao nível 10.",
+        "pontos": 30000
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Carismático",
+        "porque": "Carisma é exigido do nível 5 em diante."
+      },
+      {
+        "traco": "Devorador de Livros",
+        "porque": "Ler é uma boa forma de treinar Escrita e combina com o perfil."
+      },
+      {
+        "traco": "Viciado em Trabalho",
+        "porque": "Aguenta bem o ritmo."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Escrita e Carisma sobem mais rápido."
+      }
+    ],
+    "dicas": [
+      "Matérias boas ou ruins contam do mesmo jeito: entreviste um Sim e escolha escrever a favor ou contra.",
+      "Escrever livros no computador treina Escrita e ainda rende direitos autorais.",
+      "Treine Carisma no espelho a partir do nível 4.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Journalism",
+        "url": "https://sims.fandom.com/wiki/Journalism"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Jornalismo",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Jornalismo"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Journalism Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/journalism-career-track.php"
+      }
+    ],
+    "verificacao": "confirmado",
+    "notas": "A página da carreira no Carl dá §383 no topo; a lista geral do mesmo site dá §386."
+  },
+  {
+    "id": "policia",
+    "nome": "Carreira Policial",
+    "nomeEn": "Law Enforcement",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Delegacia",
+    "resumo": "Carreira policial que começa com Lógica e com o parceiro de patrulha, e cobra relatórios a partir do nível 4. No nível 6 escolhe-se entre Agente Especial (Atlética, ação, batida no esconderijo do crime) e Analista Forense (Lógica, Pintura e análise no computador).",
+    "habilidades": [
+      "Lógica",
+      "Atlética (ramo Agente Especial)",
+      "Pintura (ramo Analista Forense)"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Informante",
+        "nomeEn": "Snitch",
+        "oficial": true,
+        "salarioHora": 40,
+        "bonus": null,
+        "horario": "9h–15h",
+        "horarioBridgeport": "12h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Piloto de Mesa",
+        "nomeEn": "Desk Jockey",
+        "oficial": true,
+        "salarioHora": 47,
+        "bonus": 480,
+        "horario": "9h–15h",
+        "horarioBridgeport": "12h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 4",
+          "Bom humor",
+          "Relacionamento com o parceiro"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Guarda de Trânsito",
+        "nomeEn": "Traffic Cop",
+        "oficial": true,
+        "salarioHora": 55,
+        "bonus": 564,
+        "horario": "9h–15h",
+        "horarioBridgeport": "12h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 5",
+          "Bom humor",
+          "Relacionamento com o parceiro"
+        ],
+        "beneficio": "Prender ladrões: pode prender quem tentar roubar a casa"
+      },
+      {
+        "nivel": 4,
+        "nome": "Oficial de Patrulha",
+        "nomeEn": "Patrol Officer",
+        "oficial": true,
+        "salarioHora": 65,
+        "bonus": 756,
+        "horario": "9h–15h",
+        "horarioBridgeport": "12h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 5",
+          "Bom humor",
+          "Relacionamento com o parceiro",
+          "Fazer relatórios"
+        ],
+        "beneficio": "Interrogar e vasculhar: descobre traços interrogando Sims ou mexendo no lixo, e faz relatórios no computador"
+      },
+      {
+        "nivel": 5,
+        "nome": "Tenente",
+        "nomeEn": "Lieutenant",
+        "oficial": true,
+        "salarioHora": 77,
+        "bonus": 984,
+        "horario": "9h–15h",
+        "horarioBridgeport": "12h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 5",
+          "Bom humor",
+          "Relacionamento com o parceiro",
+          "Fazer relatórios"
+        ],
+        "beneficio": "Viatura policial: vira o carro do Sim"
+      }
+    ],
+    "ramos": [
+      {
+        "id": "agente-especial",
+        "nome": "Agente Especial",
+        "oficial": true,
+        "aPartirDo": 6,
+        "resumo": "Trabalho de campo: pede Atlética e, no fim, Lógica. Expediente menor e o maior salário da carreira.",
+        "diferencas": [
+          "Pede Atlética",
+          "Trabalha quatro dias por semana",
+          "Superespião pode dar batida no esconderijo dos criminosos"
+        ],
+        "niveis": [
+          {
+            "nivel": 6,
+            "nome": "Agente de Investigação Ética",
+            "nomeEn": "Vice Squad",
+            "oficial": true,
+            "salarioHora": 138,
+            "bonus": 1128,
+            "horario": "9h–14h",
+            "horarioBridgeport": "12h–16h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 5",
+              "Bom humor",
+              "Relacionamento com o parceiro",
+              "Fazer relatórios"
+            ],
+            "beneficio": "Bipe policial: recebe chamadas de emergência"
+          },
+          {
+            "nivel": 7,
+            "nome": "Agente Secreto Especialista / Agente Secreta Especialista",
+            "nomeEn": "Undercover Specialist",
+            "oficial": true,
+            "salarioHora": 163,
+            "bonus": 1860,
+            "horario": "9h–14h",
+            "horarioBridgeport": "15h–19h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 6",
+              "Bom humor",
+              "Relacionamento com o parceiro",
+              "Fazer relatórios"
+            ]
+          },
+          {
+            "nivel": 8,
+            "nome": "Agente Especial",
+            "nomeEn": "Special Agent",
+            "oficial": true,
+            "salarioHora": 193,
+            "bonus": 2160,
+            "horario": "9h–14h",
+            "horarioBridgeport": "15h–19h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 7",
+              "Bom humor",
+              "Relacionamento com o parceiro",
+              "Fazer relatórios"
+            ]
+          },
+          {
+            "nivel": 9,
+            "nome": "Agente Triplo",
+            "nomeEn": "Triple Agent",
+            "oficial": true,
+            "salarioHora": 284,
+            "bonus": 2520,
+            "horario": "9h–13h",
+            "horarioBridgeport": "13h–16h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 8",
+              "Lógica 6",
+              "Bom humor",
+              "Fazer relatórios"
+            ]
+          },
+          {
+            "nivel": 10,
+            "nome": "Superespião Internacional / Superespiã Internacional",
+            "nomeEn": "International Super Spy",
+            "oficial": true,
+            "salarioHora": 477,
+            "bonus": 4116,
+            "horario": "9h–13h",
+            "horarioBridgeport": "13h–16h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Atlética 10",
+              "Lógica 10",
+              "Bom humor",
+              "Fazer relatórios"
+            ],
+            "beneficio": "Batida policial: no esconderijo dos criminosos (armazém)"
+          }
+        ]
+      },
+      {
+        "id": "analista-forense",
+        "nome": "Analista Forense",
+        "oficial": true,
+        "aPartirDo": 6,
+        "resumo": "Trabalho de laboratório: continua com Lógica e passa a pedir Pintura para os retratos falados. Uma hora a mais de expediente por dia.",
+        "diferencas": [
+          "Pede Lógica e Pintura",
+          "Ganha um notebook no nível 6",
+          "Reconhecedor de DNA faz análise forense no computador"
+        ],
+        "niveis": [
+          {
+            "nivel": 6,
+            "nome": "Leitor de Escutas / Leitora de Escutas",
+            "nomeEn": "Wiretap Reader",
+            "oficial": true,
+            "salarioHora": 135,
+            "bonus": 1020,
+            "horario": "9h–15h",
+            "horarioBridgeport": "12h–17h",
+            "dias": [
+              "seg",
+              "ter",
+              "qua",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Lógica 5",
+              "Bom humor",
+              "Relacionamento com o parceiro",
+              "Fazer relatórios"
+            ],
+            "beneficio": "Notebook: um XS 4258p da Landgraab Industries"
+          },
+          {
+            "nivel": 7,
+            "nome": "Técnico de Cena do Crime / Técnica de Cena do Crime",
+            "nomeEn": "Crime Scene Technician",
+            "oficial": true,
+            "salarioHora": 159,
+            "bonus": 1860,
+            "horario": "9h–15h",
+            "horarioBridgeport": "12h–17h",
+            "dias": [
+              "seg",
+              "ter",
+              "qua",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Lógica 6",
+              "Bom humor",
+              "Relacionamento com o parceiro",
+              "Fazer relatórios"
+            ]
+          },
+          {
+            "nivel": 8,
+            "nome": "Desenhista",
+            "nomeEn": "Sketch Artist",
+            "oficial": true,
+            "salarioHora": 225,
+            "bonus": 2148,
+            "horario": "9h–14h",
+            "horarioBridgeport": "12h–16h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Lógica 7",
+              "Pintura 6",
+              "Bom humor",
+              "Fazer relatórios"
+            ]
+          },
+          {
+            "nivel": 9,
+            "nome": "Modelador de Cena do Crime",
+            "nomeEn": "3D Crime Scene Modeler",
+            "oficial": true,
+            "salarioHora": 265,
+            "bonus": 2940,
+            "horario": "9h–14h",
+            "horarioBridgeport": "13h–17h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Lógica 8",
+              "Pintura 9",
+              "Bom humor",
+              "Fazer relatórios"
+            ]
+          },
+          {
+            "nivel": 10,
+            "nome": "Reconhecedor de DNA",
+            "nomeEn": "Dynamic DNA Profiler",
+            "oficial": true,
+            "salarioHora": 397,
+            "bonus": null,
+            "horario": "9h–14h",
+            "horarioBridgeport": "13h–17h30",
+            "dias": [
+              "seg",
+              "ter",
+              "qui",
+              "sex"
+            ],
+            "requisitos": [
+              "Lógica 10",
+              "Pintura 10",
+              "Bom humor",
+              "Fazer relatórios"
+            ],
+            "beneficio": "Análise forense: fazer experimentos em objetos e análise no computador"
+          }
+        ]
+      }
+    ],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Prender ladrões",
+        "nivel": "3",
+        "efeito": "Pode prender quem tentar roubar a casa.",
+        "oficial": false
+      },
+      {
+        "titulo": "Interrogar e vasculhar",
+        "nivel": "4",
+        "efeito": "Descobre traços interrogando Sims ou mexendo no lixo, e faz relatórios no computador.",
+        "oficial": false
+      },
+      {
+        "titulo": "Viatura policial",
+        "nivel": "5",
+        "efeito": "Vira o carro do Sim.",
+        "oficial": false
+      },
+      {
+        "titulo": "Bipe policial",
+        "nivel": "Agente Especial 6",
+        "efeito": "Recebe chamadas de emergência.",
+        "oficial": false
+      },
+      {
+        "titulo": "Batida policial",
+        "nivel": "Agente Especial 10",
+        "efeito": "No esconderijo dos criminosos (armazém).",
+        "oficial": false
+      },
+      {
+        "titulo": "Notebook",
+        "nivel": "Analista Forense 6",
+        "efeito": "Um XS 4258p da Landgraab Industries.",
+        "oficial": false
+      },
+      {
+        "titulo": "Análise forense",
+        "nivel": "Analista Forense 10",
+        "efeito": "Fazer experimentos em objetos e análise no computador.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "Especialista Forense: Reconhecedor de DNA",
+        "nomeEn": "Forensic Specialist: Dynamic DNA Profiler",
+        "oficial": true,
+        "meta": "Chegar ao nível 10 do ramo Analista Forense.",
+        "pontos": 30000
+      },
+      {
+        "nome": "Superespião Internacional",
+        "nomeEn": "International Super Spy",
+        "oficial": true,
+        "meta": "Chegar ao nível 10 do ramo Agente Especial.",
+        "pontos": 30000
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Gênio",
+        "porque": "Lógica sobe mais rápido."
+      },
+      {
+        "traco": "Esportivo",
+        "porque": "Atlética sobe mais rápido (ramo Agente Especial)."
+      },
+      {
+        "traco": "Artístico",
+        "porque": "Pintura sobe mais rápido (ramo Analista Forense)."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Lógica, Atlética e Pintura sobem mais rápido."
+      }
+    ],
+    "dicas": [
+      "Faça relatórios no computador de casa a partir do nível 4: é o fator que mais pesa.",
+      "Treine Lógica no xadrez ou no telescópio antes de entrar.",
+      "Para o ramo Forense, comece a pintar por volta do nível 7.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Law enforcement",
+        "url": "https://sims.fandom.com/wiki/Law_enforcement"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Policial",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Policial"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Law Enforcement Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/law-enforcement-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Salário do Superespião Internacional: §426 (wiki EN) × §477 (wiki PT e Carl); o site usa §477. Bônus do Agente Especial (nível 8): §2.160 (wiki EN) × §1.360 (wiki PT). Salários do Carl no ramo Agente Especial, níveis 6 a 9, são cerca de §9 maiores que os das wikis."
+  },
+  {
+    "id": "medicina",
+    "nome": "Carreira Medicina",
+    "nomeEn": "Medical",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Hospital",
+    "resumo": "Carreira só de Lógica, mais a leitura de publicações médicas a partir do nível 4. Os primeiros níveis pagam pouco e têm plantões longos (o interno trabalha 10 horas e o cirurgião de trauma vira a noite), mas o topo é um dos mais bem pagos do jogo base.",
+    "habilidades": [
+      "Lógica"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Doador de Órgãos / Doadora de Órgãos",
+        "nomeEn": "Organ Donor",
+        "oficial": true,
+        "salarioHora": 22,
+        "bonus": null,
+        "horario": "9h–15h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Limpador de Penico / Limpadora de Penico",
+        "nomeEn": "Bed Pan Cleaner",
+        "oficial": true,
+        "salarioHora": 25,
+        "bonus": 264,
+        "horario": "9h–15h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Paramédico",
+        "nomeEn": "Paramedic",
+        "oficial": true,
+        "salarioHora": 28,
+        "bonus": 300,
+        "horario": "9h–16h",
+        "horarioBridgeport": "13h–19h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 5",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Médico Interno / Médica Interna",
+        "nomeEn": "Medical Intern",
+        "oficial": true,
+        "salarioHora": 33,
+        "bonus": 336,
+        "horario": "9h–19h",
+        "horarioBridgeport": "10h–18h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 6",
+          "Bom humor",
+          "Ler publicações médicas"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Residente",
+        "nomeEn": "Resident",
+        "oficial": true,
+        "salarioHora": 78,
+        "bonus": 396,
+        "horario": "9h–18h",
+        "horarioBridgeport": "11h–18h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 7",
+          "Bom humor",
+          "Ler publicações médicas"
+        ],
+        "beneficio": "Sexo do bebê: descobre se uma Sim grávida espera menino ou menina. Também ganha a conversa de contar vantagem sobre ser médico"
+      },
+      {
+        "nivel": 6,
+        "nome": "Cirurgião de Trauma / Cirurgiã de Trauma",
+        "nomeEn": "Trauma Surgeon",
+        "oficial": true,
+        "salarioHora": 102,
+        "bonus": 936,
+        "horario": "19h–3h",
+        "horarioBridgeport": "19h–1h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 8",
+          "Bom humor",
+          "Ler publicações médicas"
+        ]
+      },
+      {
+        "nivel": 7,
+        "nome": "Geneticista",
+        "nomeEn": "Gene Therapist",
+        "oficial": true,
+        "salarioHora": 192,
+        "bonus": 1224,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 9",
+          "Bom humor",
+          "Ler publicações médicas"
+        ]
+      },
+      {
+        "nivel": 8,
+        "nome": "Pesquisador de Doenças Contagiosas / Pesquisadora de Doenças Contagiosas",
+        "nomeEn": "Infectious Disease Researcher",
+        "oficial": true,
+        "salarioHora": 210,
+        "bonus": 2304,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 10",
+          "Bom humor",
+          "Ler publicações médicas"
+        ]
+      },
+      {
+        "nivel": 9,
+        "nome": "Neurocirurgião / Neurocirurgiã",
+        "nomeEn": "Neurosurgeon",
+        "oficial": true,
+        "salarioHora": 225,
+        "bonus": 2520,
+        "horario": "9h–17h",
+        "horarioBridgeport": "13h–19h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 10",
+          "Bom humor",
+          "Ler publicações médicas"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Cirurgião de Renome Mundial / Cirurgiã de Renome Mundial",
+        "nomeEn": "World Renowned Surgeon",
+        "oficial": true,
+        "salarioHora": 480,
+        "bonus": 2700,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Lógica 10",
+          "Bom humor",
+          "Ler publicações médicas"
+        ]
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Sexo do bebê",
+        "nivel": "5",
+        "efeito": "Descobre se uma Sim grávida espera menino ou menina. Também ganha a conversa de contar vantagem sobre ser médico.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "Cirurgião de Renome Mundial",
+        "nomeEn": "World Renowned Surgeon",
+        "oficial": true,
+        "meta": "Chegar ao nível 10.",
+        "pontos": 32500
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Gênio",
+        "porque": "Lógica sobe mais rápido, e é a única habilidade cobrada."
+      },
+      {
+        "traco": "Viciado em Trabalho",
+        "porque": "Aguenta os plantões longos dos níveis 4 a 6."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Lógica sobe mais rápido."
+      }
+    ],
+    "dicas": [
+      "Leia as publicações médicas (comprar na livraria ou no computador) desde o nível 4.",
+      "Lógica 10 já basta do nível 8 em diante: depois disso só humor e leitura contam.",
+      "O nível 6 é noturno; ajuste o sono da família.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Medicine",
+        "url": "https://sims.fandom.com/wiki/Medicine"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Medicina",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Medicina"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Medical Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/medical-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Bônus dos níveis 5 a 10: a wiki PT dá valores maiores (§432, §972, §1.260, §2.568, §3.156 e §3.336) que a wiki EN (§396, §936, §1.224, §2.304, §2.520 e §2.700). O site mostra os da wiki EN."
+  },
+  {
+    "id": "militar",
+    "nome": "Carreira Militar",
+    "nomeEn": "Military",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Base Militar",
+    "resumo": "Carreira de Atlética e Mecânica, com relação com o chefe a partir do nível 5. Começa cedo, às 7h, e vai encurtando os dias de trabalho. No topo, o astronauta trabalha um único dia por semana, num turno de 18 horas.",
+    "habilidades": [
+      "Atlética",
+      "Mecânica"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Limpador de Latrinas / Limpadora de Latrinas",
+        "nomeEn": "Latrine Cleaner",
+        "oficial": true,
+        "salarioHora": 40,
+        "bonus": null,
+        "horario": "7h–14h",
+        "horarioBridgeport": "4h–11h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Servidor de Refeitório / Servidora de Refeitório",
+        "nomeEn": "Mess Hall Server",
+        "oficial": true,
+        "salarioHora": 44,
+        "bonus": 480,
+        "horario": "7h–15h",
+        "horarioBridgeport": "4h–12h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 5",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Soldado",
+        "nomeEn": "Grunt",
+        "oficial": true,
+        "salarioHora": 49,
+        "bonus": 528,
+        "horario": "7h–15h",
+        "horarioBridgeport": "4h–12h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 5",
+          "Mecânica 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Líder de Pelotão",
+        "nomeEn": "Squad Leader",
+        "oficial": true,
+        "salarioHora": 94,
+        "bonus": 588,
+        "horario": "7h–14h",
+        "horarioBridgeport": "5h–12h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 7",
+          "Mecânica 5",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Oficial de Voo",
+        "nomeEn": "Flight Officer",
+        "oficial": true,
+        "salarioHora": 108,
+        "bonus": 1128,
+        "horario": "7h–14h",
+        "horarioBridgeport": "5h–12h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 8",
+          "Mecânica 6",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 6,
+        "nome": "Piloto Secundário / Piloto Secundária",
+        "nomeEn": "Wingman/Wingwoman",
+        "oficial": true,
+        "salarioHora": 145,
+        "bonus": 936,
+        "horario": "7h–13h",
+        "horarioBridgeport": "5h–11h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 9",
+          "Mecânica 7",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 7,
+        "nome": "Piloto de Caça",
+        "nomeEn": "Fighter Pilot",
+        "oficial": true,
+        "salarioHora": 167,
+        "bonus": 1740,
+        "horario": "7h–13h",
+        "horarioBridgeport": "6h–12h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 9",
+          "Mecânica 8",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 8,
+        "nome": "Líder de Esquadrão",
+        "nomeEn": "Squadron Leader",
+        "oficial": true,
+        "salarioHora": 192,
+        "bonus": 2004,
+        "horario": "7h–13h",
+        "horarioBridgeport": "7h–13h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 10",
+          "Mecânica 9",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 9,
+        "nome": "Piloto Líder",
+        "nomeEn": "Top Gun",
+        "oficial": true,
+        "salarioHora": 265,
+        "bonus": 2304,
+        "horario": "7h–12h",
+        "horarioBridgeport": "8h–13h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Atlética 10",
+          "Mecânica 10",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Astronauta",
+        "nomeEn": "Astronaut",
+        "oficial": true,
+        "salarioHora": 334,
+        "bonus": 3180,
+        "horario": "7h–1h",
+        "horarioBridgeport": "13h–1h",
+        "dias": [
+          "seg"
+        ],
+        "requisitos": [
+          "Atlética 10",
+          "Mecânica 10",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [],
+    "desejosDuradouros": [
+      {
+        "nome": "Tornar-se Astronauta",
+        "nomeEn": "Become an Astronaut",
+        "oficial": true,
+        "meta": "Chegar ao nível 10.",
+        "pontos": 30000
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Esportivo",
+        "porque": "Atlética sobe mais rápido."
+      },
+      {
+        "traco": "Bravio",
+        "porque": "Combina com a rotina da base."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Atlética e Mecânica sobem mais rápido."
+      }
+    ],
+    "dicas": [
+      "Treine Mecânica consertando e melhorando aparelhos em casa.",
+      "O astronauta só vai à base na segunda, mas fica 18 horas: deixe as necessidades cheias antes.",
+      "Fazer amizade com o chefe conta do nível 5 em diante.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Military",
+        "url": "https://sims.fandom.com/wiki/Military"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Militar",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Militar"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Military Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/military-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Salário do Piloto Líder (nível 9): §265 (wiki EN e Carl) × §192 (wiki PT); o site usa §265. Bônus: nível 6, §936 (wiki EN) × §1.296 (wiki PT); nível 9, §2.304 × §2.004. Atlética no nível 3: 5 (wiki EN) × 6 (wiki PT). A wiki EN não confirma o fator \"relacionamento com o chefe\" no nível 4, que a wiki PT e o Carl citam."
+  },
+  {
+    "id": "politica",
+    "nome": "Carreira Política",
+    "nomeEn": "Political",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Prefeitura",
+    "resumo": "Carreira de Carisma, relação com o chefe e, a partir do nível 5, arrecadação de verba de campanha. Horário de manhã e cada vez menos dias. Prefeito já anda de limusine, e o topo é Líder do Mundo Livre.",
+    "habilidades": [
+      "Carisma"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Varredor de Palanque / Varredora de Palanque",
+        "nomeEn": "Podium Polisher",
+        "oficial": true,
+        "salarioHora": 24,
+        "bonus": null,
+        "horario": "9h–15h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Contador de Votos / Contadora de Votos",
+        "nomeEn": "Ballot Counter",
+        "oficial": true,
+        "salarioHora": 31,
+        "bonus": null,
+        "horario": "9h–15h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Estagiário de Campanha / Estagiária de Campanha",
+        "nomeEn": "Campaign Intern",
+        "oficial": true,
+        "salarioHora": 33,
+        "bonus": null,
+        "horario": "9h–16h",
+        "horarioBridgeport": "13h–19h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 6",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Puxa-Saco",
+        "nomeEn": "Yes-Man/Woman",
+        "oficial": true,
+        "salarioHora": 45,
+        "bonus": null,
+        "horario": "9h–15h",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 7",
+          "Bom humor",
+          "Relacionamento com o chefe"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Membro do Conselho Municipal",
+        "nomeEn": "City Council Member",
+        "oficial": true,
+        "salarioHora": 69,
+        "bonus": null,
+        "horario": "9h–14h30",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 8",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Arrecadar verba de campanha"
+        ],
+        "beneficio": "Festa de campanha: também pode pedir doações a outros Sims"
+      },
+      {
+        "nivel": 6,
+        "nome": "Representante Local",
+        "nomeEn": "Local Representative",
+        "oficial": true,
+        "salarioHora": 91,
+        "bonus": null,
+        "horario": "9h–14h30",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 8",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Arrecadar verba de campanha"
+        ]
+      },
+      {
+        "nivel": 7,
+        "nome": "Prefeito / Prefeita",
+        "nomeEn": "Mayor",
+        "oficial": true,
+        "salarioHora": 130,
+        "bonus": null,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 9",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Arrecadar verba de campanha"
+        ],
+        "beneficio": "Limusine: vai ao trabalho de limusine em vez de táxi"
+      },
+      {
+        "nivel": 8,
+        "nome": "Governador / Governadora",
+        "nomeEn": "Governor",
+        "oficial": true,
+        "salarioHora": 160,
+        "bonus": null,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 10",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Arrecadar verba de campanha"
+        ]
+      },
+      {
+        "nivel": 9,
+        "nome": "Vice-Presidente",
+        "nomeEn": "Vice President",
+        "oficial": true,
+        "salarioHora": 267,
+        "bonus": null,
+        "horario": "9h–13h30",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 10",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Arrecadar verba de campanha"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Líder do Mundo Livre",
+        "nomeEn": "Leader of the Free World",
+        "oficial": true,
+        "salarioHora": 423,
+        "bonus": null,
+        "horario": "9h–13h30",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "qua",
+          "sex"
+        ],
+        "requisitos": [
+          "Carisma 10",
+          "Bom humor",
+          "Relacionamento com o chefe",
+          "Arrecadar verba de campanha"
+        ]
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Festa de campanha",
+        "nivel": "5",
+        "efeito": "Também pode pedir doações a outros Sims.",
+        "oficial": false
+      },
+      {
+        "titulo": "Limusine",
+        "nivel": "7",
+        "efeito": "Vai ao trabalho de limusine em vez de táxi.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "Líder do Mundo Livre",
+        "nomeEn": "Leader of the Free World",
+        "oficial": true,
+        "meta": "Chegar ao nível 10.",
+        "pontos": 30000
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Carismático",
+        "porque": "Carisma sobe mais rápido, e é a única habilidade cobrada."
+      },
+      {
+        "traco": "Bajulador",
+        "porque": "Ajuda com o chefe e com os pedidos de doação."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Carisma sobe mais rápido."
+      }
+    ],
+    "dicas": [
+      "Dê festas de campanha e peça doações a amigos ricos para encher a verba.",
+      "Treine Carisma no espelho e conversando com todo mundo.",
+      "Nenhuma das fontes dá os bônus desta carreira.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Politics",
+        "url": "https://sims.fandom.com/wiki/Politics"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Política",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Pol%C3%ADtica"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Political Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/political-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Carisma no nível 6: 8 (wiki EN) × 9 (wiki PT). Salários do Carl: §49 no nível 4, §142 no nível 7 e §173 no nível 8; as duas wikis dão §45, §130 e §160, e o site segue as wikis."
+  },
+  {
+    "id": "ciencia",
+    "nome": "Carreira Científica",
+    "nomeEn": "Science",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Laboratório de Ciências",
+    "resumo": "Carreira de laboratório que pede Jardinagem, depois Mecânica e, a partir do nível 6, Pescaria. Horário de manhã e só quatro dias por semana a partir do nível 4. Paga bem no topo, com o Cientista Maluco.",
+    "habilidades": [
+      "Jardinagem",
+      "Mecânica",
+      "Pescaria"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Cobaia",
+        "nomeEn": "Test Subject",
+        "oficial": true,
+        "salarioHora": 44,
+        "bonus": null,
+        "horario": "9h–14h30",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Técnico de Laboratório",
+        "nomeEn": "Lab Tech",
+        "oficial": true,
+        "salarioHora": 53,
+        "bonus": 528,
+        "horario": "9h–14h30",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 5",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Manipulador de Geringonças Inúteis",
+        "nomeEn": "Useless Contraption Manipulator",
+        "oficial": true,
+        "salarioHora": 63,
+        "bonus": 636,
+        "horario": "9h–14h30",
+        "horarioBridgeport": "13h–18h",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 6",
+          "Mecânica 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Analista de Fertilizantes",
+        "nomeEn": "Fertilizer Analyst",
+        "oficial": true,
+        "salarioHora": 97,
+        "bonus": 756,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 7",
+          "Mecânica 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Tratador de Plantas Carnívoras",
+        "nomeEn": "Carnivorous Plant Tender",
+        "oficial": true,
+        "salarioHora": 117,
+        "bonus": 1164,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 8",
+          "Mecânica 5",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 6,
+        "nome": "Remanejador de Aquassistemas / Remanejadora de Aquassistemas",
+        "nomeEn": "Aquatic Ecosystem Tweaker",
+        "oficial": true,
+        "salarioHora": 140,
+        "bonus": 1404,
+        "horario": "9h–14h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 8",
+          "Mecânica 6",
+          "Pescaria 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 7,
+        "nome": "Ressequenciador Genético / Ressequenciadora Genética",
+        "nomeEn": "Genetic Resequencer",
+        "oficial": true,
+        "salarioHora": 187,
+        "bonus": 1884,
+        "horario": "9h–13h30",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 9",
+          "Mecânica 7",
+          "Pescaria 5",
+          "Bom humor"
+        ],
+        "beneficio": "Flor da Morte: aparece no inventário"
+      },
+      {
+        "nivel": 8,
+        "nome": "Chefe de Pesquisas Secretas",
+        "nomeEn": "Top Secret Researcher",
+        "oficial": true,
+        "salarioHora": 224,
+        "bonus": 2832,
+        "horario": "9h–13h30",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "qui",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 10",
+          "Mecânica 8",
+          "Pescaria 6",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 9,
+        "nome": "Criador de Criaturas Robóticas",
+        "nomeEn": "Creature-Robot Crossbreeder",
+        "oficial": true,
+        "salarioHora": 316,
+        "bonus": 3276,
+        "horario": "9h–13h30",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 10",
+          "Mecânica 9",
+          "Pescaria 7",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Cientista Maluco / Cientista Maluca",
+        "nomeEn": "Mad Scientist",
+        "oficial": true,
+        "salarioHora": 481,
+        "bonus": 3480,
+        "horario": "9h–13h30",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "sex"
+        ],
+        "requisitos": [
+          "Jardinagem 10",
+          "Mecânica 10",
+          "Pescaria 10",
+          "Bom humor"
+        ]
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Flor da Morte",
+        "nivel": "7",
+        "efeito": "Aparece no inventário.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "Tornar-se Criador de Criaturas Robóticas",
+        "nomeEn": "Become a Creature-Robot Cross Breeder",
+        "oficial": true,
+        "meta": "Chegar ao nível 9.",
+        "pontos": 29000
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Dom da Jardinagem",
+        "porque": "Jardinagem sobe mais rápido, e é a habilidade principal."
+      },
+      {
+        "traco": "Pescador",
+        "porque": "Pescaria sobe mais rápido (nível 6 em diante)."
+      },
+      {
+        "traco": "Gênio",
+        "porque": "Combina com o laboratório."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Jardinagem, Mecânica e Pescaria sobem mais rápido."
+      }
+    ],
+    "dicas": [
+      "Mantenha uma horta em casa: Jardinagem é cobrada do primeiro ao último nível.",
+      "A Flor da Morte do nível 7 salva o Sim de uma morte; guarde no inventário.",
+      "Pescaria só entra no nível 6, então dá tempo de treinar.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Science (career)",
+        "url": "https://sims.fandom.com/wiki/Science_(career)"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Científica",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Cient%C3%ADfica"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Science Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/science-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Salários: nível 4, §97 (wiki EN e Carl) × §79 (wiki PT); nível 9, §269 (wiki EN) × §316 (wiki PT e Carl); nível 10, §404 (wiki EN) × §481 (wiki PT e Carl). O site usa a maioria: §97, §316 e §481. O Carl também dá §208 e §273 nos níveis 7 e 8 (as wikis dão §187 e §224). Habilidades do nível 6: Jardinagem 8 e Mecânica 6 (wiki EN) × Jardinagem 6 e Mecânica 4 (wiki PT)."
+  },
+  {
+    "id": "esportes",
+    "nome": "Carreira Esportiva",
+    "nomeEn": "Professional Sports",
+    "oficial": true,
+    "expansao": [
+      "base"
+    ],
+    "tipoCarreira": "tradicional",
+    "completo": true,
+    "local": "Estádio",
+    "resumo": "Carreira de Atlética que, a partir do nível 4, depende do time: amizade com os colegas e, do nível 5 em diante, a campanha (vitórias) do time. Trabalha à tarde. Paga muito pouco no começo e muito bem no fim.",
+    "habilidades": [
+      "Atlética"
+    ],
+    "niveis": [
+      {
+        "nivel": 1,
+        "nome": "Torcedor Fanático / Torcedora Fanática",
+        "nomeEn": "Rabid Fan",
+        "oficial": true,
+        "salarioHora": 13,
+        "bonus": null,
+        "horario": "15h–21h",
+        "horarioBridgeport": "13h–18h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 3",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 2,
+        "nome": "Vendedor de Estádio / Vendedora de Estádio",
+        "nomeEn": "Snack Hawker",
+        "oficial": true,
+        "salarioHora": 25,
+        "bonus": null,
+        "horario": "15h–21h",
+        "horarioBridgeport": "13h–18h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 4",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 3,
+        "nome": "Treinador de Esportes Infantis / Treinadora de Esportes Infantis",
+        "nomeEn": "Toddler Sports Coach",
+        "oficial": true,
+        "salarioHora": 33,
+        "bonus": null,
+        "horario": "15h–21h",
+        "horarioBridgeport": "13h–18h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 6",
+          "Bom humor"
+        ]
+      },
+      {
+        "nivel": 4,
+        "nome": "Jogador Amador / Jogadora Amadora",
+        "nomeEn": "Minor Leaguer",
+        "oficial": true,
+        "salarioHora": 43,
+        "bonus": null,
+        "horario": "15h–21h",
+        "horarioBridgeport": "13h–18h30",
+        "dias": [
+          "seg",
+          "ter",
+          "qua",
+          "qui",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 7",
+          "Bom humor",
+          "Relacionamento com o time"
+        ]
+      },
+      {
+        "nivel": 5,
+        "nome": "Estreante",
+        "nomeEn": "Rookie",
+        "oficial": true,
+        "salarioHora": 77,
+        "bonus": null,
+        "horario": "15h–20h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 8",
+          "Bom humor",
+          "Relacionamento com o time",
+          "Vitórias do time"
+        ],
+        "beneficio": "Jogos de graça: a família entra de graça no estádio"
+      },
+      {
+        "nivel": 6,
+        "nome": "Titular",
+        "nomeEn": "Starter",
+        "oficial": true,
+        "salarioHora": 134,
+        "bonus": null,
+        "horario": "15h–20h",
+        "horarioBridgeport": "13h–17h30",
+        "dias": [
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 8",
+          "Bom humor",
+          "Relacionamento com o time",
+          "Vitórias do time"
+        ]
+      },
+      {
+        "nivel": 7,
+        "nome": "Capitão do Time / Capitã do Time",
+        "nomeEn": "Team Captain",
+        "oficial": true,
+        "salarioHora": 201,
+        "bonus": null,
+        "horario": "15h–19h",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 9",
+          "Bom humor",
+          "Relacionamento com o time",
+          "Vitórias do time"
+        ]
+      },
+      {
+        "nivel": 8,
+        "nome": "Melhor Jogador da Liga / Melhor Jogadora da Liga",
+        "nomeEn": "League MVP",
+        "oficial": true,
+        "salarioHora": 241,
+        "bonus": null,
+        "horario": "15h–19h",
+        "horarioBridgeport": "13h–17h",
+        "dias": [
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 10",
+          "Bom humor",
+          "Relacionamento com o time",
+          "Vitórias do time"
+        ]
+      },
+      {
+        "nivel": 9,
+        "nome": "Craque",
+        "nomeEn": "Superstar",
+        "oficial": true,
+        "salarioHora": 385,
+        "bonus": null,
+        "horario": "15h–18h",
+        "horarioBridgeport": "13h–16h",
+        "dias": [
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 10",
+          "Bom humor",
+          "Relacionamento com o time",
+          "Vitórias do time"
+        ]
+      },
+      {
+        "nivel": 10,
+        "nome": "Estrela do Esporte",
+        "nomeEn": "Sports Legend",
+        "oficial": true,
+        "salarioHora": 462,
+        "bonus": null,
+        "horario": "15h–18h",
+        "horarioBridgeport": "13h–16h",
+        "dias": [
+          "seg",
+          "ter",
+          "sex",
+          "sab"
+        ],
+        "requisitos": [
+          "Atlética 10",
+          "Bom humor",
+          "Relacionamento com o time",
+          "Vitórias do time"
+        ]
+      }
+    ],
+    "ramos": [],
+    "oportunidades": [],
+    "sobreOportunidades": "No The Sims 3 não há os cartões de escolha do The Sims 2. No lugar deles aparecem oportunidades no celular: tarefas opcionais que rendem desempenho, dinheiro ou relacionamento. Recusar não tem punição; aceitar e não cumprir no prazo pode baixar o desempenho.",
+    "recompensas": [
+      {
+        "titulo": "Jogos de graça",
+        "nivel": "5",
+        "efeito": "A família entra de graça no estádio.",
+        "oficial": false
+      }
+    ],
+    "desejosDuradouros": [
+      {
+        "nome": "Tornar-se Estrela do Esporte",
+        "nomeEn": "Become a Superstar Athlete",
+        "oficial": true,
+        "meta": "Chegar ao nível 9 (Craque).",
+        "pontos": 29000
+      }
+    ],
+    "tracosQueAjudam": [
+      {
+        "traco": "Esportivo",
+        "porque": "Atlética sobe mais rápido, e é a única habilidade cobrada."
+      },
+      {
+        "traco": "Carismático",
+        "porque": "Ajuda a fazer amizade com o time."
+      }
+    ],
+    "recompensasUteis": [
+      {
+        "id": "office-hero",
+        "porque": "Desempenho no trabalho sobe mais rápido."
+      },
+      {
+        "id": "fast-learner",
+        "porque": "Atlética sobe mais rápido."
+      }
+    ],
+    "dicas": [
+      "O nível 1 paga só §13 por hora: treine Atlética antes para subir rápido.",
+      "Do nível 5 em diante há jogos no domingo e na quarta à tarde, segundo o Carl.",
+      "Nenhuma das fontes dá os bônus desta carreira.",
+      "O número ao lado da habilidade é o nível que o emprego espera naquele cargo. Dá para ser promovido com menos, mas o desempenho sobe bem mais devagar."
+    ],
+    "fontes": [
+      {
+        "titulo": "The Sims Wiki: Professional Sports",
+        "url": "https://sims.fandom.com/wiki/Athletic_(career)"
+      },
+      {
+        "titulo": "The Sims Wiki (PT-BR): Carreira Esportiva",
+        "url": "https://sims.fandom.com/pt-br/wiki/Carreira_Esportiva"
+      },
+      {
+        "titulo": "Carl's Sims 3 Guide: Professional Sports Career",
+        "url": "https://www.carls-sims-3-guide.com/careers/professional-sports-career-track.php"
+      }
+    ],
+    "verificacao": "divergente",
+    "divergencia": "Atlética no nível 6: 8 (wiki EN) × 9 (wiki PT). Horário do topo: o Carl dá dois quadros diferentes (um com jogos no domingo e na quarta, outro com \"todo dia menos quinta\")."
   }
 ]

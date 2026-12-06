@@ -892,7 +892,7 @@
       "Ouro",
       "Paládio"
     ],
-    "efeito": "Transforma o Sim em SimRobô. Ele ganha pelo menos Invenção 2 e Habilidoso 6, e um traço vira Hidrofóbico.",
+    "efeito": "Transforma o Sim em SimRobô. Ele ganha pelo menos Invenção 2 e Mecânica 6, e um traço vira Hidrofóbico.",
     "tipoEfeito": "sobrenatural",
     "valor": 1862,
     "fontes": [

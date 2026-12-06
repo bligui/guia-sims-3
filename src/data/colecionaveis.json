@@ -607,7 +607,7 @@
     "tipo": "peixe",
     "raridade": "Comum",
     "valor": "§14–28",
-    "onde": "Lagos de água doce (Pesca 3).",
+    "onde": "Lagos de água doce (Pescaria 3).",
     "destino": "shang-simla",
     "expansao": [
       "VM"
@@ -628,7 +628,7 @@
     "tipo": "peixe",
     "raridade": "Incomum",
     "valor": "§20–65",
-    "onde": "Lagos de água doce (Pesca 5).",
+    "onde": "Lagos de água doce (Pescaria 5).",
     "destino": "shang-simla",
     "expansao": [
       "VM"
@@ -649,7 +649,7 @@
     "tipo": "peixe",
     "raridade": "Incomum",
     "valor": "§25–90",
-    "onde": "Lagos de água doce (Pesca 7).",
+    "onde": "Lagos de água doce (Pescaria 7).",
     "destino": "shang-simla",
     "expansao": [
       "VM"
@@ -670,7 +670,7 @@
     "tipo": "peixe",
     "raridade": "Raro",
     "valor": "§60–300",
-    "onde": "Lagos da Nascente do Dragão (Pesca 9).",
+    "onde": "Lagos da Nascente do Dragão (Pescaria 9).",
     "destino": "shang-simla",
     "expansao": [
       "VM"
@@ -984,7 +984,7 @@
     "tipo": "peixe",
     "raridade": "Incomum",
     "valor": "§8–20",
-    "onde": "Pesca em água doce (Pesca 3).",
+    "onde": "Pesca em água doce (Pescaria 3).",
     "destino": "champs-les-sims",
     "expansao": [
       "VM"
@@ -1006,7 +1006,7 @@
     "tipo": "peixe",
     "raridade": "Incomum",
     "valor": "§15–45",
-    "onde": "Pesca em água doce (Pesca 5).",
+    "onde": "Pesca em água doce (Pescaria 5).",
     "destino": "champs-les-sims",
     "expansao": [
       "VM"

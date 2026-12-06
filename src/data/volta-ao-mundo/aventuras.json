@@ -2432,7 +2432,7 @@
       "VM"
     ],
     "requisitos": [
-      "Pesca (a primeira etapa pede rãs)"
+      "Pescaria (a primeira etapa pede rãs)"
     ],
     "resumo": "Um anfitrião desorganizado precisa de ingredientes de última hora, de rãs a crocodilos do Egito e ameixas da China.",
     "etapas": [
@@ -3189,7 +3189,7 @@
         "oficial": false,
         "objetivo": "Pescar e entregar uma rã.",
         "requisitos": [
-          "Pesca"
+          "Pescaria"
         ],
         "recompensa": {
           "visto": 15,

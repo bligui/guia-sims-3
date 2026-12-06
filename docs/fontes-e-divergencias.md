@@ -73,6 +73,15 @@ Registro do que foi conferido e do que ainda está em aberto.
 
 Gênio, Sereia, Múmia, SimBot, Plumbot, PlantaSim, Alienígena e Amigo Imaginário: conferidos nas wikis EN e PT e no guia do Carl (página de estados ocultos, PlantaSims e as páginas de cada um). A página de múmias do Carl estava fora do ar; para a múmia usamos a página geral de ocultos dele. Nomes dos poderes do gênio, dos chips do Plumbot e dos humores da sereia são traduções nossas; os poderes do alienígena usam os nomes da wiki PT. O elixir do SimBot está como "Conversor de SimRobô Engarrafado" sem confirmação do nome do jogo.
 
+## Carreiras do jogo base
+
+Comercial, Criminosa, Culinária, Jornalismo, Policial, Medicina, Militar, Política, Científica e Esportiva: salário, bônus, horários e dias vêm das tabelas da wiki EN; nomes dos cargos e níveis de habilidade, da wiki PT; o guia do Carl serviu de terceira fonte. Quando duas fontes concordam contra uma, o site usa a maioria (Culinária nível 4: §57; Superespião: §477; Científica níveis 9 e 10: §316 e §481). As demais diferenças estão no campo de divergência de cada carreira.
+
+- Dias de trabalho: na wiki EN as células destacadas são as folgas. Conferidos com o Carl, batem em quase todos os níveis.
+- Requisitos de habilidade: o número é o topo da faixa que a wiki EN dá para cada cargo; na maioria dos casos é igual ao da wiki PT.
+- A carreira se chama Comercial no jogo em português (antes, no site, aparecia como Negócios). Gunther Goth é CEO, nível 8, e não nível 10.
+- Nomes oficiais das habilidades no The Sims 3 em português: Atlética, Mecânica e Pescaria. As fichas antigas que diziam "Habilidoso" e "Pesca" foram corrigidas; o traço de jardinagem é "Dom da Jardinagem".
+
 ## Não confirmado
 
 - Signos dos Goth e de Bella: as fichas do The Sims 3 não trazem signo

@@ -105,7 +105,7 @@
     "dificuldade": "dificil",
     "habilidades": [
       "Atlético",
-      "Habilidoso (desarmar armadilhas)"
+      "Mecânica (desarmar armadilhas)"
     ],
     "itensNecessarios": [
       "Muita comida seca",
@@ -208,7 +208,7 @@
     "dificuldade": "dificil",
     "habilidades": [
       "Atlético",
-      "Habilidoso"
+      "Mecânica"
     ],
     "itensNecessarios": [
       "Machado de Pangu (para 3 pedras gigantes)",
@@ -485,7 +485,7 @@
     "acesso": "Escada no pátio da casa. Aberto pela aventura \"Armadilhas em Casa\".",
     "dificuldade": "facil",
     "habilidades": [
-      "Habilidoso"
+      "Mecânica"
     ],
     "itensNecessarios": [],
     "destaques": [

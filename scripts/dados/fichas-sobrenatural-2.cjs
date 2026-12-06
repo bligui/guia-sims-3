@@ -29,7 +29,7 @@ const fichas = [
     comoVirar: [
       m('Criar um Sim', 'Com Showtime e Sobrenatural instalados, escolha Gênio em "Tipos Sobrenaturais".', ['ST', 'SN']),
       m('Lâmpada Velha e Empoeirada', 'Recompensa duradoura de 30.000 pontos. Também pode aparecer explorando as catacumbas do cemitério (Sims com o traço Sortudo acham com mais frequência) ou como prêmio de uma apresentação lendária no palco.', ST),
-      m('Portal dimensional', 'Com Habilidoso 10, o Condutor Giroscópico PlasmaPunch pode trazer uma lâmpada pelo portal.', ST),
+      m('Portal dimensional', 'Com Mecânica 10, o Condutor Giroscópico PlasmaPunch pode trazer uma lâmpada pelo portal.', ST),
       m('Libertar o gênio', 'Fique amigo do gênio e use um dos desejos em "Libertar o Gênio". Abre uma sequência: congelar a lâmpada na geladeira, esquentar no forno e levar a lâmpada às catacumbas do cemitério. No fim, invocado de novo, ele entra na família.', ST),
       m('Elixir', 'Beber o Pequeno Frasco de Gênio Engarrafado (Alquimia 9).', ['SN', 'ST']),
       m('Genética', 'Filho de gênio com outro Sim tem 50% de chance de nascer gênio. Os poderes aparecem quando ele vira criança.', ST),
@@ -203,7 +203,7 @@ const fichas = [
     ],
     fraquezas: [
       { titulo: 'Hidrofóbico', detalhes: 'Todo SimBot tem o traço Hidrofóbico. Banho, chuveiro, brincar no esguicho ou armadilhas de vapor causam curto-circuito por 4 horas. Ainda pode se afogar.' },
-      { titulo: 'Curto-circuito', detalhes: 'Exausto, ele entra em curto em vez de desmaiar. Outro Sim (Habilidoso 3+) pode consertar ou reprogramar os traços, com risco de choque.' },
+      { titulo: 'Curto-circuito', detalhes: 'Exausto, ele entra em curto em vez de desmaiar. Outro Sim (Mecânica 3+) pode consertar ou reprogramar os traços, com risco de choque.' },
       { titulo: 'Sem filhos', detalhes: 'Faz Oba-Oba, mas não engravida nem engravida ninguém.' },
       { titulo: 'Sem maquiagem e tatuagem', detalhes: 'Não tem pele para isso.' },
     ],
@@ -319,7 +319,7 @@ const fichas = [
     expectativaDeVida: 'Igual à de um humano.',
     dicas: [
       'Desafiador da Sujeira faz a barra de água cair bem mais devagar.',
-      'Bons em jardinagem e sempre verdes: combinam com o traço Polegar Verde.',
+      'Bons em jardinagem e sempre verdes: combinam com o traço Dom da Jardinagem.',
       'Só Sims adolescentes ou mais velhos viram PlantaSim, mas bebês PlantaSim podem nascer.',
     ],
     quiz: [],
@@ -353,7 +353,7 @@ const fichas = [
       p('Controle da Mente', 'Mind Control', 'Controla um Sim de fora da família por 2 horas (Sims com muita Lógica resistem).', 'Adolescente ou mais.', ES, true),
       p('Transmutação', 'Transmute', 'Transforma gemas e metais em outros de valor igual ou maior. Pede bom humor e gasta poder cerebral.', 'Adolescente ou mais.', ES, true),
       p('Chamar Meteoro', 'Summon Meteor', 'Faz um meteoro cair em 30 minutos. Pede poder cerebral acima de 80% e o esvazia.', 'Com Profissões dos Sonhos instalada.', ['ES', 'PS'], true),
-      p('Disco voador', 'Galaxa Space Car', 'Abduzir amigos de brincadeira, criar tempestades e, com Habilidoso 7 para melhorar, viajar no espaço e invadir terrenos públicos.', 'Ter o disco (vem com o alienígena).', ES),
+      p('Disco voador', 'Galaxa Space Car', 'Abduzir amigos de brincadeira, criar tempestades e, com Mecânica 7 para melhorar, viajar no espaço e invadir terrenos públicos.', 'Ter o disco (vem com o alienígena).', ES),
     ],
     fraquezas: [
       { titulo: 'Sem cirurgia plástica', detalhes: 'Não podem mudar o rosto no hospital.' },

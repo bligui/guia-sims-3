@@ -120,7 +120,7 @@ aventuras.push(
       e('Mais uma Peça', 'One more Component', false, 'Usar "Pedir Chip Nectowhiz" com o Sim indicado.', v(30, { simoleons: 800 }), { requisitos: ['Relacionamento de pelo menos 20'], dica: 'Os pontos de visto vêm em duas partes de 15.' }),
     ]),
   av(5, 'banquete', 'O Banquete', 'The Feast', false, 'cadeia',
-    ['Pesca (a primeira etapa pede rãs)'],
+    ['Pescaria (a primeira etapa pede rãs)'],
     'Um anfitrião desorganizado precisa de ingredientes de última hora, de rãs a crocodilos do Egito e ameixas da China.',
     [
       e('Rãs! E Rápido', 'Frogs! And Make it Snappy', true, 'Entregar 3 rãs de qualidade Normal ou melhor.', v(15, { simoleons: 'variavel' })),
@@ -206,7 +206,7 @@ aventuras.push(
       e('Néctar pelo Mundo', 'Global Nectar Making', false, 'Entregar 3 a 5 romãs.', v(20, { simoleons: 'variavel' }), { requisitos: ['Visto 2'] }),
       e('Corrida Divertida', 'Fun Run', false, 'Correr pela vila.', v(15, { simoleons: 500 }), { requisitos: ['Atletismo'] }),
       e('Culinária de Café', 'Café Quality Cooking', false, 'Entregar 3 a 6 pratos individuais Ótimos ou melhores.', v(15, { simoleons: 'variavel', itens: ['3 sementes incomuns de qualidade Excelente'] }), { requisitos: ['Culinária 4'] }),
-      e('Rãs de Estimação', 'Frogs as Pets', false, 'Pescar e entregar uma rã.', v(15, { moedas: 25 }), { requisitos: ['Pesca'] }),
+      e('Rãs de Estimação', 'Frogs as Pets', false, 'Pescar e entregar uma rã.', v(15, { moedas: 25 }), { requisitos: ['Pescaria'] }),
     ], { notas: 'A wiki em português divergiu no valor de "Preciso de um Encontro" (45 moedas, além de §500).' }),
 );
 
@@ -338,8 +338,8 @@ colecionaveis.push(
   col('borboleta-paxa', 'Borboleta Paxá de Duas Caudas', 'Two-Tailed Pasha Butterfly', true, 'inseto', 'Incomum', '§110', 'Pela vila, de dia.'),
   col('mosca-brilhante', 'Mosca Brilhante', 'Glowy Fly', true, 'inseto', 'Muito rara', '§1.500', 'Pela vila. É o inseto mais valioso dos três destinos.'),
   col('ra', 'Rã', 'Frog', true, 'peixe', 'Comum', '§6–13', 'Pesca em água doce. Pedida no Banquete e em "Rãs de Estimação".'),
-  col('lesma', 'Lesma', 'Snails', true, 'peixe', 'Incomum', '§8–20', 'Pesca em água doce (Pesca 3).', { notas: 'Em inglês é Snails (caracóis); o nome em português do jogo é Lesma.' }),
-  col('lagostim', 'Lagostim', 'Crawfish', true, 'peixe', 'Incomum', '§15–45', 'Pesca em água doce (Pesca 5).'),
+  col('lesma', 'Lesma', 'Snails', true, 'peixe', 'Incomum', '§8–20', 'Pesca em água doce (Pescaria 3).', { notas: 'Em inglês é Snails (caracóis); o nome em português do jogo é Lesma.' }),
+  col('lagostim', 'Lagostim', 'Crawfish', true, 'peixe', 'Incomum', '§15–45', 'Pesca em água doce (Pescaria 5).'),
   col('uvas-renoit', 'Uvas Renoit', 'Renoit Grapes', false, 'planta', 'Comum', '§4', 'Videiras pela vila. Para néctar.'),
   col('uvas-cherimola-blan', 'Uvas Cherimola Blan', 'Cherimola Blan Grapes', true, 'planta', 'Comum', '§4', 'Videiras pela vila. São 10 em "Em Busca do Sabor".'),
   col('uvas-avornalino', 'Uvas Avornalino', 'Avornalino Grapes', true, 'planta', 'Incomum', '§7', 'Comerciante especial (visto 1).'),

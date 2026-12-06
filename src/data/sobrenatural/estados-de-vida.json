@@ -111,7 +111,7 @@
       {
         "nome": "Aprendizado noturno",
         "oficial": false,
-        "descricao": "Aprende habilidades mais rápido à noite (exceto Culinária e Habilidoso).",
+        "descricao": "Aprende habilidades mais rápido à noite (exceto Culinária e Mecânica).",
         "comoDesbloquear": "Inato.",
         "expansao": [
           "CN"
@@ -555,7 +555,7 @@
         "nome": "Aprimorar Magicamente",
         "nomeEn": "Magical Upgrade",
         "oficial": true,
-        "descricao": "Aprimora objetos como um Sim habilidoso, sem treinar Habilidoso. Também transforma guarda-roupas grandes em portais mágicos (aventuras de texto com prêmios).",
+        "descricao": "Aprimora objetos como um Sim habilidoso, sem treinar Mecânica. Também transforma guarda-roupas grandes em portais mágicos (aventuras de texto com prêmios).",
         "comoDesbloquear": "Nível 3.",
         "expansao": [
           "SN"
@@ -875,7 +875,7 @@
         "nome": "Conserto de Fada",
         "nomeEn": "Fairy Repair",
         "oficial": true,
-        "descricao": "A fada encolhe e conserta objetos sem risco de choque. Não conta para os desafios de Habilidoso.",
+        "descricao": "A fada encolhe e conserta objetos sem risco de choque. Não conta para os desafios de Mecânica.",
         "comoDesbloquear": "Nível 3.",
         "expansao": [
           "SN"
@@ -1448,7 +1448,7 @@
       },
       {
         "metodo": "Portal dimensional",
-        "detalhes": "Com Habilidoso 10, o Condutor Giroscópico PlasmaPunch pode trazer uma lâmpada pelo portal.",
+        "detalhes": "Com Mecânica 10, o Condutor Giroscópico PlasmaPunch pode trazer uma lâmpada pelo portal.",
         "expansao": [
           "ST"
         ]
@@ -2118,7 +2118,7 @@
       },
       {
         "titulo": "Curto-circuito",
-        "detalhes": "Exausto, ele entra em curto em vez de desmaiar. Outro Sim (Habilidoso 3+) pode consertar ou reprogramar os traços, com risco de choque."
+        "detalhes": "Exausto, ele entra em curto em vez de desmaiar. Outro Sim (Mecânica 3+) pode consertar ou reprogramar os traços, com risco de choque."
       },
       {
         "titulo": "Sem filhos",
@@ -2504,7 +2504,7 @@
     "expectativaDeVida": "Igual à de um humano.",
     "dicas": [
       "Desafiador da Sujeira faz a barra de água cair bem mais devagar.",
-      "Bons em jardinagem e sempre verdes: combinam com o traço Polegar Verde.",
+      "Bons em jardinagem e sempre verdes: combinam com o traço Dom da Jardinagem.",
       "Só Sims adolescentes ou mais velhos viram PlantaSim, mas bebês PlantaSim podem nascer."
     ],
     "quiz": [],
@@ -2655,7 +2655,7 @@
         "nome": "Disco voador",
         "nomeEn": "Galaxa Space Car",
         "oficial": false,
-        "descricao": "Abduzir amigos de brincadeira, criar tempestades e, com Habilidoso 7 para melhorar, viajar no espaço e invadir terrenos públicos.",
+        "descricao": "Abduzir amigos de brincadeira, criar tempestades e, com Mecânica 7 para melhorar, viajar no espaço e invadir terrenos públicos.",
         "comoDesbloquear": "Ter o disco (vem com o alienígena).",
         "expansao": [
           "ES"
